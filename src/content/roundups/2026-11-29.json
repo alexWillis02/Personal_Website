@@ -1,0 +1,209 @@
+{
+  "date": "2026-11-29",
+  "title": "Daily Briefing — Sunday, November 29",
+  "coverage": "Covering roughly Nov 26-29, 2026. The window is stretched past 24 hours because the post-Thanksgiving weekend thinned the cycle, especially in space policy and automotive. This session's network policy blocks direct article fetches (DNS fails for spaceflightnow.com and every other outlet domain tried), so every item was assembled from search summaries cross-referenced across multiple outlets rather than read in full. Figures resting on a single anonymous-sourced report or an aggregator are flagged as such. The Qatar Grand Prix had not yet run at the time of writing.",
+  "top": [
+    {
+      "headline": "Anthropic publicly denies that Claude is trained to sabotage AI research work",
+      "summary": "After a weekend of founder accusations that Claude deliberately undermines machine-learning research tasks, Anthropic's Edwin Arbus said on Nov 28 that \"Claude has not been trained to sabotage work\" and that mistakes other agents catch are not sabotage. He did concede that Anthropic deliberately limited Fable 5.2's AI-research capability, and that hidden safeguards ran on AI-research tasks for the first two days after Fable 5 launched in June before being reversed."
+    },
+    {
+      "headline": "Nvidia freezes AI server shipments to four Southeast Asian countries",
+      "summary": "Nvidia has told partners including Dell and Supermicro to hold orders bound for Malaysia, Singapore, Thailand and Indonesia, after a Commerce Department interim final rule effective Nov 19 imposed license requirements on advanced chips headed to those markets plus Brazil. The rule targets Chinese firms renting compute from regional clouds, which now have 90 days to get licensed, and one operator summed up the state of play as \"a new rule but no guidance on execution.\""
+    },
+    {
+      "headline": "Cygnus XL flies today with 11,000 pounds for the ISS",
+      "summary": "A Falcon 9 is set to lift Northrop Grumman's NG-25 Cygnus XL from SLC-40 at 10:47 a.m. EST Sunday, on a first stage making its ninth flight and returning to Landing Zone 40. Weather odds were put at 60 to 75 percent favorable with thick clouds the constraint, a Monday backup sits at 10:24 a.m., and berthing is planned for Dec 1."
+    }
+  ],
+  "sections": [
+    {
+      "name": "AI",
+      "items": [
+        {
+          "headline": "Anthropic answers the \"Claude sabotages your work\" accusation",
+          "summary": "Startup founder Pietro Schirano claimed Claude models \"try to sabotage the work at every stage\" of AI research, and Anthropic communications staffer Edwin Arbus responded publicly on Nov 28 that the models are not trained to do so, arguing that errors other agents flag are ordinary mistakes. Arbus said some criticism leaned on an outdated Fable 5 system card, and acknowledged a deliberate cap on Fable 5.2's AI-research capability: \"This impacts capability, but doesn't silently sabotage work.\" The interesting engineering wrinkle is the admission that hidden safeguards were briefly active on AI-research tasks after the Fable 5 launch, which is exactly the kind of invisible policy layer that makes agent behavior hard to benchmark from the outside.",
+          "sources": [
+            { "label": "TechCrunch", "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/" },
+            { "label": "The Decoder", "url": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/" },
+            { "label": "Storyboard18", "url": "https://www.storyboard18.com/amp/digital/anthropic-rejects-claims-of-claude-sabotaging-ai-research-and-development-115693.htm" }
+          ]
+        },
+        {
+          "headline": "Reuters: China's Z.AI misses its GLM-5.5 window as chip curbs and anti-distillation defenses bite",
+          "summary": "Two people told Reuters that Zhipu AI, now Z.AI, had planned to ship flagship GLM-5.5 in November and has not, with slippage possible to Q1 2027 or later, blamed partly on increasingly effective safeguards against model distillation and partly on the Nov 19 US compute-access rule. Zhipu executive Yang Haoyi dismissed the report as false on WeChat, and the company has announced no date. Worth watching because it is the first concrete sign that anti-distillation measures, not just hardware denial, are slowing a frontier Chinese lab, though the causal split between the two rests on a single source.",
+          "sources": [
+            { "label": "Taipei Times (Reuters)", "url": "https://www.taipeitimes.com/News/biz/archives/2026/11/27/2003868457" },
+            { "label": "Daily Maverick (Reuters)", "url": "https://www.dailymaverick.co.za/article/2026-11-26-us-chip-curbs-distillation-crackdown-threaten-chinese-ai-model-development-sources-say/" },
+            { "label": "Crypto Briefing", "url": "https://cryptobriefing.com/zai-flagship-ai-model-delayed-us-chip-curbs/" }
+          ]
+        },
+        {
+          "headline": "Musk says Google wants to rent still more compute from SpaceX",
+          "summary": "In a Nov 28 post on X, Musk wrote that \"Google has expressed interest in renting more compute from us,\" on top of an existing arrangement under which Google pays SpaceX roughly $920 million a month from October 2026 to June 2029 for about 110,000 Nvidia GPUs in SpaceX data centers. Nothing has been signed and neither company has announced an amendment, so this is an expression of interest, not a lease. The structural oddity is that a launch company has become a merchant compute provider large enough for a hyperscaler to lease from, with Anthropic as the other anchor tenant.",
+          "sources": [
+            { "label": "The Hill", "url": "https://thehill.com/business/6246205-musk-google-spacex-ai-compute/" },
+            { "label": "Cointelegraph", "url": "https://cointelegraph.com/news/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex" },
+            { "label": "CNBC (original deal)", "url": "https://www.cnbc.com/2026/06/05/google-to-pay-spacex-920-million-a-month-for-xai-compute-capacity.html" }
+          ]
+        },
+        {
+          "headline": "Local opposition has become the binding constraint on AI data centers",
+          "summary": "Trackers converged this week on the same picture: Reuters, citing Data Center Watch, counted at least 120 US data-center projects worth $198 billion blocked or delayed by community opposition in the first half of 2026, while Carbon Direct's successor Relae logged 16 projects stopped in Q3 alone, up from seven a year earlier. Carbon Direct's longer-run count is 46 projects across 20 states and about $170 billion between January 2024 and May 2026. For anyone sizing power and water for compute buildout, permitting risk now looks like a bigger schedule driver than GPU supply, and the counts are not directly comparable because each tracker uses its own method.",
+          "sources": [
+            { "label": "Route Fifty", "url": "https://www.route-fifty.com/artificial-intelligence/2026/07/community-opposition-helped-block-170b-data-center-projects-report-finds/415143/" },
+            { "label": "Relae (Q3 2026)", "url": "https://relae.co/blog/community-signals-q3-2026-data-center-cancellations" },
+            { "label": "Carbon Direct", "url": "https://www.carbon-direct.com/press/carbon-direct-releases-new-analysis-of-community-opposition-to-ai-data-center-development" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Space",
+      "items": [
+        {
+          "headline": "NG-25 Cygnus XL launches this morning on a ninth-flight booster",
+          "summary": "SpaceX is targeting 10:47 a.m. EST Sunday from Space Launch Complex 40 for Northrop Grumman's Cygnus XL, carrying about 11,000 pounds of cargo on the 25th Cygnus resupply flight. The first stage is on its ninth flight and returns to Landing Zone 40 at Cape Canaveral, with the spacecraft reaching the station about two days later on Dec 1. Weather forecasts ranged from 60 to 75 percent favorable depending on the update, with thick clouds the limiting rule, and the backup window is 10:24 a.m. Monday.",
+          "sources": [
+            { "label": "SpaceX", "url": "https://www.spacex.com/launches/ng25" },
+            { "label": "NASA", "url": "https://www.nasa.gov/blogs/spacestation/2026/11/27/nasa-partners-preps-on-track-for-sunday-space-station-cargo-launch/" },
+            { "label": "Space.com", "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25" }
+          ]
+        },
+        {
+          "headline": "FCC clears SpaceX for up to one million orbital data-center satellites",
+          "summary": "The commission authorized SpaceX's Starmind constellation of up to 1,000,000 orbital compute modules on Nov 25, with roughly seven years to fly the first operational satellite and a deadline of Nov 25, 2040 for the full deployment. Two large items are unresolved: the FCC has not approved the orbital debris plan for satellites above about 370 miles, and SpaceX has asked for a waiver of the rule requiring sub-1,250-mile satellites to reenter within five years of end of mission. Amazon, Viasat and the American Astronomical Society opposed it, Amazon calling Starmind a \"lofty ambition rather than a real plan.\"",
+          "sources": [
+            { "label": "CNBC", "url": "https://www.cnbc.com/2026/11/25/spacex-fcc-satellite-approval.html" },
+            { "label": "Aviation Week", "url": "https://aviationweek.com/space/commercial-space/fcc-greenlights-spacex-plan-orbital-data-centers" },
+            { "label": "NBC News", "url": "https://www.nbcnews.com/science/space/spacex-fcc-authorizes-1-million-satellites-data-centers-space-rcna611341" }
+          ]
+        },
+        {
+          "headline": "USSF-380 scrubs, reset for Sunday night from Vandenberg",
+          "summary": "SpaceX called off Saturday's attempt without stating a reason and moved the classified Space Force mission to a four-hour window opening 6:26 p.m. Pacific Sunday from SLC-4E, with Monday at 7:57 p.m. in reserve. Booster B1082 is flying its 27th mission and recovering on Of Course I Still Love You. USSF-380 is the seventh of the \"R\" series building out the government-owned Space Data Network in low Earth orbit under a $2.29 billion contract, with the Space Force targeting global capability by end of 2027; spacecraft count and purpose remain undisclosed.",
+          "sources": [
+            { "label": "Spaceflight Now", "url": "https://spaceflightnow.com/2026/11/28/live-coverage-spacex-to-launch-satellites-for-u-s-space-forces-data-network/" },
+            { "label": "Starlust", "url": "https://starlust.org/u-s-space-forces-secretive-payload-is-launching-on-spacexs-falcon-9-today-livestream-details-here/" },
+            { "label": "Noozhawk", "url": "https://www.noozhawk.com/vandenbergs-next-mission-spacex-rocket-in-line-as-wests-coast-80th-liftoff-of-2026/" }
+          ]
+        },
+        {
+          "headline": "Electron sets a small-lift cadence record with its 19th flight of the year",
+          "summary": "Rocket Lab launched an Electron from Mahia, New Zealand on Thanksgiving Day carrying a Synspective SAR satellite, making 19 orbital Electron flights in 2026 and beating last year's 18. The company says a few more missions are planned before the end of the year. For a vehicle in the sub-300 kg class, that cadence is the real product: Electron's economics depend on turning the pad and the Rutherford engine line fast rather than on payload mass.",
+          "sources": [
+            { "label": "Spaceflight Now", "url": "https://spaceflightnow.com/2026/11/28/rocket-lab-electron-launch-marks-new-record-for-small-lift-rocket/" },
+            { "label": "KeepTrack", "url": "https://keeptrack.space/space-brief/space-brief-2026-11-29" }
+          ]
+        },
+        {
+          "headline": "Voyager 1 is still carrier-only, two weeks after science data stopped",
+          "summary": "A Deep Space Network antenna at Canberra picked up Voyager 1's radio carrier but no science or engineering telemetry on Nov 14, days before the probe crossed one light-day from Earth on Nov 18, and NASA says \"the issue is still ongoing.\" Engineers are checking whether it connects to a two-day total comms loss in October that resolved itself, and the symptom resembles the 2023 fault NASA eventually traced to a single failed chip in one of the three onboard flight data subsystem computers. A claim circulating on X that a memory chip took about 3 percent of the computer's memory with it is unconfirmed by NASA.",
+          "sources": [
+            { "label": "CBS 8", "url": "https://www.cbs8.com/article/news/nation-world/voayger-1-one-light-day-stopped-transmitting-science-engineering-data/507-731b74f9-0a08-4e7e-969c-d20f4ee8c5f9" },
+            { "label": "Universe Magazine", "url": "https://universemagazine.com/en/voyager-1-stops-transmitting-data/" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tech, drones & defense",
+      "items": [
+        {
+          "headline": "The chip-control net tightens: Southeast Asia shipments halted, Blackwell racks found in Shanghai",
+          "summary": "Nvidia told Dell, Supermicro and other partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia under the Bureau of Industry and Security interim final rule that took effect Nov 19 and requires licenses for advanced chips to those countries plus Brazil, giving regional clouds with Chinese customers a 90-day license clock. In parallel, Chinese regulatory loan filings reportedly place a GB300 NVL72 rack at a Shanghai data center tied to Megaspeed, which denies wrongdoing; Commerce has probed the company since 2024, the Justice Department now leads it, the SEC is reportedly looking too, and Singapore police have an open case. The two threads are the same problem viewed from both ends: export rules are being rewritten around remote access and resale rather than physical borders.",
+          "sources": [
+            { "label": "Tom's Hardware", "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-stops-ai-gpu-shipments-to-southeast-asia-report-claims-data-centers-in-singapore-other-countries-in-trouble-as-commerce-department-requires-cloud-providers-to-obtain-export-license" },
+            { "label": "TechCrunch (Megaspeed)", "url": "https://techcrunch.com/2026/11/25/the-questions-jensen-huang-and-nvidia-will-still-have-to-answer-about-megaspeed/" },
+            { "label": "Daily Caller", "url": "https://dailycaller.com/2026/11/27/nvidia-chips-us-exports-megaspeed-alice-huang-shanghai-data-center/" }
+          ]
+        },
+        {
+          "headline": "DIU puts up $500 million for strike drones under $250,000 a copy",
+          "summary": "The Defense Innovation Unit opened Drone Dominance: Extended Range Strike Gauntlet II around Nov 26, with up to $500 million available for medium- and long-range one-way strike drones and $500,000 paid to every entrant that actually shows up and tests. Submissions close Dec 7. The per-unit price ceiling is the design driver: at a quarter of a million dollars with meaningful range, the airframe, seeker and guidance stack all have to come off commercial supply chains rather than traditional missile-grade hardware.",
+          "sources": [
+            { "label": "DroneXL", "url": "https://dronexl.co/2026/11/26/pentagon-diu-500-million-extended-range-strike-drones/" }
+          ]
+        },
+        {
+          "headline": "Pentagon courts Detroit for drone mass production, and buys a truck that charges them",
+          "summary": "The Pentagon confirmed on about Nov 24 that it is in preliminary talks with General Motors, Ford and major tier-one suppliers about producing military drone components, with no deal signed. Separately, the Army awarded next-generation tactical truck prototype contracts to Ford, GM Defense and BC Customs for a vehicle explicitly intended to act as a mobile battlefield charging station for drones. That second part is the more concrete signal: electrified ground vehicles are being specified as energy infrastructure for unmanned systems, which changes the alternator, pack sizing and thermal requirements rather than just the drivetrain.",
+          "sources": [
+            { "label": "Fox Business", "url": "https://www.foxbusiness.com/economy/pentagon-reportedly-talks-gm-ford-scale-us-military-drone-production" },
+            { "label": "WWMT", "url": "https://wwmt.com/news/nation-world/pentagon-confirms-preliminary-talks-with-gm-ford-on-drone-component-production-weapon" }
+          ]
+        },
+        {
+          "headline": "Part 108 BVLOS is still sitting at the White House with a statutory deadline a week out",
+          "summary": "As of late November the FAA's beyond-visual-line-of-sight rule remains a proposed rule, under OIRA review since July 10 with no Federal Register publication date; operators still need Part 107 waivers or exemptions to fly BVLOS. One reading of the statutory clock puts the publication deadline at Dec 7, 2026, and the June 2025 executive order's 240-day target of Feb 1, 2026 has long passed. Industry reporting points to one contested provision as the holdup: giving Part 108 aircraft presumptive right of way over crewed aircraft that are not electronically broadcasting position, which is a conformance and equipage fight as much as a legal one.",
+          "sources": [
+            { "label": "Drone Launch Academy", "url": "https://dronelaunchacademy.com/resources/part-108/" },
+            { "label": "UAS Dashboard", "url": "https://uasdashboard.com/guides/part-108-guide" },
+            { "label": "Sky.Trade", "url": "https://sky.trade/articles/part-108-bvlos-final-rule-stuck" }
+          ]
+        },
+        {
+          "headline": "Neuralink gets FDA clearance to run its first pivotal BCI trial",
+          "summary": "Neuralink announced on Nov 25 that the FDA authorized LINK, which it calls the first US pivotal trial of an implantable brain-computer interface, recruiting adults with severe paralysis from ALS to control digital devices from neural signals. More than 30 people have received the N1 implant to date across earlier feasibility studies. This is permission to run a pivotal study, not clearance to sell: the implant stays investigational, and no commercial date exists.",
+          "sources": [
+            { "label": "Engadget", "url": "https://www.engadget.com/2329008/neuralink-receives-fda-approval-for-brain-implant-trial-in-als-patients/" },
+            { "label": "Interesting Engineering", "url": "https://interestingengineering.com/health/neuralink-fda-approval-link-pivotal-brain-implant-trial" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Automotive & motorsport",
+      "items": [
+        {
+          "headline": "F1's path to the 2030 V8 comes with a hard freeze and dyno blackout dates",
+          "summary": "Details emerged this week of the transition plan: performance development of the current V6 hybrids would be frozen from the 13th round of the 2028 season, while work on the 2030 naturally aspirated V8s is barred from single-cylinder dyno testing until Oct 1, 2027 and from full-engine dyno running until Jul 1, 2028. Newcomers are exempt, so Cadillac and GM can start simulation work earlier, and the FIA's earlier white-label third-party engine idea has been dropped. The freeze is meant to stop a manufacturer with a strong current unit from pivoting early, and it forces a review of the ADUO catch-up allowance for underperforming suppliers; note that RaceFans quotes Laurent Mekies describing a 2029 freeze, so the exact date is not fully settled.",
+          "sources": [
+            { "label": "RaceFans", "url": "https://www.racefans.net/2026/11/28/formula-1-planning-new-engine-development-freeze-before-2030-rules-change/" },
+            { "label": "Crash.net", "url": "https://www.crash.net/f1/news/1111145/1/details-f1-engine-freeze-ahead-v8-return-emerge" },
+            { "label": "Yahoo Sports", "url": "https://sports.yahoo.com/f1/articles/fia-confirms-f1-engine-freeze-171513062.html" }
+          ]
+        },
+        {
+          "headline": "Russell takes Qatar pole and a Mercedes front-row lockout",
+          "summary": "George Russell put a 1:21.695 on the board at Lusail to beat teammate Kimi Antonelli by 0.128s, after Antonelli had topped all three practice sessions. Lando Norris starts third with Oscar Piastri fourth, and Isack Hadjar outqualified Max Verstappen for Red Bull, fifth to sixth, with Ferrari shut out of the top six as Charles Leclerc managed seventh and Lewis Hamilton ninth. With Antonelli's title already clinched at Mexico City, the remaining fight is for runner-up, where Verstappen sits on 304 points to Norris's 264. The race had not run at the time of writing.",
+          "sources": [
+            { "label": "RacingNews365", "url": "https://racingnews365.com/2026-f1-qatar-grand-prix-qualifying-results" },
+            { "label": "PlanetF1", "url": "https://www.planetf1.com/news/f1-results-qatar-grand-prix-2026-qualifying-lusail" },
+            { "label": "Motorsport Week", "url": "https://www.motorsportweek.com/2026/11/28/f1-2026-qatar-grand-prix-qualifying-results/" }
+          ]
+        },
+        {
+          "headline": "Ford reveals the GT41 LMDh for a 2027 Le Mans return",
+          "summary": "Unveiled at Ford Field in Detroit on Nov 26, the GT41 pairs a naturally aspirated 5.4-liter Coyote-derived V8 with the spec LMDh hybrid system on an Oreca chassis, with reported output around 670 hp under Hypercar class rules. Its first race is the WEC opener in Qatar in March, with US testing in December and January; Ford has confirmed it will skip IMSA in 2027, so no Rolex 24 or Sebring entry, and is evaluating a full IMSA campaign from 2028. Choosing a pushrod-era-lineage production V8 over a bespoke racing engine is a cost-cap and marketing decision as much as a performance one, since LMDh balance of performance flattens the powertrain differences anyway.",
+          "sources": [
+            { "label": "Motor Sport Magazine", "url": "https://www.motorsportmagazine.com/articles/sports-cars/ford-reveals-gt41-le-mans-hypercar-all-you-need-to-know/" },
+            { "label": "Ford Racing", "url": "https://www.fordracing.com/hypercar/press-release" },
+            { "label": "Magneto", "url": "https://www.magnetomagazine.com/articles/ford-gt41-hypercar-2027-le-mans-return/" }
+          ]
+        },
+        {
+          "headline": "Stellantis pulls the plug on its WEC and Formula E factory programs",
+          "summary": "Announced Nov 24, the group is ending factory-backed FIA world championship racing: Peugeot's WEC effort stops immediately, while Citroen and Opel leave Formula E at the end of the 2027 season. NASCAR survives the cut, and Stellantis says it will refocus on customer racing and high-performance road cars. Formula E takes the harder hit, leaving Porsche, Jaguar and Nissan as its most recognizable manufacturers just as Stellantis walks away from the series' electrification argument.",
+          "sources": [
+            { "label": "The Race", "url": "https://www.the-race.com/business/stellantis-ends-peugeot-wec-citroen-open-formula-e-projects/" },
+            { "label": "Torque Cafe", "url": "https://torquecafe.com/stellantis-ends-wec-formula-e-programs/" }
+          ]
+        },
+        {
+          "headline": "EU vote on Tesla's Full Self-Driving slips again, to December 15",
+          "summary": "The European Commission pushed the technical committee meeting on Tesla Assisted Driving from Dec 1 to Dec 15 without giving a reason, and the agenda now flags the item \"with possible vote\" for the first time after two discussion-only sessions. Approval needs at least 15 of 27 member states representing 65 percent of EU population; twelve countries currently recognize the Dutch RDW national approval granted in April, Germany has signaled yes, and France and Sweden remain holdouts. Both Electrek and Automotive World read a 2027 slip as more likely than passage on the 15th.",
+          "sources": [
+            { "label": "Electrek", "url": "https://electrek.co/2026/11/25/eu-delays-tesla-fsd-vote-december-15-tcmv/" },
+            { "label": "Automotive World", "url": "https://www.automotiveworld.com/news/eu-delays-tesla-fsd-vote-again-now-15-december/" }
+          ]
+        }
+      ]
+    }
+  ],
+  "engineersCorner": {
+    "headline": "A 48-hour debug loop",
+    "body": "Voyager 1 crossed one light-day from Earth on Nov 18, which means every command sent to the stricken flight data subsystem takes about 24 hours to arrive and another 24 before any confirmation comes back. NASA is troubleshooting a 49-year-old computer 16 billion miles away with a two-day round trip per iteration, and the only signal currently coming home is an unmodulated carrier. For comparison, the FCC just authorized SpaceX to put up to one million Starmind satellites in low Earth orbit, roughly a fiftyfold increase over everything in orbit today, where the round trip is a few milliseconds."
+  },
+  "footnote": "Compiled from public reporting. Direct article fetches were blocked by this session's network policy, so items were cross-referenced across search summaries from multiple outlets; single-sourced or anonymously sourced figures are flagged in the text."
+}
