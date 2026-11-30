@@ -1,0 +1,171 @@
+{
+  "date": "2026-11-30",
+  "title": "Daily Briefing — Monday, November 30",
+  "coverage": "Covering roughly Nov 29-30, 2026, with a few items stretching to Nov 26-27 where the post-Thanksgiving weekend thinned the cycle. This session's network policy again blocks direct article fetches, so every item was assembled from search summaries cross-referenced across multiple outlets rather than read in full. Items resting on a single aggregator or an unconfirmed schedule listing are flagged in the text.",
+  "top": [
+    {
+      "headline": "Amodei delays Anthropic's next model by six weeks and asks Congress for a speed limit on AI building AI",
+      "summary": "In part two of his essay \"We Must Pace the Frontier,\" published today, Dario Amodei said Anthropic pushed pretraining of its next model from November to January to harden model-weight security and improve alignment, and proposed five legislative principles including a cap on recursive self-improvement. He says no safety incident triggered the delay, and that it will extend further if the work is not satisfactory by January."
+    },
+    {
+      "headline": "AWS re:Invent opens with Amazon positioning Trainium as merchant silicon against Nvidia",
+      "summary": "Reports today say Amazon is testing Trainium in third-party data centers and plans to sell ready-to-use Trainium systems to outside buyers starting late 2027, a direct move on Nvidia's customer base. The conference runs Nov 30 to Dec 4, with Matt Garman's keynote Tuesday and Sam Altman appearing; OpenAI already holds roughly 2 GW of Trainium3 and Trainium4 capacity."
+    },
+    {
+      "headline": "Shenzhou-23 lands with Pakistan's first astronaut, closing China's first joint crewed flight",
+      "summary": "The capsule touched down at Dongfeng in Inner Mongolia at 5:21 a.m. Beijing time Nov 30 (late Nov 29 U.S. Eastern), returning Zhang Zhiyuan, Li Jiaying and Pakistani astronaut Muhammad Zeeshan Ali after a 189-day mission. Commander Zhu Yangshu stayed aboard Tiangong to continue China's first year-long crewed stay."
+    }
+  ],
+  "sections": [
+    {
+      "name": "AI",
+      "items": [
+        {
+          "headline": "Anthropic slows its own frontier and publishes a regulatory blueprint",
+          "summary": "Amodei's essay commits Anthropic to a six-week pretraining delay, a 14-day waiting period after training any frontier-advancing model before it may be pointed at research to improve future models (safety, alignment and security work exempted), and moving over 100 more staff into safety and security roles. The five proposed principles are pre-training risk assessments, mandatory testing and auditing, embedded independent evaluators, a speed limit on recursive self-improvement, and pacing the frontier via compute limits or capability thresholds tied to safety measures. The notable engineering claim is that weight security, not capability, is the gating item.",
+          "sources": [
+            { "label": "Longbridge", "url": "https://longbridge.com/en/news/307219859" },
+            { "label": "AI Parabellum", "url": "https://aiparabellum.com/anthropic-delays-next-model-pretraining-six-weeks-amodei/" }
+          ]
+        },
+        {
+          "headline": "Amazon takes Trainium outside AWS, and the cost gap is the argument",
+          "summary": "Amazon plans to ship Trainium systems to third-party data centers from late 2027, with Trainium4 designed as an ASIC that sits alongside Nvidia GPUs rather than wholly replacing them. SemiAnalysis pegs a Trainium3 at roughly $20,000 to $25,000 against about $53,000 for an Nvidia GB200, which is the whole pitch. Chip chief Peter DeSantis flagged the constraint plainly: securing enough TSMC capacity remains the key challenge, and Amazon still intends to deploy over a million Nvidia GPUs.",
+          "sources": [
+            { "label": "TrendForce", "url": "https://www.trendforce.com/news/2026/11/30/news-amazon-reportedly-pushes-direct-ai-chip-sales-to-rival-nvidia-tsmc-3nm-capacity-could-pose-a-challenge/" },
+            { "label": "Technology.org", "url": "https://www.technology.org/2026/11/30/amazon-trainium-ai-chips-outside-aws-late-2027-sales/" }
+          ]
+        },
+        {
+          "headline": "OpenAI countersues Apple over AI hardware trade secrets and supplier pressure",
+          "summary": "Filed Nov 27 in federal court in San Jose, OpenAI's 12 counterclaims lead with federal Defend Trade Secrets Act misappropriation and add interference with supplier contracts plus two California unfair-competition counts. OpenAI alleges Apple pressured shared suppliers to disclose project personnel and drop partnerships, and that a former Apple employee who joined in December 2025 had access to unreleased hardware information. Apple called it a transparent attempt to distract; trial on Apple's July suit is set for July 2027.",
+          "sources": [
+            { "label": "PYMNTS", "url": "https://www.pymnts.com/news/artificial-intelligence/2026/openai-countersuit-accuses-apple-of-stealing-trade-secrets/" },
+            { "label": "Interesting Engineering", "url": "https://interestingengineering.com/culture/openai-sues-apple-trade-secrets-supplier-dispute" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Space",
+      "items": [
+        {
+          "headline": "Shenzhou-23 returns after 189 days, with a year-long mission still running above",
+          "summary": "Undocking came at 11:42 p.m. Beijing time Sunday, following an in-orbit handover with the Shenzhou-24 crew on Saturday, with landing at Dongfeng about six hours later. Because Ali flew a short mission, he had to come home with two of the three Shenzhou-23 crew, which is why commander Zhu Yangshu remained aboard Tiangong. Medical teams reported all three returnees in good health, and Xinhua called the mission a complete success.",
+          "sources": [
+            { "label": "Xinhua", "url": "https://english.news.cn/20261130/96c33044685c4308b640893a42f2b1f1/c.html" },
+            { "label": "SpacePolicyOnline", "url": "https://spacepolicyonline.com/news/pakistans-first-astronaut-returns-to-earth-on-shenzhou-23/" }
+          ]
+        },
+        {
+          "headline": "Long March 6C puts four satellites up from Taiyuan",
+          "summary": "The launch went at 03:53 UTC Nov 29 from Taiyuan, carrying Zhongke-12 and Zhongke-13 plus two satellites built to test space-based cloud computing technologies. The on-orbit cloud payloads are the interesting part: moving processing off the ground shortens the downlink burden for data-heavy remote sensing.",
+          "sources": [
+            { "label": "AzerNews", "url": "https://www.azernews.az/region/268352.html" },
+            { "label": "Space Launch Schedule", "url": "https://www.spacelaunchschedule.com/launch/long-march-6c-4-satellites/" }
+          ]
+        },
+        {
+          "headline": "USSF-380 was slated to fly from Vandenberg overnight, with no confirmation yet",
+          "summary": "Schedule listings put the classified Space Force Falcon 9 at roughly 02:14 UTC Nov 30 from Vandenberg, after an earlier Nov 29 slot. Observers infer from stage drop-zone locations that the payload is a batch of LEO satellites on SpaceX's Starshield bus, which is an inference rather than an official statement. Treat both the launch status and the payload as unconfirmed; the aggregators lag actual liftoffs.",
+          "sources": [
+            { "label": "Space Launch Schedule (Vandenberg)", "url": "https://www.spacelaunchschedule.com/category/vandenberg-sfb/" }
+          ]
+        },
+        {
+          "headline": "New Glenn's return to flight is now early 2027, with a new third stage in the mix",
+          "summary": "Blue Origin has pushed the next New Glenn launch to January at the earliest, with CEO Dave Limp telling staff to expect early 2027, as the company rebuilds the Florida pad wrecked by the May 28 static-fire explosion. Alongside the slip it unveiled a new third stage, GS3, and on Nov 25 signed EnduroSat for two missions, the first not until 2029. The pad, not the vehicle, is the critical path.",
+          "sources": [
+            { "label": "CNBC", "url": "https://www.cnbc.com/2026/11/05/blue-origin-launch-new-glenn.html" },
+            { "label": "The Register", "url": "https://www.theregister.com/offbeat/2026/11/06/blue-origin-unveils-more-thrust-less-haste-as-new-glenn-slips-to-2027/5308138" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tech, drones & defense",
+      "items": [
+        {
+          "headline": "Nvidia expands export-control compliance as the China net tightens on foundries",
+          "summary": "Nvidia said today it is ramping up its national security and export-control compliance programs under heightened federal scrutiny, having already halted H200 shipments to China. The squeeze now reaches the fabs: TSMC can no longer supply Chinese customers at 16nm and below, and Samsung has paused some shipments pending license applications. New licensing requirements also extend to advanced-chip exports to Singapore, Malaysia, Thailand, Indonesia and Brazil, closing the transshipment and remote-access routes.",
+          "sources": [
+            { "label": "TechBuzz", "url": "https://www.techbuzz.ai/articles/nvidia-expands-export-controls-after-congressional-probe" },
+            { "label": "AppleInsider", "url": "https://appleinsider.com/articles/26/11/20/apple-supplier-tsmc-cuts-off-china-chip-orders-amid-tighter-export-controls" }
+          ]
+        },
+        {
+          "headline": "Part 108 BVLOS hits its statutory deadline in one week, still unpublished",
+          "summary": "The FAA sent the final rule to OIRA on July 10 and the review record still showed it pending as of early November. Section 930 of the 2024 FAA Reauthorization Act requires the final rule within 16 months of the Aug 7, 2025 proposal, which lands on Dec 7, 2026. Even on-time publication is not the same as effectiveness, so routine BVLOS work still runs on Part 107 waivers for now.",
+          "sources": [
+            { "label": "Sky.Trade", "url": "https://sky.trade/articles/part-108-bvlos-final-rule-stuck" },
+            { "label": "FlyCRE", "url": "https://www.flycre.com/blog/bvlos-rule-part-108-orange-county.html" }
+          ]
+        },
+        {
+          "headline": "Joby and Archer slip first passenger service to 2027",
+          "summary": "Both companies have moved initial U.S. passenger eVTOL operations into 2027. Joby said on Nov 4 it had completed a wide range of for-credit testing with the FAA in stage five, the final stage of type certification, and raised 2026 revenue guidance to $135-140 million; Archer received a Market Survey Special Airworthiness Certificate on Nov 9 and is moving to buy Boeing's Wisk, Insitu and SkyGrid units. Both stocks sat near 52-week lows today, with Archer holding $785 million cash against about $5 million in quarterly revenue.",
+          "sources": [
+            { "label": "AIN", "url": "https://www.ainonline.com/aviation-news/futureflight/2026-11-10/joby-and-archer-push-evtol-passenger-flights-2027" },
+            { "label": "AVweb", "url": "https://avweb.com/aviation-news/joby-archer-initial-passenger-ops-2027/" }
+          ]
+        },
+        {
+          "headline": "A new Indiana flight test site opens military drone testing in live airspace",
+          "summary": "Terre Haute Regional Airport has opened as a flight test site letting defense contractors and university teams fly unmanned aircraft in active, non-segregated airspace rather than restricted ranges. Testing autonomy against real cooperative traffic is the hard part of the certification problem, so shared-airspace access matters more than range acreage.",
+          "sources": [
+            { "label": "Army Recognition", "url": "https://www.armyrecognition.com/news/army-news/2026/u-s-opens-new-indiana-flight-test-site-to-accelerate-military-drone-trials-in-live-airspace" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Automotive & motorsport",
+      "items": [
+        {
+          "headline": "Antonelli wins in Qatar as floor damage ends Russell's race for the win",
+          "summary": "Kimi Antonelli took his tenth win of the season at Lusail ahead of Russell by 31.476s, with Oscar Piastri third. Russell picked up significant floor damage on lap two, and once he made his final stop Antonelli simply drove away: a reminder of how much of a modern car's lap time lives in undisturbed underbody flow. Verstappen's fourth place locked up second in the drivers' championship, 111 points behind Antonelli's 427.",
+          "sources": [
+            { "label": "Formula 1", "url": "https://www.formula1.com/en/latest/article/antonelli-wins-qatar-grand-prix-as-car-damage-denies-mercedes-team-mate-russell-a-shot-at-victory.61oCN0LccWDDdxuxJJo8nT" },
+            { "label": "RaceFans", "url": "https://www.racefans.net/2026/11/29/2026-qatar-grand-prix-race-result-and-championship-points/" }
+          ]
+        },
+        {
+          "headline": "Red Bull and McLaren go to Abu Dhabi dead level on 456 points",
+          "summary": "Third in the constructors' championship is the last prize left, and the two teams are tied, with Red Bull holding the position on countback by four wins to three. McLaren needs to outscore Red Bull by a single point to take it; Andrea Stella put the target exactly that way. Ferrari sealed second via Hamilton's sixth and Leclerc's seventh in Qatar.",
+          "sources": [
+            { "label": "BVM Sports", "url": "https://bvmsports.com/2026/11/30/f1-abu-dhabi-finale-red-bull-and-mclaren-tied-for-third/" },
+            { "label": "F1-Fansite", "url": "https://www.f1-fansite.com/f1-news/verstappen-locks-p2-while-mclaren-and-red-bull-stay-level/" }
+          ]
+        },
+        {
+          "headline": "BMW recalls 720,796 vehicles again for a water pump connector that can burn parked cars",
+          "summary": "NHTSA campaign 26V733 covers 14 model lines from 2012-2018 and supersedes 2024's 24V608, because roughly 10 incidents occurred in cars already repaired under the earlier remedy. Material degradation at the connector lets moisture in and can short the circuit even with the vehicle switched off, so NHTSA is telling owners to park outside and away from structures. BMW is still developing the new fix; owner letters are expected around Dec 25.",
+          "sources": [
+            { "label": "Motor1", "url": "https://www.motor1.com/news/815578/bmw-recall-26v733000-warning/" },
+            { "label": "S&P Global AutoTechInsight", "url": "https://autotechinsight.spglobal.com/news/5277602/bmw-recalls-nearly-720800-vehicles-in-north-america-to-fix-issue-with-faulty-water-pump" }
+          ]
+        },
+        {
+          "headline": "Tesla puts Cybercab in private hands at $29,990 plus a mandatory $299 monthly subscription",
+          "summary": "Orders have opened to buyers at $29,990 before taxes with a non-refundable $1,000 deposit, first deliveries targeted for December in Austin. The catch is architectural: the car is geofenced to the areas where Robotaxi already operates, and the required $299-a-month Autonomy Subscription makes it unusable without an active service plan. Musk himself called the fee too high, suggesting roughly $115 would be consistent with FSD plus connectivity pricing on other models; NHTSA asked Tesla two months ago to explain how the vehicle is street legal.",
+          "sources": [
+            { "label": "InsideEVs", "url": "https://insideevs.com/news/815473/tesla-cybercab-pricing-sales-announced/" },
+            { "label": "CarScoops", "url": "https://www.carscoops.com/2320154/tesla-cybercab-on-sale-price/" }
+          ]
+        },
+        {
+          "headline": "Stellantis recalls 82,843 Ram 1500 Classic pickups over ABS software",
+          "summary": "The campaign covers 2022-2024 Ram 1500 Classic trucks, where anti-lock brake software faults can raise crash risk. It is a software remedy on a truck line that was already running on an older platform, and it adds to a year in which Stellantis has recalled vehicles in the hundreds of thousands while absorbing roughly $1.7 billion in tariff costs.",
+          "sources": [
+            { "label": "Fox Business (auto)", "url": "https://www.foxbusiness.com/category/auto" }
+          ]
+        }
+      ]
+    }
+  ],
+  "engineersCorner": {
+    "headline": "The AI buildout's real number is cost per accelerator, not FLOPS",
+    "body": "SemiAnalysis puts a Trainium3 at roughly $20,000-$25,000 against about $53,000 for an Nvidia GB200. That is better than a 2x spread on acquisition cost, which is why Amazon can credibly sell a slower part as merchant silicon: for a training cluster at fixed capital budget, you buy chips until the money runs out, so performance per dollar sets cluster throughput and raw per-chip performance does not. The binding constraint is further upstream anyway. Amazon's own chip chief says TSMC capacity, not design, is the limiting factor."
+  },
+  "footnote": "Compiled from public reporting, cross-referenced across outlets. Direct article fetching was blocked this session, so items were assembled from search summaries; unconfirmed items are flagged."
+}
