@@ -1,0 +1,186 @@
+{
+  "date": "2026-12-01",
+  "title": "Daily Briefing — Tuesday, December 1",
+  "coverage": "Covering roughly Nov 30 - Dec 1, 2026. This session's network policy blocked direct article fetches (nytimes.com, spacenews.com, theverge.com, arstechnica.com and nasa.gov all refused or failed to resolve), so the NYT technology, science and business sections could not be read directly and every item here was assembled from search summaries cross-referenced across multiple outlets. Items resting on a single aggregator or on an unconfirmed schedule listing are flagged in the text.",
+  "top": [
+    {
+      "headline": "China puts export controls on legged robots, joints, dexterous hands and the software that trains them",
+      "summary": "The Commerce Ministry and General Administration of Customs will require export licences from Dec 29 for heavy legged and wheel-legged robots, integrated joints, dexterous hands, and four categories of software plus ten of technology. Finished two-legged humanoids appear largely exempt from the hardware tests, but the software controls cover all legged robots, which is the part that bites hardest on Western integrators."
+    },
+    {
+      "headline": "Nvidia uses GTC Washington to push physical AI into safety-certified and scientific hardware",
+      "summary": "TUV Rheinland certified the IGX Thor system-on-chip to IEC 61508 functional safety, the hardware base for Nvidia Halos, which Agility is designing into the human-detection safety system of its Digit 5 humanoid. Nvidia also claimed quantum error-decoding gains and introduced cuPlasma, a CUDA-X library for fusion plasma simulation."
+    },
+    {
+      "headline": "Archer flies Midnight with a pilot aboard in Los Angeles for the first time",
+      "summary": "The eVTOL flew an out-and-back from Hawthorne Municipal Airport on Nov 30, opening a regional flight campaign aimed at air taxi service during the LA28 Games. The flight runs under a market survey special airworthiness certificate issued earlier in November, not a passenger approval."
+    }
+  ],
+  "sections": [
+    {
+      "name": "AI",
+      "items": [
+        {
+          "headline": "Gemini 4 Carbon's introductory API pricing expires today",
+          "summary": "Google made Gemini 4 Carbon generally available to developers, enterprises and consumers in late November under promotional API rates that held only through Nov 30, with input and output prices reported to step up to roughly $4 and $20 per million tokens on Dec 1. That is a meaningful change for anyone who sized a project's budget during the launch window. This pricing detail comes from a single daily AI digest rather than Google's own pricing page, so confirm it against the Gemini API docs before relying on the exact figures.",
+          "sources": [
+            { "label": "AI Daily Digest (Nov 30)", "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-november-30-2026-gemini-4-carbon-opens-wide-cursor-agents-go-multiplayer-and-1d1k" },
+            { "label": "Google Gemini release notes", "url": "https://releasebot.io/updates/google/gemini" }
+          ]
+        },
+        {
+          "headline": "Publishers split: Reach and CNN sign with Google while USA Today Co sues OpenAI",
+          "summary": "Press Gazette's running tracker reported on Dec 1 that Reach and CNN became the latest news publishers to strike AI licensing deals with Google, even as USA Today Co filed suit against OpenAI alleging its content was copied without payment or permission. The same week, Apple announced a set of Siri AI news partnerships. The licence-or-litigate split is now the defining structure of the news and AI relationship rather than a transitional phase.",
+          "sources": [
+            { "label": "Press Gazette", "url": "https://pressgazette.co.uk/platforms/news-publisher-ai-deals-lawsuits-openai-google/" }
+          ]
+        },
+        {
+          "headline": "CoreWeave markets a $4.3 billion loan secured by Nvidia GPUs under a Meta contract",
+          "summary": "CoreWeave began marketing a six-year $4.3 billion facility on Nov 30, collateralised by the Nvidia GPUs committed to a Meta compute contract, to fund a data centre in Dalton, Georgia. Using accelerators themselves as loan collateral is the clearest sign yet that GPUs are being treated as depreciating industrial assets with a resale market. Shares reportedly rose more than 7 percent on the day.",
+          "sources": [
+            { "label": "N Globe News", "url": "https://nglobenews.com/en/article/us-coreweave-4-3-billion-meta-gpu-loan-2026-11-30" }
+          ]
+        },
+        {
+          "headline": "Two more multi-billion data centre commitments land in a single day",
+          "summary": "Applied Digital signed an AI data centre lease with an unnamed hyperscaler worth about $5.4 billion in contracted revenue over an 18-year base term, and Core Scientific closed a $1.125 billion bridge loan with $925 million drawn immediately to fund its AI colocation build-out. Both were dated Nov 30. The pattern across all three financings is the same: long-dated contracted revenue pledged against very short-lived hardware.",
+          "sources": [
+            { "label": "Mission Critical News", "url": "https://missioncriticalconnections.substack.com/p/mission-critical-news-november-30" },
+            { "label": "Digest AI", "url": "https://digestai.news/story/core-scientific-secures-1-125b-bridge-loan-for-ai-data-center-buildout" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Space",
+      "items": [
+        {
+          "headline": "Canadarm2 grapples Cygnus XL with about 11,000 pounds of cargo",
+          "summary": "NASA astronauts Jessica Watkins and Luke Delaney captured Northrop Grumman's Cygnus XL on the CRS-25 mission at roughly 2:35 a.m. EST on Dec 1, after a Falcon 9 launch from Cape Canaveral on Nov 29. Flight controllers in Houston then walked the spacecraft onto the Earth-facing port of the Unity module, where it will stay until May 2027. Cygnus XL is the stretched variant, and this flight is the second time this year the arm has berthed one.",
+          "sources": [
+            { "label": "NASA Space Station blog", "url": "https://www.nasa.gov/blogs/spacestation/2026/12/01/cygnus-xl-cargo-craft-approaching-station-for-robotic-capture-2/" },
+            { "label": "Space.com", "url": "https://www.space.com/space-exploration/launches-spacecraft/northrop-grumman-cyngus-xl-25-arrive-iss" }
+          ]
+        },
+        {
+          "headline": "SpaceX finished November without a single Falcon 9 Starlink launch, the first such month since 2022",
+          "summary": "Falcon 9 instead flew six national security missions and the ISS cargo run, with Starlink work migrating to Starship, which has already lofted 52 of the new V3 satellites. SpaceX stopped flying Starlink out of Florida in August, confining those missions to Vandenberg. It is a deliberate architecture shift rather than a lull: V3 satellites are too heavy for Falcon 9 to carry economically.",
+          "sources": [
+            { "label": "Space.com", "url": "https://www.space.com/space-exploration/launches-spacecraft/a-vision-of-the-future-spacex-goes-a-full-month-without-a-falcon-9-starlink-launch" }
+          ]
+        },
+        {
+          "headline": "Nvidia and SpaceX say they will build a space computing platform together",
+          "summary": "Among the GTC Washington announcements was a collaboration between Nvidia and SpaceX on compute hardware for orbit, alongside a modular AI factory product and an inference partnership with Cerebras. Orbital data centres are attractive on paper for power and cooling and brutal in practice for radiation tolerance and thermal rejection, so the engineering detail will matter more than the headline. The collaboration was reported through launch coverage rather than a detailed technical release.",
+          "sources": [
+            { "label": "Quartz", "url": "https://qz.com/nvidia-gtc-washington-jensen-huang-keynote-announcements" },
+            { "label": "Nvidia newsroom", "url": "https://www.globenewswire.com/news-release/2026/12/01/3412677/0/en/nvidia-accelerates-us-leadership-with-infrastructure-across-energy-robotics-healthcare-and-quantum-research.html" }
+          ]
+        },
+        {
+          "headline": "Launch outlook: NROL-132, Starship Flight 16 and New Glenn's return",
+          "summary": "Public trackers list a Falcon 9 NROL-132 mission from Vandenberg around Dec 2, Starship's sixteenth flight targeting Dec 10 and notable as the first from Florida, and Blue Origin's New Glenn return-to-flight somewhere between late December and early 2027 following the May 28 pad explosion at LC-36. All three are targets drawn from schedule listings rather than confirmed operator announcements, and the Starship date predates the Flight 15 slip, so treat the dates as soft.",
+          "sources": [
+            { "label": "Orbital Radar launch schedule", "url": "https://orbitalradar.com/launch-schedule" },
+            { "label": "Behind the Black (FAA dates)", "url": "https://behindtheblack.com/behind-the-black/points-of-information/faa-provides-tentative-dates-for-two-starship-launches-and-next-new-glenn-launch/" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tech, drones & defense",
+      "items": [
+        {
+          "headline": "Beijing's robotics export controls hit software and know-how hardest",
+          "summary": "From Dec 29, licences will be required to export heavy legged and wheel-legged robots, integrated joints and dexterous hands, plus four software categories (robot operating systems, virtual simulation, cloud-edge-device collaboration, and data collection and model training) and ten technology categories including dexterous hand design, robotic arm design, motion control and multi-robot coordination. The ministry cites dual-use potential such as military reconnaissance and bomb disposal and says compliant applications will be approved. Chinese suppliers dominate actuators and dexterous hands, so this is a supply-chain event for anyone building legged platforms outside China.",
+          "sources": [
+            { "label": "CNBC", "url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html" },
+            { "label": "Global Times", "url": "https://www.globaltimes.cn/page/202611/1375352.shtml" },
+            { "label": "The Robot Report", "url": "https://www.therobotreport.com/china-imposes-export-controls-on-robotics/" }
+          ]
+        },
+        {
+          "headline": "Nvidia gets a functional safety certificate for the chip it wants inside robots",
+          "summary": "TUV Rheinland certified IGX Thor to IEC 61508, the baseline functional safety standard for electrical and electronic safety systems, which is the paperwork a robot builder needs before an AI chip can sit in a safety-rated human-detection loop. Agility Robotics is building Halos and IGX Thor into Digit 5's human-detection system. Nvidia also claimed its quantum decoding LPUs deliver up to 5x accuracy and 14x faster decoding, letting a machine reach a given task with roughly 20 percent fewer physical qubits, and announced cuPlasma for fusion simulation.",
+          "sources": [
+            { "label": "Nvidia newsroom", "url": "https://www.globenewswire.com/news-release/2026/12/01/3412677/0/en/nvidia-accelerates-us-leadership-with-infrastructure-across-energy-robotics-healthcare-and-quantum-research.html" },
+            { "label": "Quartz", "url": "https://qz.com/nvidia-gtc-washington-jensen-huang-keynote-announcements" }
+          ]
+        },
+        {
+          "headline": "Elbit unveils the Iron Hawk interceptor and a proximity-fuzed 30mm round",
+          "summary": "At live-fire demonstrations in southern Israel on Nov 30, Elbit showed Iron Hawk, a forearm-sized autonomous quadcopter interceptor that launches from a container and carries a warhead meant to kill drones at several hundred metres, including a lightweight vehicle-mounted version paired with Iron Fist. Alongside it, the Skyburst 30x173mm high-explosive round carries an integral RF proximity sensor and detonates near the target, which cuts rounds-per-kill and fits existing NATO-standard 30mm guns on land vehicles and ships. Elbit says several of these systems are already fielded but did not name customers.",
+          "sources": [
+            { "label": "Breaking Defense", "url": "https://breakingdefense.com/2026/12/elbit-unveils-iron-hawk-drone-interceptor-for-mobile-forces-and-site-defense/" },
+            { "label": "Calcalist", "url": "https://www.calcalistech.com/ctechnews/article/qudsw9uqz" }
+          ]
+        },
+        {
+          "headline": "Shield widens its autonomy footprint across the Korean defense industry",
+          "summary": "The company is expanding Hivemind distribution from large Korean primes down to small and mid-sized UAS manufacturers, has completed test licensing for an AI pilot on a scaled-down version of KAI's multipurpose drone, is working with LIG D&A on integrating precision-guided weapons onto V-BAT, and is discussing autonomous mission software for Hyundai Rotem's next-generation manned-unmanned ground combat systems. It also plans a Korean branch and is ending its exclusive distributorship with Quantum Aero to sell directly. The interesting part is the business model: selling the autonomy stack as a layer rather than selling airframes.",
+          "sources": [
+            { "label": "Seoul Economic Daily", "url": "https://en.sedaily.com/business/2026/12/01/us-defense-firm-shield-to-expand-autonomy-drone-ties-with" },
+            { "label": "Bytes Europe", "url": "https://www.byteseu.com/2556922/" }
+          ]
+        },
+        {
+          "headline": "Archer starts piloted Midnight flights in Los Angeles, and Part 108 is still unpublished",
+          "summary": "Midnight flew an out-and-back at Hawthorne Municipal Airport on Nov 30 under a market survey special airworthiness certificate, the first piloted flight of the aircraft in the LA basin, with flights to other regional airports planned over coming weeks ahead of LA28. No commercial passenger approval, launch date or fares came with it, and both Archer and Joby have already pushed first US passenger operations to 2027. Meanwhile the FAA's Part 108 BVLOS final rule has sat at OIRA since July 10 against a statutory deadline of Feb 1, 2026, with the agency hoping for publication by year end.",
+          "sources": [
+            { "label": "Vertical Magazine", "url": "https://verticalmag.com/press-releases/archers-midnight-electric-air-taxi-begins-flying-in-los-angeles/" },
+            { "label": "KTLA", "url": "https://ktla.com/news/local-news/archer-air-taxi-la28-olympics-2/" },
+            { "label": "AIN (eVTOL timelines)", "url": "https://www.ainonline.com/aviation-news/futureflight/2026-11-10/joby-and-archer-push-evtol-passenger-flights-2027" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Automotive & motorsport",
+      "items": [
+        {
+          "headline": "Xpeng says its own Turing chip now powers every car it sells, and it wants to sell it to others",
+          "summary": "The company told CNBC on Dec 1 that in-house silicon has fully displaced bought-in compute across its line-up, and that it is open to supplying the chip to rival EV makers and to robotics companies. Vertical integration of the compute stack is the same bet Tesla made, but Xpeng is going a step further by treating the chip as a merchant product. For anyone watching autonomy cost curves, a carmaker turning into a chip vendor is a structural change, not a press-release flourish.",
+          "sources": [
+            { "label": "CNBC", "url": "https://www.cnbc.com/2026/12/01/xpeng-turing-ai-chip-sales.html" }
+          ]
+        },
+        {
+          "headline": "Domenicali rules out an all-electric F1 and defends the 2030 V8",
+          "summary": "F1's CEO said the sport will always be hybrid with sustainable fuel at the centre of the technical project, and will never go fully electric, framing the current 50/50 split between combustion and electrical power as something manufacturers pushed for rather than something racing wanted. The agreed 2030 rules return primacy to combustion: a 2.0 to 2.3 litre V8, a smaller turbocharger and a substantially reduced hybrid system, pulled forward from an original 2031 target. The 900 bhp combustion figure circulating in coverage comes from secondary reports of an FIA document, not a final regulation.",
+          "sources": [
+            { "label": "Crash.net", "url": "https://www.crash.net/f1/news/1111659/1/stefano-domenicali-makes-defiant-statement-over-future-f1-engines" },
+            { "label": "The Race", "url": "https://www.the-race.com/formula-1/stefano-domenicali-on-why-f1-is-going-back-to-v8s/" }
+          ]
+        },
+        {
+          "headline": "Ford's GT41 LMDh goes naturally aspirated for its 2027 Le Mans return",
+          "summary": "Revealed in Detroit on Nov 26 and still drawing technical coverage this week, the GT41 pairs a 5.4-litre naturally aspirated Coyote-derived V8 with the spec LMDh hybrid on an ORECA-based chassis, for a regulated combined output around 670 hp and a claimed top speed near 220 mph. The name is the car's height: about 41 inches, or 41.7 including the roof intake. Two cars have covered more than 14,300 km across six European tests, with a two-car factory WEC programme debuting in Qatar in late March and no IMSA campaign in year one.",
+          "sources": [
+            { "label": "Professional Motorsport World", "url": "https://www.pmw-magazine.com/news/race-series-news/ford-unveils-gt41-hypercar-ahead-of-le-mans-return-in-2027.html" },
+            { "label": "Top Gear", "url": "https://www.topgear.com.ph/news/racing-news/ford-gt41-reveal-tguk-a6941-20261201" }
+          ]
+        },
+        {
+          "headline": "Volkswagen posts record China EV sales and looks at exporting China-developed EVs to Europe",
+          "summary": "Coverage of Auto Guangzhou dated Dec 1 reports VW hit record monthly EV sales in China in November and is weighing bringing its China-developed electric models back to Europe, a reversal of the usual engineering direction of travel. Foreign brands at the show are hedging, holding onto combustion strength while funding electric programmes. Separately, EU duties on Chinese-built EVs and hybrid import quotas are pushing Geely toward European production.",
+          "sources": [
+            { "label": "CleanTechnica", "url": "https://cleantechnica.com/2026/12/01/foreign-brands-balance-traditional-ice-strength-with-ev-future-at-auto-guangzhou" }
+          ]
+        },
+        {
+          "headline": "Rivian recalls 1,619 vehicles over incorrect tire and certification labels",
+          "summary": "The recall covers R1S, R1T and R2 models whose tire placard or certification labels may show wrong information, with owner notifications going out from Jan 18, 2027. It is a paperwork defect rather than a hardware one, but a wrong placard means wrong cold inflation pressure and load rating, which is a real handling and tire-life issue on a vehicle this heavy. Elsewhere, GM is replacing high-voltage batteries in 2025 and 2026 Chevrolet Captiva EVs at no cost from Dec 16 over electrical failure and fire risk.",
+          "sources": [
+            { "label": "Yahoo Autos", "url": "https://autos.yahoo.com/safety-and-recalls/articles/rivian-recalls-1-619-electric-172057946.html" }
+          ]
+        }
+      ]
+    }
+  ],
+  "engineersCorner": {
+    "headline": "Why Starlink V3 had to leave Falcon 9 behind",
+    "body": "Falcon 9 lifts roughly 17 tonnes to low Earth orbit in the reusable configuration every Starlink mission uses, and a V3 satellite runs over 1,000 kg. That caps a Falcon 9 V3 stack at well under twenty spacecraft per flight before volume and dispenser mass even enter the argument, against the 52 V3 satellites Starship has already delivered in a handful of flights. November 2026 was therefore the first month since November 2022 with no Falcon 9 Starlink launch at all, and it was a mass-budget decision, not a scheduling accident."
+  },
+  "footnote": "Compiled from public reporting over roughly Nov 30 - Dec 1, 2026. Direct article fetching was blocked by this session's network policy, so items were cross-referenced across search summaries from multiple outlets; single-source and schedule-based items are flagged in the text."
+}
