@@ -1,0 +1,316 @@
+{
+  "date": "2026-12-02",
+  "title": "Daily Briefing — Wednesday, December 2",
+  "coverage": "Covering roughly Dec 1 - Dec 2, 2026, with two items from Nov 30 that broke late and were not covered yesterday. This session's network policy blocked direct article fetches (nytimes.com refused and flightglobal.com would not resolve), so the NYT technology, science and business sections could not be read directly; every item here was assembled from search summaries cross-referenced across multiple outlets, and figures resting on a single report are flagged in the text.",
+  "top": [
+    {
+      "headline": "Amazon answers the frontier labs with an open-weight model and a purpose-built decode chip",
+      "summary": "At re:Invent on Dec 1, AWS released Ergo, an open-weight model for agentic coding under a free license on Hugging Face, and unveiled Trainium3SR, which pairs Trainium3 with an SRAM-based companion chip that handles only the token-by-token decode step of inference. Ergo runs above 400 tokens/sec on Trainium3 and an Ergo Turbo variant reportedly hits 2,200 tokens/sec on Trainium3SR, roughly a 5x jump that targets the exact bottleneck agentic workloads hit hardest."
+    },
+    {
+      "headline": "Ford ends car production in Germany after 95 years",
+      "summary": "Reuters reported Dec 1 that Ford will stop building vehicles at Cologne-Niehl in mid-2028, affecting around 2,300 jobs, while keeping parts and component work on site. Ford cited high costs, Chinese competition and European EV regulation, and said there was no longer a viable path to profitable vehicle production there - a blunt verdict on the economics of the 2 billion euro EV plant it opened only three years ago."
+    },
+    {
+      "headline": "Two collaborative combat aircraft weapons firsts land in the same 24 hours",
+      "summary": "General Atomics' YFQ-42A Vengeance fired an AIM-120 from an internal weapons bay over the Mojave, the first internal-bay air-to-air shot by a CCA-class aircraft, and Boeing's MQ-28 Ghost Bat released a GBU-39/B Small Diameter Bomb at Point Mugu in its first air-to-ground test. Both aircraft flew the profiles autonomously with a human authorizing the release, which is the autonomy architecture the whole CCA program rests on."
+    }
+  ],
+  "sections": [
+    {
+      "name": "AI",
+      "items": [
+        {
+          "headline": "AWS releases Ergo as an open-weight model and prices it aggressively on Bedrock",
+          "summary": "Amazon unveiled Ergo at re:Invent on Dec 1, an open-weight model aimed at agentic coding and knowledge work that developers can download from Hugging Face and run anywhere. On Bedrock it lists at $1 per million input tokens and $3 per million output tokens, and Amazon claims it ranks first or second on its own benchmarks behind China's Kimi. Amazon also previewed Trainium4 for the second half of 2027 with ten times the FP4 compute of Trainium3, plus Graviton5 and Nitro v7.",
+          "sources": [
+            {
+              "label": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html"
+            },
+            {
+              "label": "eWeek",
+              "url": "https://www.eweek.com/news/aws-reinvent-2026-keynote-ai/"
+            },
+            {
+              "label": "Amazon (official re:Invent news)",
+              "url": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates"
+            }
+          ]
+        },
+        {
+          "headline": "OpenAI puts its cyber models on Bedrock with Sam Altman on stage",
+          "summary": "Altman made a cameo at the AWS keynote as the two companies widened their security partnership: eligible AWS customers can now reach GPT-6 Cyber on Bedrock through Daybreak Red, with GPT-6 Sol and Luna via Daybreak Blue and GPT-6.2 Cyber listed as coming soon. OpenAI is funding up to $25 million in AWS credits, capped at $50,000 per essential-services customer and expiring March 31, 2027. Altman said OpenAI intends to ship future cyber models to Bedrock on launch day, and JPMorgan Chase is already using them for red teaming.",
+          "sources": [
+            {
+              "label": "GeekWire",
+              "url": "https://www.geekwire.com/2026/sam-altman-makes-aws-cameo-as-amazon-and-openai-expand-cybersecurity-partnership/"
+            },
+            {
+              "label": "CyberPress",
+              "url": "https://cyberpress.org/openai-brings-gpt-6-cyber-aws-bedrock/"
+            }
+          ]
+        },
+        {
+          "headline": "Anthropic delays pretraining its next model and asks Congress for a speed limit",
+          "summary": "Dario Amodei said the start of pretraining for Anthropic's next frontier model slips from November to January, a delay of at least six weeks that he framed as time to harden weight security and alignment rather than a response to any incident. More than 100 employees are moving off pretraining onto alignment, security and safeguards, and the company will test a 14-day hold before using a newly trained model to help build its successor. Amodei paired it with a call for legislation including limits on recursive self-improvement, which critics read alongside the company's lobbying.",
+          "sources": [
+            {
+              "label": "CNBC",
+              "url": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html"
+            },
+            {
+              "label": "TechCrunch",
+              "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
+            }
+          ]
+        },
+        {
+          "headline": "Mistral open-sources Clipstral, a 1.24B multimodal embedding model",
+          "summary": "Mistral released Clipstral, also branded Mistral Multimodal Embed, under Apache 2.0 with weights, tokenizer and inference code on Hugging Face. It maps images, video clips and multilingual text into one shared 1,024-dimensional vector space, so a single index can serve text-to-video, image-to-image and cross-lingual retrieval. Mistral claims the lead among open-weight multimodal models up to 4B parameters, with one write-up citing 80.2 percent image retrieval against 77.5 percent for Qwen3's embedding model.",
+          "sources": [
+            {
+              "label": "Mistral AI",
+              "url": "https://mistral.ai/news/mistral-multimodal-embed/"
+            },
+            {
+              "label": "The Next Web",
+              "url": "https://thenextweb.com/news/mistral-clipstral-multimodal-embedding"
+            }
+          ]
+        },
+        {
+          "headline": "EU trade ministers push back on the US chip equipment export bill",
+          "summary": "European trade ministers pressed US Trade Representative Jamieson Greer not to extend new chipmaking equipment restrictions to European allies, after a Senate bill envisaged US action against allies that decline to adopt matching controls. Nothing has taken effect yet and the outcome is open, but the fight matters for ASML and the European tool supply chain that every advanced fab depends on. Treat the detail here as single-source reporting until a primary document lands.",
+          "sources": [
+            {
+              "label": "European Times",
+              "url": "https://europeantimes.news/2026/12/eu-pushes-back-on-us-chip-export-bill/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Space",
+      "items": [
+        {
+          "headline": "Isar Aerospace unveils Spectrum Super Heavy, a 50-tonne partially reusable rocket",
+          "summary": "At the opening of its new headquarters near Munich, Isar announced Spectrum Super Heavy: about 101 m tall, 7 m in diameter, liquid oxygen and liquid methane, with a reusable first stage and up to 50 tonnes to low Earth orbit in the reusable configuration. That is roughly double Ariane 6's capability and a very large jump from current Spectrum, which lists around 1 to 1.2 tonnes to LEO. First flight is targeted within five years, around 2031, and Isar has not yet explained how the development will be funded.",
+          "sources": [
+            {
+              "label": "Space.com",
+              "url": "https://www.space.com/space-exploration/launches-spacecraft/meet-spectrum-super-heavy-isar-aerospace-announces-powerful-new-reusable-rocket"
+            },
+            {
+              "label": "Heise",
+              "url": "https://www.heise.de/en/news/Isar-Aerospace-plans-Spectrum-Super-Heavy-rocket-11543360.html"
+            }
+          ]
+        },
+        {
+          "headline": "China's Kinetica-1 flies its first sea-based launch",
+          "summary": "CAS Space launched the Y17 Kinetica-1 from waters near Yangjiang, Guangdong at 09:49 local time on Dec 1, placing three Tiangang navigation-augmentation satellites in orbit. It was the rocket's 17th flight and its first sea-based mobile launch, which for a solid-fuel vehicle is mostly a launch-platform and handling problem rather than a propulsion one. CAS Space says a second sea launch is planned before the end of 2026 to further exercise its offshore support chain.",
+          "sources": [
+            {
+              "label": "China Daily",
+              "url": "https://chinadaily.com.cn/a/202612/01/WS6b0e4b25e4b03ebf8519fa43.html"
+            },
+            {
+              "label": "NewSpace Economy",
+              "url": "https://newspaceeconomy.ca/2026/12/01/kinetica-1-first-sea-launch-three-navigation-satellites/"
+            }
+          ]
+        },
+        {
+          "headline": "Rocket Lab pushes past launch into satellites and comms",
+          "summary": "Nikkei Asia reported Dec 2 that Rocket Lab is broadening from launch into satellite development and communications services, with ties to Japanese satellite makers. It fits the company's own numbers: it booked more than $515 million in new Neutron contracts last quarter for a 16-mission backlog, including Muon Space for 2029-2030 and Starcloud reserving a 2029 flight for orbital data centers. Neutron's first launch is now expected in 2027, and the Nikkei report is single-source with no named partners or terms.",
+          "sources": [
+            {
+              "label": "Nikkei Asia",
+              "url": "https://asia.nikkei.com/business/aerospace-defense-industries/spacex-challenger-rocket-lab-expands-beyond-launches-into-satellites"
+            },
+            {
+              "label": "Rocket Lab (SEC 8-K)",
+              "url": "https://www.sec.gov/Archives/edgar/data/0001819994/000181999426000067/rklb-10142026ex991.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Launch outlook: MDA CHORUS on Friday, Starship aiming at its LC-39A debut",
+          "summary": "A Falcon 9 is targeting Friday Dec 4 from SLC-40 at Cape Canaveral with MDA Space's CHORUS radar constellation, backup Saturday Dec 5. Starship Flight 16 is still no earlier than December and would be the first Starship launch from Launch Complex 39A at Kennedy, with Booster 23 and Ship 43 and FAA approval outstanding. Blue Origin's New Glenn return to flight after the May pad explosion is now showing on launch lists as Q1 2027 despite the company's end-of-year ambition.",
+          "sources": [
+            {
+              "label": "Space Coast Daily",
+              "url": "https://spacecoastdaily.com/2026/12/spacex-set-for-mda-space-mda-chorus-mission-rocket-launch-from-cape-canaveral-on-friday-december-4/"
+            },
+            {
+              "label": "NASASpaceflight",
+              "url": "https://www.nasaspaceflight.com/2026/10/spacex-flight-15-16-milestones/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tech, drones & defense",
+      "items": [
+        {
+          "headline": "YFQ-42A Vengeance fires an AIM-120 from an internal weapons bay",
+          "summary": "General Atomics and the Air Force conducted a live-fire test in which the YFQ-42A released an AIM-120 from its internal bay at a digital target over the Mojave Desert, reported as the first internal-bay air-to-air launch by a CCA-class aircraft. Earlier trials used inert stores to check handling, weapons data-link integration and command execution. The internal bay is the whole point of comparison with Anduril's YFQ-44A Fury, which carries externally and fired its first AIM-120 about six months ago, trading Fury's simplicity for Vengeance's lower drag and radar cross-section.",
+          "sources": [
+            {
+              "label": "Military Times",
+              "url": "https://militarytimes.com/news/2026/12/01/air-force-executes-live-fire-test-with-general-atomics-yfq-42a"
+            },
+            {
+              "label": "Air Data News",
+              "url": "https://www.airdatanews.com/yfq-42-a-vengeance-fires-aim-120-missile-from-internal-weapons-bay-for-the-first-time/"
+            }
+          ]
+        },
+        {
+          "headline": "MQ-28 Ghost Bat drops its first bomb",
+          "summary": "Boeing says the MQ-28 released a GBU-39/B Small Diameter Bomb against a designated ground target at Point Mugu, California, with the aircraft taking off and flying autonomously while a Boeing operator on the ground authorized the engagement. It is the type's first air-to-ground weapon event, a year after its first air-to-air missile shot with the Royal Australian Air Force. Boeing has not said whether the target was hit or when the capability would be fielded.",
+          "sources": [
+            {
+              "label": "Australian Aviation",
+              "url": "https://australianaviation.com.au/2026/12/ghost-bat-executes-first-successful-air-to-ground-bomb-attack"
+            },
+            {
+              "label": "Calibre Defence",
+              "url": "https://www.calibredefence.co.uk/boeing-mq-28-ghost-bat-deploys-gbu-39-b-in-air-to-ground-test/"
+            }
+          ]
+        },
+        {
+          "headline": "DARPA's Albatross software more than doubles small drone range by soaring",
+          "summary": "DARPA reported flight tests in New Mexico where 2 m and 4 m fixed-wing UAS used autonomous soaring algorithms to harvest convective thermals and ridge lift, more than doubling range and endurance and reaching the FAI Silver Badge glider standard. The payoff is pure energy budget: every minute spent climbing in free lift is a minute the propulsion system is not drawing from the battery. DARPA has an RFI open for early-access integrators with a Dec 17 deadline, and has not published flight durations, so the numbers are its own.",
+          "sources": [
+            {
+              "label": "Interesting Engineering",
+              "url": "https://interestingengineering.com/military/us-autonomous-drones-soar-like-birds"
+            },
+            {
+              "label": "sUAS News",
+              "url": "https://www.suasnews.com/2026/12/autonomous-soaring-flight-from-theory-to-reality/"
+            }
+          ]
+        },
+        {
+          "headline": "DIU opens Extended Range Strike Gauntlet II for cheap GPS-denied strike drones",
+          "summary": "The Defense Innovation Unit's follow-on to the Ground-Based Affordable Mass challenge is backed by up to $500 million in prizes and transition work, with responses due Dec 7 from US and allied firms. Long-range entries must fly beyond 600 nautical miles with at least a 25 lb payload, come in under $500,000 per effect with a flyaway cost below $250,000 at scale, support post-launch retasking and use alternative navigation that does not depend on GPS. Offerors also have to show they can reach more than 100 units a month within six months, which makes manufacturability as much of a discriminator as performance.",
+          "sources": [
+            {
+              "label": "ExecutiveGov",
+              "url": "https://executivegov.com/articles/dow-opens-extended-range-strike-gauntlet-ii"
+            },
+            {
+              "label": "Soldier Systems",
+              "url": "https://soldiersystems.net/2026/11/25/diu-issues-new-prize-challenge-drone-dominance-extended-range-strike-gauntlet-ii/"
+            }
+          ]
+        },
+        {
+          "headline": "Meta puts a $299 price on the Muse Charm and makes you buy it through an agent",
+          "summary": "Meta opened US orders Dec 1 for the Muse Charm, a palm-sized AI device with a roughly 2-inch OLED touchscreen, front and rear cameras, a fingerprint sensor, a claimed 24-hour battery and 12 months of Verizon 5G in the price. Ordering runs through the Muse agent itself: you ask it to buy one, then confirm checkout, which is as much a test of agentic commerce as of the hardware. Retail availability starts Dec 3, buyers must be 18 or older, and reviewers note it cannot place ordinary calls and adds little over Muse's phone and watch apps.",
+          "sources": [
+            {
+              "label": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html"
+            },
+            {
+              "label": "MacRumors",
+              "url": "https://www.macrumors.com/2026/12/01/meta-launches-muse-charm/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Automotive & motorsport",
+      "items": [
+        {
+          "headline": "Ford will stop building cars in Cologne in mid-2028",
+          "summary": "Reuters reported Dec 1 that Ford is ending vehicle assembly at Cologne-Niehl in mid-2028, affecting roughly 2,300 jobs, while keeping parts and component production at the site. The company blamed high costs, Chinese competition and European regulation steering it toward EVs, and said there was no longer a viable path to profitable vehicle production there. It follows the Saarlouis closure and lands on a plant Ford rebuilt for the VW-platform Explorer and Capri EVs at a cost near 2 billion euros.",
+          "sources": [
+            {
+              "label": "Reuters via Yahoo Finance",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/ford-end-auto-production-cologne-100449864.html"
+            },
+            {
+              "label": "Global Banking and Finance",
+              "url": "https://www.globalbankingandfinance.com/ford-end-vehicle-production-germany-ntv-reports/"
+            }
+          ]
+        },
+        {
+          "headline": "Ferrari says it has to revisit the small turbo it gambled on for 2026",
+          "summary": "Frederic Vasseur confirmed Ferrari has reassessed some 2026 power unit choices for 2027, specifically the turbocharger, which is smaller than most rivals' and was chosen to favor throttle response and race starts over peak power. Lewis Hamilton put the resulting deficit at 30 to 40 bhp after Qatar; Vasseur refused the number and pointed instead to the package, noting Ferrari was two tenths off in Austin but about a second off in Qatar, a less engine-limited circuit. Under the near 50/50 ICE and ERS split of the 2026 rules, turbo sizing also shapes how fast the MGU-H-less system can recover energy, so it is not just a top-end question.",
+          "sources": [
+            {
+              "label": "Pit Debrief",
+              "url": "https://www.pitdebrief.com/post/fred-vasseur-explains-ferraris-2027-f1-engine-rethink-after-hamiltons-40bhp-claim/"
+            },
+            {
+              "label": "Motorsport / NextGen Auto",
+              "url": "https://motorsport.nextgen-auto.com/en/formula-1/ferrari-admits-2026-engine-gamble-needs-rethink,213959.html"
+            }
+          ]
+        },
+        {
+          "headline": "Mercedes becomes the first automaker to pipe its assistant into Meta's AI glasses",
+          "summary": "Mercedes-Benz and Meta announced a collaboration Dec 1 to route navigation prompts, the Mercedes Virtual Assistant, messages and private calls to compatible Meta AI glasses, with calls handing off between the glasses and the car's audio while cabin music keeps playing. It targets MB.OS vehicles with a front passenger display, including the MY27 CLA, GLB, C-Class Electric, GLC Electric, AMG GT 4-Door, EQS, GLE, GLS and S-Class. Debut is slated for early 2027; pricing, exact launch date and which glasses models qualify are all unstated.",
+          "sources": [
+            {
+              "label": "Mercedes-Benz Group",
+              "url": "https://group.mercedes-benz.com/technology/innovation/collaboration/ai-glasses.html"
+            },
+            {
+              "label": "CarScoops",
+              "url": "https://www.carscoops.com/2333268/mercedes-meta-smart-glasses-integration/"
+            }
+          ]
+        },
+        {
+          "headline": "SK On lands more VW cell work while Chevrolet pulls Captiva EV batteries",
+          "summary": "electrive reported Dec 2 that SK On has reportedly won another Volkswagen battery order, with cells to come from its Komarom 2 plant in Hungary, said to be running above 80 percent capacity. In the other direction, Chevrolet is recalling 2025 and 2026 Captiva EVs in Brazil for free full high-voltage battery replacement over a module nonconformity that can cost insulation past roughly 100,000 km, risking loss of propulsion and in extreme cases fire, with dealer appointments opening Dec 16. Together they show cell supply contracts still expanding while pack-level defects keep forcing whole-battery swaps. Both items rest on secondary reporting - the SK On order on Korean industry sources, the recall on Brazilian outlets rather than an NHTSA filing.",
+          "sources": [
+            {
+              "label": "electrive",
+              "url": "https://www.electrive.com/2026/12/02/sk-on-reportedly-secures-additional-vw-battery-order/"
+            },
+            {
+              "label": "AutoRanking (Brazil)",
+              "url": "https://autoranking.com.br/recall-captiva-ev-bateria/"
+            }
+          ]
+        },
+        {
+          "headline": "Ford signs Al-Attiyah for Dakar 2027, Cadillac hands Drugovich an F1 test",
+          "summary": "Ford will give five-time Dakar winner Nasser Al-Attiyah a factory Raptor T1+ for 2027, after he beat the Raptors in a Dacia this year - a straightforward buy of the driver who exposed the car's gap. Cadillac is also bringing Felipe Drugovich back to an F1 cockpit for next week's Abu Dhabi post-season test alongside Zhou Guanyu, with Drugovich currently racing Formula E for Andretti. Elsewhere, Haas ran its 2027-spec rear wing in Qatar practice and called the test successful, with that wing having to meet a stricter rear-wing closing-time limit next year.",
+          "sources": [
+            {
+              "label": "Pickup Truck Talk",
+              "url": "https://pickuptrucktalk.com/2026/12/ford-racing-signs-nasser-al-attiyah-2027-dakar-rally"
+            },
+            {
+              "label": "GrandePremio",
+              "url": "https://grandepremio.com/en/f1/cadillac-brings-drugovich-back-to-f1-for-abu-dhabi-post-season-test-alongside-zhou/"
+            },
+            {
+              "label": "The Race",
+              "url": "https://www.the-race.com/formula-1/haas-first-2027-flip-flop-f1-wing-gary-anderson-verdict/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "engineersCorner": {
+    "headline": "Free lift as a propulsion system",
+    "body": "DARPA's Albatross tests more than doubled the range and endurance of 2 m and 4 m fixed-wing drones purely in software, by detecting and circling in convective thermals and ridge lift. The aircraft reached the FAI Silver Badge standard, the human sailplane benchmark that demands a 1,000 m altitude gain, a 50 km distance flight and a five-hour duration. Nothing changed in the airframe, the battery or the motor: the whole gain came from a guidance law that recognizes rising air and decides when climbing is worth more than making progress. For a small UAS, that is the cheapest energy on the entire aircraft."
+  },
+  "footnote": "Compiled from public reporting on December 1-2, 2026. Single-source or unconfirmed figures are flagged in the text."
+}
