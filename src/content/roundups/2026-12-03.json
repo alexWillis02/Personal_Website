@@ -1,0 +1,336 @@
+{
+  "date": "2026-12-03",
+  "title": "Daily Briefing — Thursday, December 3",
+  "coverage": "Covering roughly Dec 2 - Dec 3, 2026, with a couple of items from Dec 1 that developed overnight. This session's network policy blocked every direct article fetch (nytimes.com, arstechnica.com, spacenews.com and theneuron.ai all refused or would not resolve), so the NYT technology, science and business sections could not be read directly. Every item below was assembled from search summaries cross-referenced across multiple outlets, and figures resting on a single report are flagged in the text.",
+  "top": [
+    {
+      "headline": "Anthropic's lattice papers push the NSA to tell national security systems to move now",
+      "summary": "After Anthropic published four lattice-cryptography papers on Nov 30 describing a quantum algorithm aimed at the structured-lattice problems under ML-KEM (FIPS 203) and ML-DSA (FIPS 204), the NSA, CISA and the Office of the National Cyber Director issued a joint statement on Dec 2 saying the work does not present an immediate and widespread threat and leaving the lattice standards unchanged, while telling national security system owners to immediately accelerate their post-quantum transition. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, Oracle and SpaceX then signed a joint statement backing faster adoption of the NIST standards."
+    },
+    {
+      "headline": "Jensen Huang faces the Senate in public as China's hyperscalers quietly cut his 2027 orders",
+      "summary": "Nvidia's CEO testified before the Senate Banking Committee at 10 a.m. ET on Dec 3 over export controls and his contacts with a Megaspeed executive alleged to be a Chinese intelligence asset, two days after a closed-door House session and after Nvidia was subpoenaed as a witness in a DOJ chip-smuggling investigation. The same week Reuters reported that Tencent, Alibaba and ByteDance are redirecting part of their 2027 Nvidia budgets to Huawei, Cambricon and in-house silicon, with Tencent weighing up to half of a planned 30-billion-yuan Nvidia spend."
+    },
+    {
+      "headline": "Europa Clipper takes its last Earth gravity assist on the way to Jupiter",
+      "summary": "NASA's Europa Clipper was set to make closest approach at about 20:14 UTC on Dec 3, passing roughly 3,200 km above a point west of Africa, the final major gravity assist after its March 2025 Mars flyby and the one that sets up a 2030 arrival at Jupiter. The team is using the pass to exercise all nine science instruments, including an absolute calibration of the magnetometer against Earth's well-mapped field."
+    }
+  ],
+  "sections": [
+    {
+      "name": "AI",
+      "items": [
+        {
+          "headline": "A model-found lattice attack triggers a government-wide post-quantum warning",
+          "summary": "Anthropic's repository says the four papers, led by a roughly 283-page work on quantum algorithms for module lattices, came out of an internal research Claude model, with companion papers on unstructured lattices and worst-case hardness. The Dec 2 joint statement from NSA, CISA and ONCD kept the ML-KEM and ML-DSA standards in place and said there is no immediate widespread risk, but the NSA still told national security system owners to speed up migration; independent reviewers quoted in coverage judged the published attack far too costly to run against the standardized parameter sets, and RSA is untouched. The practical lesson is that the hardness margin on structured lattices is thinner than assumed, not that today's TLS is broken.",
+          "sources": [
+            {
+              "label": "CSO Online",
+              "url": "https://www.csoonline.com/article/4256210/nsa-urges-immediate-post-quantum-shift-after-ai-labs-report-cryptography-breakthroughs.html"
+            },
+            {
+              "label": "The Record",
+              "url": "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance"
+            },
+            {
+              "label": "Windows Report (joint industry statement)",
+              "url": "https://windowsreport.com/microsoft-google-anthropic-amazon-openai-and-more-back-urgent-shift-to-post-quantum-cryptography"
+            }
+          ]
+        },
+        {
+          "headline": "Google DeepMind ships Gemini 4 Live and Live Translate, and the latency numbers are the story",
+          "summary": "DeepMind released two audio models on Dec 2: Gemini 4 Live for conversational voice with optional thinking, and Gemini 4 Live Translate for spoken translation across more than 70 languages, both carrying over 2,000 expressive voices into AI Studio and the Live API. Reported figures put first audio at 0.39 seconds for Gemini 4 Live and translation onset under 2 seconds for Live Translate, down from over 3 seconds. Live Translate is listed as stable while Gemini 4 Live and its proactive-video mode, which watches a camera or screen and speaks only when useful, remain in preview.",
+          "sources": [
+            {
+              "label": "Google DeepMind",
+              "url": "https://x.com/GoogleDeepMind/status/2128176059686248660"
+            },
+            {
+              "label": "TestingCatalog",
+              "url": "https://www.testingcatalog.com/google-launches-gemini-4-live-and-gemini-4-live-translate/"
+            },
+            {
+              "label": "PPC Land",
+              "url": "https://ppc.land/googles-gemini-4-live-cuts-spoken-reply-delay-to-0-39-seconds/"
+            }
+          ]
+        },
+        {
+          "headline": "CellGemma puts a drug-response predictor into the open Gemma family",
+          "summary": "Alongside the audio launch, DeepMind released CellGemma, an open model built on Gemma 4 that predicts how human cells respond to medicines. Details beyond the announcement are thin, with no separate paper or model card surfacing yet, so treat the capability claims as unverified for now. The interesting part is architectural: a general open language-model backbone being fine-tuned into a biological perturbation predictor rather than a bespoke scientific model.",
+          "sources": [
+            {
+              "label": "Google DeepMind",
+              "url": "https://x.com/GoogleDeepMind/status/2128176062198661539"
+            },
+            {
+              "label": "The Defiant",
+              "url": "https://thedefiant.io/frontier/ai/google-rolls-out-gemini-4-live-and-faster-translation"
+            }
+          ]
+        },
+        {
+          "headline": "OpenAI backs down on cutting Cursor off, and pushes Dots out worldwide",
+          "summary": "OpenAI reversed its August decision to pull model access from Cursor on Nov 12, a cutoff triggered by SpaceX's 60-billion-dollar all-stock acquisition of maker Anysphere that closed Aug 14; a new agreement with SpaceX keeps OpenAI models available inside what is now Grok Build. Separately OpenAI took Dots, its always-on personal assistants, worldwide for ChatGPT Plus, Pro, Business and Enterprise after limited testing, with Dots on by default for Enterprise. The Cursor reversal is a reminder of how little leverage a model provider actually has when the client app has deep-pocketed ownership.",
+          "sources": [
+            {
+              "label": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/"
+            },
+            {
+              "label": "Autonomous0 (AI roundup)",
+              "url": "https://autonomous0.blog/2026/12/02/ai-news-openai-google-anthropic-updates/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Space",
+      "items": [
+        {
+          "headline": "Europa Clipper's final Earth flyby doubles as a full instrument checkout",
+          "summary": "Closest approach was scheduled for about 20:14 UTC on Dec 3 at roughly 3,140 to 3,450 km altitude west of Africa, the last big velocity change before Jupiter orbit insertion in 2030. All nine instruments are being exercised during the pass, and the magnetometer gets an absolute calibration it cannot get in deep space because Earth's field is accurately known at that geometry. One outlet already described the pass as performed successfully while most still had it as upcoming at the time of writing, so check NASA's mission page for the confirmed result.",
+          "sources": [
+            {
+              "label": "Orbital Wire",
+              "url": "https://orbital-wire.com/launch-mission-tracking/europa-clipper-earth-flyby-december-2026/"
+            },
+            {
+              "label": "The Planetary Society (2026 events calendar)",
+              "url": "https://www.planetary.org/articles/calendar-of-space-events-2026"
+            },
+            {
+              "label": "NASA Europa Clipper",
+              "url": "https://science.nasa.gov/mission/europa-clipper/"
+            }
+          ]
+        },
+        {
+          "headline": "NROL-132 slips to a Vandenberg backup window",
+          "summary": "SpaceX's Falcon 9 flight with the NRO's 16th batch of proliferated-architecture satellites, built with Northrop Grumman, was listed by the NRO for Dec 2 from SLC-4E, then showed up on trackers with a Dec 3 backup window of 12:16 to 3:16 p.m. PT and in some listings as Dec 4. The booster is slated to land on Of Course I Still Love You, and the mission is counted as roughly the 81st California launch of 2026. Sources conflict on the date, which is normal for NRO missions where the published window is deliberately loose.",
+          "sources": [
+            {
+              "label": "Space Launch Schedule",
+              "url": "https://www.spacelaunchschedule.com/launch/falcon-9-block-5-nrol-132/"
+            },
+            {
+              "label": "Astronomy.com",
+              "url": "https://www.astronomy.com/whats-launching-this-week/falcon-9-to-launch-canadian-radar-satellite/"
+            },
+            {
+              "label": "Lompoc Record",
+              "url": "https://lompocrecord.com/news/local/military/vandenberg/spacex-set-to-launch-classified-national-security-mission-thursday-from-vandenberg/article_0170447c-6ae7-5c6e-8438-ed5d13444186.html"
+            }
+          ]
+        },
+        {
+          "headline": "Cisco and Thales Alenia Space go after European orbital data centers",
+          "summary": "The two announced a partnership on Dec 2 to build what they call Europe's first secure, resilient and energy-efficient space computing infrastructure, covering orbital data centers, in-orbit AI processing and space edge computing tied into terrestrial networks. Reuters-sourced reporting puts first operational compute in orbit around 2030 with full capability in the early 2030s; Cisco brings networking and security, Thales Alenia the spacecraft. The hard engineering problem is not the GPUs but thermal rejection and power at the tens-to-hundreds-of-kilowatts scale these concepts need.",
+          "sources": [
+            {
+              "label": "Via Satellite",
+              "url": "https://satellitetoday.com/technology/2026/12/02/cisco-to-work-with-thales-in-major-european-space-compute-deal"
+            },
+            {
+              "label": "Data Centre Magazine",
+              "url": "https://datacentremagazine.com/news/cisco-thales-alenia-partner-for-space-computing-in-europe"
+            }
+          ]
+        },
+        {
+          "headline": "The ISS finishes its five-year power upgrade, and a Cygnus XL arrives",
+          "summary": "Expedition 75 coverage this week wrapped up the iROSA program: Anil Menon and Joshua Kutryk installed the seventh array on channel 2A and the eighth and final one on channel 3B during a nearly seven-hour EVA on Nov 5, taking station generating capacity from about 160 kW to about 215 kW. A Cygnus XL cargo craft docked on Dec 1. Roll-out arrays get that gain by being physically smaller and more efficient than the original 2000-era panels they partially shadow, which is why eight of them can add roughly a third more power without new truss structure.",
+          "sources": [
+            {
+              "label": "Astro-News",
+              "url": "https://astronews.com.tr/en/news/c842aec8e53d/"
+            },
+            {
+              "label": "NASA ISS blog",
+              "url": "https://blogs.nasa.gov/spacestation/"
+            }
+          ]
+        },
+        {
+          "headline": "Analysts start pricing in a ride-to-orbit shortage while Neutron stays grounded",
+          "summary": "A Deutsche Bank note circulating Dec 1 to 2 argues there could be a shortage of launch capacity between 2029 and 2031 as SpaceX migrates missions from Falcon 9 to Starship, with Rocket Lab's next open slots reportedly pushed into the 2030s. Neutron's debut remains in 2027 after voids were found between carbon-fiber plies in the forward dome of the first propellant tank, a curing defect Peter Beck tied to structures too large for a standard autoclave; a replacement dome is in build ahead of hydrostatic and cryogenic qualification. Rocket Lab's CFO also filed to sell about 7.6 million dollars of stock, which traders noticed.",
+          "sources": [
+            {
+              "label": "FinanceFeeds (Deutsche Bank note)",
+              "url": "https://financefeeds.com/rklb-stock-rises-6-6-as-deutsche-bank-notes-flag-spacex-launch-gap"
+            },
+            {
+              "label": "Spaceflight Now (Beck update)",
+              "url": "https://x.com/SpaceflightNow/status/2110475296918966570"
+            },
+            {
+              "label": "Technology.org",
+              "url": "https://www.technology.org/2026/10/15/rocket-lab-neutron-first-launch-delay-2027-tank-dome/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tech, drones & defense",
+      "items": [
+        {
+          "headline": "China puts export controls on large humanoid robots and their core technology",
+          "summary": "Beijing's Commerce Ministry and customs agency said on Dec 1 that exports of very large, high-capability humanoid robots will require a license starting Dec 29, and the controls reach integrated joints, software and related know-how rather than just finished robots. That joint and actuator language matters most, since high-torque integrated joint modules are the long-lead item for nearly every Western humanoid program. The move follows the FCC adding foreign-produced humanoid and quadruped robots to its Covered List in July 2026.",
+          "sources": [
+            {
+              "label": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html"
+            },
+            {
+              "label": "Interesting Engineering",
+              "url": "https://interestingengineering.com/ai-robotics/china-to-restrict-humanoid-robots-exports"
+            }
+          ]
+        },
+        {
+          "headline": "Robotera says parcel sorting is where humanoids actually pay",
+          "summary": "Founder Chen Jianyu told Bloomberg on Dec 2 that the Chinese firm hopes to have thousands of robots sorting packages at logistics hubs next year, with hundreds already in trial programs at China Post Group and SF Holding facilities, ahead of a planned Hong Kong IPO. Parcel induction and sorting is a shrewd first market: structured environment, forgiving cycle times, and grasping variety that defeats fixed automation but not a general manipulator. It is also the clearest counter-example to the claim that humanoids have no near-term revenue.",
+          "sources": [
+            {
+              "label": "Bloomberg",
+              "url": "https://bloomberg.com/news/articles/2026-12-02/chinese-robot-firm-robotera-sees-logistics-hubs-driving-mass-humanoid-rollout"
+            }
+          ]
+        },
+        {
+          "headline": "Elbit unveils Iron Hawk, a kinetic drone interceptor that deliberately is not a sensor",
+          "summary": "Elbit Systems introduced Iron Hawk, an autonomous interceptor that destroys hostile drones at close range, and said plainly that it does not detect or track threats on its own, relying instead on a wider sensor architecture to cue it. That division of labor is the whole point: keeping the effector cheap and dumb while the expensive radar and C2 stay on the ground is what makes cost-per-intercept work. T3 Defense said its subsidiary Rimon supplied the mobile launch platform used in the Nov 30 demonstration.",
+          "sources": [
+            {
+              "label": "Breaking Defense",
+              "url": "https://breakingdefense.com/2026/12/elbit-unveils-iron-hawk-drone-interceptor-for-mobile-forces-and-site-defense"
+            },
+            {
+              "label": "GlobeNewswire (T3 Defense)",
+              "url": "https://www.globenewswire.com/news-release/2026/12/02/3413952/0/en/t3-defense-s-c-uav-launch-platform-featured-in-elbit-systems-iron-hawk-autonomous-interceptor-drone.html"
+            }
+          ]
+        },
+        {
+          "headline": "New US rules squeeze Chinese chip designers out of TSMC and Samsung",
+          "summary": "TSMC's New York-listed shares fell about 2.6 percent on Dec 2, to roughly 368 dollars, as the Reuters report on Chinese hyperscalers trimming 2027 Nvidia budgets landed on top of new US rules barring Chinese chip designers from manufacturing at TSMC and Samsung. TSMC had already suspended some advanced orders from Chinese designers once the rules closed a compliance pathway. Separately, DigiTimes reported Microsoft and Google are evaluating Intel's EMIB packaging as an alternative to TSMC's CoWoS, which is the real bottleneck for advanced accelerators.",
+          "sources": [
+            {
+              "label": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-stocks-slide-2-62-112150655.html"
+            },
+            {
+              "label": "TrendForce",
+              "url": "https://www.trendforce.com/news/2026/12/02/news-tencent-alibaba-bytedance-reportedly-shift-2027-nvidia-budgets-toward-domestic-ai-chips-as-u-s-curbs-tighten/"
+            }
+          ]
+        },
+        {
+          "headline": "The eVTOL year closes with real routes, no paying passengers, and Boeing inside Archer",
+          "summary": "AIN's Dec 1 year-end review notes that no eVTOL has yet earned FAA type certification and that both Joby and Archer have moved initial US passenger service to 2027, with Joby's S4 the only all-electric type flying under the FAA's eVTOL Integration Pilot Program. Archer began piloted Midnight flights out of Hawthorne Municipal Airport on Nov 21 and has not yet shown a piloted vertical-to-wingborne transition on a production-conforming aircraft. Boeing's Wisk, SkyGrid and Insitu deal has closed, making Boeing Archer's largest shareholder and folding Wisk's autonomy work into Archer.",
+          "sources": [
+            {
+              "label": "AIN FutureFlight",
+              "url": "https://www.ainonline.com/aviation-news/futureflight/2026-12-01/year-evtols-2026-brought-real-routes-no-fares"
+            },
+            {
+              "label": "AeroTime",
+              "url": "https://aerotime.aero/articles/boeing-archer-aviation-largest-shareholder-wisk-insitu-skygrid-evtol-air-taxi"
+            },
+            {
+              "label": "AVweb",
+              "url": "https://avweb.com/aviation-news/joby-archer-initial-passenger-ops-2027/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Automotive & motorsport",
+      "items": [
+        {
+          "headline": "GM is reportedly killing the 30,000-dollar Chevy Bolt on Jan 15",
+          "summary": "Sources told GM Authority, and Electrek reported on Dec 2, that current-generation Bolt EV production ends Jan 15, 2027, about four months earlier than planned and after barely 14 months of a roughly 18-month run that started in November 2025. GM delivered 3,866 Bolts in the US in Q3 and 8,090 through September, and points to a gas Equinox arriving at Fairfax in mid-2027. With the Bolt gone, the cheapest Chevy EV is the Equinox EV LT 1 at 35,395 dollars before destination, and GM has not confirmed the date.",
+          "sources": [
+            {
+              "label": "Electrek",
+              "url": "https://electrek.co/2026/12/02/30k-chevy-bolt-ev-about-to-disappear-production-reportedly-ends-next-month/"
+            },
+            {
+              "label": "EVXL",
+              "url": "https://evxl.co/2026/12/03/chevy-bolt-production-ends-january-15-four-months-early/"
+            }
+          ]
+        },
+        {
+          "headline": "Honda launches the Alpha, a 51.3 kWh LFP EV the US will not get",
+          "summary": "Honda held the global premiere of the Alpha, its first all-electric SUV built in India, on Dec 2, with a 51.3 kWh LFP pack and an ARAI-certified 502 km, about 312 miles, on a charge. It will be exported to global markets but not sold in the US. The ARAI cycle is far more generous than EPA, so the honest comparison is closer to 200 to 230 miles, which is still a lot of usable range out of a cheap lithium-iron-phosphate pack and exactly the segment the US market is currently abandoning.",
+          "sources": [
+            {
+              "label": "Electrek",
+              "url": "https://electrek.co/2026/12/02/hondas-new-alpha-suv-20000-ev/"
+            }
+          ]
+        },
+        {
+          "headline": "Audi drops the Q4 e-tron in the US as the ID.4 heads out too",
+          "summary": "Audi confirmed to Kelley Blue Book that the Q4 e-tron and Q4 Sportback e-tron will not be offered from the 2027 model year, citing market changes and a streamlined e-tron lineup; Electrek covered it Dec 2. Sales collapsed from a 11,356-unit peak in 2024 to 167 units through September 2026. Both the Q4 and the Volkswagen ID.4 it shares MEB underpinnings with are exiting, leaving the 64,500-dollar Q6 e-tron as Audi's entry EV and the ID. Tiguan as the ID.4's eventual replacement.",
+          "sources": [
+            {
+              "label": "Electrek",
+              "url": "https://electrek.co/2026/12/02/another-volkswagen-group-ev-on-its-way-out-us/"
+            },
+            {
+              "label": "Kelley Blue Book",
+              "url": "https://www.kbb.com/car-news/audi-q4-etron-discontinued-another-ev-bites-the-dust/"
+            },
+            {
+              "label": "CarScoops",
+              "url": "https://www.carscoops.com/2334542/audi-q4-etron-discontinued-in-us/"
+            }
+          ]
+        },
+        {
+          "headline": "Lucid Gravity takes the single-charge SUV record at 1,002.98 km",
+          "summary": "Lucid's release, picked up Dec 1 to 2, says a Gravity Grand Touring covered 1,002.98 km in France from Nov 21 to 23 without charging, beating the Polestar 3's 935.44 km by 67.5 km. The route mixed mountain roads, highways and secondary roads with 2,872 m of total elevation gain in 3 to 14 degrees C, which makes it a much less artificial result than a flat-ground hypermiling run. Lucid's own Air Grand Touring still holds the overall EV single-charge record at 1,205 km.",
+          "sources": [
+            {
+              "label": "Electrek",
+              "url": "https://electrek.co/2026/12/01/623-miles-zero-charging-stops-lucids-luxury-suv-sets-new-world-record/"
+            },
+            {
+              "label": "Drive Tesla Canada",
+              "url": "https://driveteslacanada.ca/news/lucid-gravity-guinness-world-record-1002-km/"
+            }
+          ]
+        },
+        {
+          "headline": "F1 heads to Abu Dhabi with both titles gone and the engineering story already pointing at 2027",
+          "summary": "Sunday's Yas Marina finale is a dead rubber at the top: Kimi Antonelli clinched the drivers' title in Mexico City at 20 years and 68 days, the youngest champion ever and the first Italian in 73 years, and Mercedes sealed its ninth constructors' crown at Sao Paulo. What is left is Red Bull versus McLaren for second in the constructors' table, a three-way fight between Russell, Hamilton and Norris for third in the drivers', and Gianpiero Lambiase's last race engineering Max Verstappen before he joins McLaren. Behind it all sits the FIA's ratified 2027 power-unit change, shifting the 50-50 split to 58-42 in favor of combustion with a 5 percent fuel-flow increase, 50 kW less peak battery power and 125 kW more recovery.",
+          "sources": [
+            {
+              "label": "Sky Sports",
+              "url": "https://www.skysports.com/f1/news/13619452/max-verstappen-confirms-abu-dhabi-grand-prix-will-be-final-red-bull-race-for-engineer-gianpiero-lambiase-before-joining-mclaren"
+            },
+            {
+              "label": "The National",
+              "url": "https://www.thenationalnews.com/sport/f1/2026/12/03/abu-dhabi-grand-prix-all-roads-lead-to-yas-marina-circuit-for-f1-season-finale/"
+            },
+            {
+              "label": "The Race (2027 engine rules)",
+              "url": "https://www.the-race.com/formula-1/f1-engine-rule-changes-2027-2028/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "engineersCorner": {
+    "headline": "Earth as a calibration standard",
+    "body": "A magnetometer in deep space has no absolute reference. It can measure changes in a field beautifully but cannot be sure of its own scale factor and offsets, and Europa Clipper's entire case for a subsurface ocean rests on reading induced magnetic fields at Europa precisely enough to infer the conductivity of a salty layer under tens of kilometers of ice. So the Dec 3 flyby at roughly 3,200 km is not just a velocity change: it drags the spacecraft through a field whose strength and direction are mapped to a fraction of a percent, giving the team the one thing they cannot get anywhere else between here and 2030, a known answer to check the instrument against. Gravity assists get credited for the delta-V. This one is also the calibration run."
+  },
+  "footnote": "Compiled from public reporting on Dec 2 to 3, 2026. Direct article fetches were blocked in this run, so items were cross-referenced across search summaries; single-source figures are flagged in the text."
+}
