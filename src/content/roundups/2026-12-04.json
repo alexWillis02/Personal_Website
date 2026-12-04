@@ -1,0 +1,201 @@
+{
+  "date": "2026-12-04",
+  "title": "Daily Briefing — Friday, December 4",
+  "coverage": "Covering roughly Dec 3 - Dec 4, 2026, plus two items from Dec 1 that are still the freshest hardware news in their area. This session's network policy blocked every direct article fetch (nytimes.com, spacenews.com, arstechnica.com, theverge.com and starlust.org all refused or would not resolve), so the NYT technology, science and business sections could not be read directly. Items below were assembled from search summaries cross-referenced across outlets; anything resting on a single report or an aggregator is flagged in the text.",
+  "top": [
+    {
+      "headline": "A reported OpenAI revenue miss knocks the whole AI hardware trade down",
+      "summary": "The Wall Street Journal reported Dec 4 that OpenAI ended November at roughly 50 billion dollars in annualized revenue, close to 20 percent short of its own fourth-quarter target, which it tied to a muted reception for GPT-6.2. Chip and neocloud names sold off hard in premarket trading, with Arm down about 7 percent, AMD down about 6 percent, Nvidia down about 4 percent and the iShares Semiconductor ETF off about 5 percent."
+    },
+    {
+      "headline": "Amazon buys 120 more New Glenn launches, probably the biggest commercial launch order ever",
+      "summary": "Amazon ordered 120 additional New Glenn flights from Blue Origin on Dec 3 to deploy more than 5,000 next-generation Leo satellites starting in 2029, split 50 on the current 7x2 configuration and 70 on the not-yet-flown 9x4. It makes Amazon the first customer for the bigger variant, and it is a remarkable vote of confidence in a rocket that has been grounded since a pad explosion in May."
+    },
+    {
+      "headline": "Washington's chip politics get loud: Huang testifies, then Trump tours TSMC Arizona",
+      "summary": "Nvidia's Jensen Huang spent more than three hours before the Senate Banking Committee on Dec 3 conceding he believes Nvidia-equipped systems were smuggled into China and blaming the complexity of his supply chain for the leakage. On Dec 4 President Trump went to TSMC's Arizona site to promote the foundry's 265 billion dollars of pledged US investment, even as TSMC shares slid and reporting said Chinese hyperscalers are shifting part of their 2027 Nvidia budgets to domestic silicon."
+    }
+  ],
+  "sections": [
+    {
+      "name": "AI",
+      "items": [
+        {
+          "headline": "OpenAI's growth stalls near 50 billion dollars annualized, and the supply chain feels it",
+          "summary": "Per the WSJ, OpenAI's annualized revenue has been roughly flat for two months at about 50 billion dollars, nearly 20 percent under an internal Q4 target, ahead of a possible 2027 listing. Separate reporting puts 2026 cash burn near 45 billion dollars. The read-through matters more than the number: almost every 2027 capex plan at Nvidia, Broadcom, Oracle and the neoclouds is underwritten by OpenAI's demand curve continuing to bend upward, so a flat quarter reprices the whole chain at once.",
+          "sources": [
+            { "label": "CNBC", "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html" },
+            { "label": "Investing.com", "url": "https://uk.investing.com/news/stock-market-news/global-ai-chip-stocks-fall-on-report-openai-revenue-missed-internal-target-5018491" }
+          ]
+        },
+        {
+          "headline": "DeepSeek sets red lines for what it will release as open weights",
+          "summary": "DeepSeek published a systemic risk policy on Dec 3 that sorts each candidate model into one of three tiers by benchmarking it against the strongest existing open-weight model and the leading closed model. Anything at or above that frontier needs a red-line analysis across cyber, chem-bio, manipulation and loss-of-control before weights ship, and the evaluations are run with service-layer safeguards disabled, on the sound logic that filters do not travel with downloaded weights. The lab says it stays committed to open weights and has not pulled existing releases.",
+          "sources": [
+            { "label": "Quartz", "url": "https://qz.com/deepseek-open-source-limits-safety-policy-120326" },
+            { "label": "Gizmodo", "url": "https://gizmodo.com/the-open-source-ai-revolution-is-starting-to-hit-a-wall-2000848732" }
+          ]
+        },
+        {
+          "headline": "DeepMind's agent harness claims a 42-year-old number-theory conjecture",
+          "summary": "Google DeepMind pushed two preprints totalling more than 260 pages claiming the average 5-torsion in class groups of imaginary quadratic fields is exactly 2, the value Cohen and Lenstra predicted in 1984. The work is credited to Cogentic, a multi-agent harness running an internal Gemini 4, with a single human author listed. Treat it as unverified: the Lean formalization has not been published and nothing is peer reviewed, so nobody outside Google can check the proof yet.",
+          "sources": [
+            { "label": "AI Daily Digest (GitHub)", "url": "https://github.com/diclogic/ai-daily-digest/issues/233" }
+          ]
+        },
+        {
+          "headline": "MedGemma 2 goes generally available as open weights",
+          "summary": "Google DeepMind and Google Research moved MedGemma 2, their open-weight multimodal health model family, into general availability on Dec 3. It follows CellGemma, built on the Gemma 4 E4B architecture and trained on more than 564 million cell states to predict cellular responses to candidate treatments. The pattern worth watching is Google shipping domain-specific open weights while keeping its frontier general models closed.",
+          "sources": [
+            { "label": "AI Compass", "url": "https://ashutoshai.com/ai-compass/2026/12/03/" }
+          ]
+        },
+        {
+          "headline": "The New York Times publishes where it will not let AI go",
+          "summary": "Zach Seward, who runs AI initiatives in the Times newsroom, laid out the paper's line on Dec 4: AI can search and organize information for reporters, but deciding what is true, significant and fair stays with journalists, and the models do not write the articles. It is a useful counterweight to the volume of AI-generated news aggregation now polluting search results, something this briefing runs into daily.",
+          "sources": [
+            { "label": "Tomorrow's Publisher", "url": "https://tomorrowspublisher.today/news/why-the-new-york-times-draws-the-line-at-ai-written-articles-9d3dc14db812/" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Space",
+      "items": [
+        {
+          "headline": "Amazon's 120-launch New Glenn order, and what the 9x4 actually is",
+          "summary": "The Dec 3 order covers 50 flights on the current New Glenn 7x2 and 70 on the 9x4, beginning in 2029, carrying more than 5,000 next-generation Amazon Leo satellites. Amazon is the first announced 9x4 customer, a stretched vehicle quoted at about 70 tonnes to LEO under an 8.7 m fairing. Most outlets put Amazon's prior New Glenn book at 24 flights, so the running total is roughly 144.",
+          "sources": [
+            { "label": "SpaceNews", "url": "https://spacenews.com/amazon-orders-120-new-glenn-launches/" },
+            { "label": "Blue Origin", "url": "https://www.blueorigin.com/news/amazon-leo-secures-120-incremental-new-glenn-launches" },
+            { "label": "CNBC", "url": "https://www.cnbc.com/2026/12/03/amazon-blue-origin-new-glenn-launches.html" }
+          ]
+        },
+        {
+          "headline": "The vehicle taking that order has not flown since May",
+          "summary": "New Glenn has been grounded since a ground hot-fire anomaly in May destroyed much of LC-36, traced to the main oxygen valve on one BE-4. Blue Origin slipped return to flight to January 2027 and is not rebuilding the old pad as-was, instead moving to a hybrid horizontal-and-vertical launch operations scheme it already had in development, with a reported 1,000 workers on day and night shifts. Blue Ring 1 is listed as the return mission.",
+          "sources": [
+            { "label": "CNBC", "url": "https://www.cnbc.com/2026/11/05/blue-origin-launch-new-glenn.html" },
+            { "label": "Space.com", "url": "https://www.space.com/space-exploration/launches-spacecraft/blue-origin-adding-second-pad-to-cape-canaveral-launch-complex-amid-rocket-explosion-repairs" }
+          ]
+        },
+        {
+          "headline": "Commercial space station bids are due Monday",
+          "summary": "Proposals for NASA's Commercial LEO Destinations program are due Dec 8, with awards expected in spring 2027 and a plan to fund two or more concepts before a later task order narrows the field. The House Appropriations Commerce-Justice-Science bill carries 400 million dollars for CLD against the 300 million the White House requested, which developers argue is enough for two stations. Blue Origin said in November it will not bid, leaving Orbital Reef without a NASA anchor customer.",
+          "sources": [
+            { "label": "Aerospace America", "url": "https://aerospaceamerica.aiaa.org/proposed-fiscal-2027-funding-could-support-two-commercial-space-stations-developers-say/" },
+            { "label": "SpaceQ", "url": "https://spaceq.ca/nasa-commercial-space-station-proposal-timeline-set/" }
+          ]
+        },
+        {
+          "headline": "Falcon 9 flew no Starlink missions in November as Starship took the job",
+          "summary": "SpaceX logged zero Falcon 9 Starlink launches in November, with Starship flying the month's only Starlink deployment from Starbase. That is the handover the whole architecture has been pointing at: Falcon 9 cadence gets freed up for customer and national security payloads while the constellation rides the cheaper per-kilogram vehicle. Falcon 9's December manifest is reported as about seven flights with only one for Starlink, and a Vandenberg NROL-132 mission was on the board around Dec 2-3.",
+          "sources": [
+            { "label": "Heise", "url": "https://www.heise.de/en/news/SpaceX-shifts-away-from-Falcon-9-No-Starlink-launches-for-a-month-11545766.html" }
+          ]
+        },
+        {
+          "headline": "Rocket Lab is still curing its way out of the Neutron dome problem",
+          "summary": "Neutron's first launch sits in 2027 after post-cure inspection found interlayer voids in a newly cured composite forward dome, in the thicker sections added by a later design change. The aft dome built with the revised process came out clean, and the replacement forward dome has to pass ultrasonic inspection before the schedule firms up, with that work expected to finish inside Q1 2027. One aggregator reported a Dec 3 post-cure inspection pass, which I could not confirm against Rocket Lab directly.",
+          "sources": [
+            { "label": "Via Satellite", "url": "https://www.satellitetoday.com/launch/2026/10/15/rocket-labs-neutron-debut-now-delayed-to-2027/" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tech, drones & defense",
+      "items": [
+        {
+          "headline": "Huang concedes smuggling, then Trump sells the Arizona story",
+          "summary": "In more than three hours before Senate Banking on Dec 3, Jensen Huang said he regretfully believes Nvidia-equipped computers were smuggled into China and attributed it to leakages in a complex supply chain, while denying knowing diversion. The next day Trump toured TSMC's Arizona fab to promote 265 billion dollars of pledged US investment. TSMC shares fell about 3 percent across the window on China export curbs, the OpenAI revenue report, and reporting that Chinese tech firms are moving part of their 2027 Nvidia budgets to domestic chips.",
+          "sources": [
+            { "label": "NewsNation", "url": "https://www.newsnationnow.com/business/tech/advanced-chip-maker-breaks-ground-arizona/" },
+            { "label": "ITV News", "url": "https://www.itv.com/news/2026-12-04/trump-to-tout-tsmcs-arizona-chip-expansion-after-nvidia-scrutiny" }
+          ]
+        },
+        {
+          "headline": "Archer closes the Wisk, Insitu and SkyGrid deal and Boeing becomes its biggest shareholder",
+          "summary": "Archer completed its all-stock acquisition of Boeing's Wisk Aero, Insitu and SkyGrid on Dec 1, confirmed Dec 3, making Boeing Archer's largest shareholder. In one move Archer picks up an autonomous eVTOL program, a mature military UAS business in Insitu, and an airspace management stack, which is a lot of unmanned-aviation surface area for a company that has not yet type-certificated its piloted Midnight. No eVTOL holds FAA type certification; Archer targets first Midnight passengers in 2027 under a market survey certificate.",
+          "sources": [
+            { "label": "AIN FutureFlight", "url": "https://ainonline.com/aviation-news/futureflight/2026-12-03/archer-closes-wisk-deal-making-boeing-top-shareholder" },
+            { "label": "AIN FutureFlight", "url": "https://www.ainonline.com/aviation-news/futureflight/2026-12-01/year-evtols-2026-brought-real-routes-no-fares" }
+          ]
+        },
+        {
+          "headline": "The FAA's Part 108 BVLOS deadline lands Monday",
+          "summary": "The FAA Reauthorization Act of 2024 gives the agency until about Dec 7 to issue the final Part 108 rule, which would create a standing beyond-visual-line-of-sight framework instead of today's one-off Part 107 waivers and exemptions. The rule has sat at White House review since July 10 and the FAA's own Unified Agenda target of July 2026 already slipped. The provision worth reading closely: under the NPRM, manned aircraft not broadcasting position via ADS-B Out or qualifying electronic conspicuity would have to yield to Part 108 drones.",
+          "sources": [
+            { "label": "AVweb", "url": "https://avweb.com/aviation-news/faa-deadline-part-108-approaches/" },
+            { "label": "Drone Launch Academy", "url": "https://dronelaunchacademy.com/resources/part-108/" }
+          ]
+        },
+        {
+          "headline": "MQ-28 Ghost Bat drops its first guided bomb",
+          "summary": "Boeing announced on Dec 1 that an MQ-28 released a GBU-39/B Small Diameter Bomb against a ground target at Point Mugu, its first air-to-ground weapon employment, less than a year after the type's first AIM-120 shot at Woomera. The aircraft flew the mission autonomously and released only after a human operator at the ground control station authorized the engagement, which is the architecture question that actually matters for collaborative combat aircraft. The GBU-39 gives better than 40 nautical miles of standoff.",
+          "sources": [
+            { "label": "The War Zone", "url": "https://www.twz.com/air/boeings-mq-28-ghost-bat-drops-its-first-air-to-ground-weapon" },
+            { "label": "The Aviationist", "url": "https://theaviationist.com/2026/12/01/mq-28-ghost-bat-releases-gbu-39-sdb/" }
+          ]
+        },
+        {
+          "headline": "Congress gets briefed on Baltic drone incursions as Estonia logs 39 strays",
+          "summary": "The Helsinki Commission took a Dec 3 briefing on Baltic drone threats and electronic warfare, with Estonia reporting 39 stray drones. The counter-drone market is answering with kinetic interceptors rather than jammers: Elbit's Iron Hawk and EDGE's SHAHEEN are both designed to physically destroy low-altitude threats, a tacit admission that GNSS jamming and spoofing no longer reliably stop a hardened or fiber-guided airframe.",
+          "sources": [
+            { "label": "DroneXL", "url": "https://dronexl.co/2026/12/03/helsinki-commission-baltic-drones-electronic-warfare-briefing-estonia" },
+            { "label": "UAS Vision", "url": "https://www.uasvision.com/" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Automotive & motorsport",
+      "items": [
+        {
+          "headline": "Ford sold 1,166 EVs in the US last month",
+          "summary": "Ford's November release puts total US sales at 150,255, down 8.9 percent, with battery EVs down 72.5 percent to 1,166 units and hybrids down 24.5 percent to 12,305. Year to date Ford EV volume is off 68 percent to 25,174. That is less than one percent of its monthly US volume, and it is the clearest single datapoint on what the expiry of the 7,500 dollar federal credit did to demand that was already being pulled forward.",
+          "sources": [
+            { "label": "Ford (PDF)", "url": "https://s205.q4cdn.com/882619693/files/doc_news/2026/Dec/02/Ford-U-S-November-2026-Sales-Release.pdf" },
+            { "label": "CBT News", "url": "https://www.cbtnews.com/ford-u-s-sales-fall-8-9-in-nov/" }
+          ]
+        },
+        {
+          "headline": "US EV share slips to 6.3 percent while hybrids absorb the demand",
+          "summary": "Battery EVs were 6.3 percent of US new vehicle sales through the first 11 months of 2026, down from 8 percent a year earlier, with the overall market off about 6.5 percent in November on fewer selling days and high loan rates. The split inside the Hyundai Motor Group is the interesting part: Hyundai EV volume fell 27.9 percent to 2,042 while its hybrids jumped about 42 percent, yet Kia EV volume rose 62 percent to 2,467. Same group, same incentives, very different product timing.",
+          "sources": [
+            { "label": "Beinsure", "url": "https://beinsure.com/news/us-electric-car-sales-lose-market-share-as-hybrid-demand-grows/" },
+            { "label": "MarketScreener", "url": "https://www.marketscreener.com/news/ford-hyundai-us-sales-down-slightly-in-november-as-evs-drag-ce7d51d9de8af521" }
+          ]
+        },
+        {
+          "headline": "Ferrari names its 2027 Le Mans Hypercar the 499 P2",
+          "summary": "Ferrari confirmed on Dec 4 that the successor to the Le Mans-winning 499P will be called the 499 P2, with a formal reveal on Feb 8-9, 2027 and a race debut at the Qatar 1812 km on Mar 26-28. Reports say the changes go past aerodynamics and into the powertrain, which matters because the current 499P took three straight Le Mans wins and the 2025 Hypercar titles, so Maranello is choosing to re-engineer a car that was already winning rather than defend it.",
+          "sources": [
+            { "label": "DailySportsCar", "url": "https://www.dailysportscar.com/2026/12/04/2027-ferrari-hypercar-named-499-p2.html" },
+            { "label": "Speedweek", "url": "https://speedweek.com/en/a/wec/ferrari-wec-hypercar-499-p2-2027" }
+          ]
+        },
+        {
+          "headline": "F1's Friday in Abu Dhabi: titles gone, 2027 everywhere",
+          "summary": "Max Verstappen led FP1 at Yas Marina from Charles Leclerc and Lewis Hamilton, with Frederik Vesti deputizing for George Russell, before Lando Norris topped FP2 on Dec 4. Newly crowned champion Kimi Antonelli ran sixth then fifth on a mixed old-and-new parts package as Mercedes chases a low-speed corner weakness it wants understood before the 2027 reset. With both titles settled the live stakes are the prize-money gap behind the leaders and the third place fight between Russell, Hamilton and Norris.",
+          "sources": [
+            { "label": "Formula 1", "url": "https://www.formula1.com/en/latest/article/fp1-verstappen-fastest-in-opening-practice-from-leclerc-and-hamilton-in-abu-dhabi.4LlhjZAZ1bIfIuQZeVTobl" },
+            { "label": "The Race", "url": "https://www.the-race.com/formula-1/2026-f1-abu-dhabi-gp-fp2-everything-that-happened/" }
+          ]
+        },
+        {
+          "headline": "BYD posts a fourth straight BEV record as its hybrids fall away",
+          "summary": "BYD sold a record 322,520 battery electric cars in November, up 35.8 percent year over year and 5.5 percent on October, its fourth consecutive monthly BEV record. Plug-in hybrids fell 28.1 percent, so total sales rose only 4.2 percent to 500,170. The mix shift is the story: BYD is converting its own PHEV buyers to full EVs while Western markets move the other direction toward hybrids.",
+          "sources": [
+            { "label": "TeslAnt", "url": "https://teslant.com/en/news/byd-november-2026-record-bev-322520-2026-12" }
+          ]
+        }
+      ]
+    }
+  ],
+  "engineersCorner": {
+    "headline": "70 of Amazon's 120 New Glenn flights are on a rocket with 13 engines that has never flown",
+    "body": "The New Glenn designations are literally engine counts per stage. The 7x2 that has flown is seven BE-4 methalox engines on the reusable booster and two hydrolox BE-3U vacuum engines upstairs. The 9x4 Amazon just bought 70 flights of is nine BE-4s and four BE-3Us, under an 8.7 m fairing, quoted at roughly 70 tonnes to LEO. Run the arithmetic on the order and 5,000-plus satellites across 120 launches is about 42 spacecraft per flight, against the 48 per launch Amazon has previously cited for New Glenn Leo missions. So the order is sized with real dispenser margin built in, for a stage-two cluster that has not yet lit on a pad that is still being rebuilt."
+  },
+  "footnote": "Compiled from public reporting on December 3-4, 2026. Direct article fetches were blocked by this session's network policy, so items were cross-referenced across search summaries; single-source and aggregator-only claims are flagged in the text."
+}
