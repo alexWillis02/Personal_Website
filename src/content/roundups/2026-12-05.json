@@ -1,0 +1,185 @@
+{
+  "date": "2026-12-05",
+  "title": "Daily Briefing — Saturday, December 5",
+  "coverage": "Covering roughly Dec 4 - Dec 5, 2026, with a few Dec 1-3 items where they are still the freshest news in their area. This session's network policy blocked every direct article fetch (nytimes.com, formula1.com, spacenews.com, motorsportweek.com, reuters.com and arstechnica.com all refused or would not resolve), so the NYT technology, science and business sections could not be read directly. Items below were assembled from search summaries cross-referenced across outlets, and anything resting on a single report is flagged in the text. Abu Dhabi F1 qualifying ran this morning but only in-progress timing snapshots were indexed at compile time, so the final grid is explicitly not stated below.",
+  "top": [
+    {
+      "headline": "A China-linked crew used an AI hacking tool to get inside CIA and FBI systems",
+      "summary": "The New York Times, citing US officials, reported that hackers most likely tied to China breached an unclassified CIA system, the FBI's National Crime Information Center and probably an Agriculture Department network using an AI tool called Artex. Reuters said it could not immediately verify the report, the CIA declined to comment, and the FBI and USDA did not respond, so this rests on NYT's sourcing for now."
+    },
+    {
+      "headline": "An uncrewed fighter fired a missile out of its own weapons bay for the first time",
+      "summary": "General Atomics' YFQ-42A Vengeance launched an AIM-120 AMRAAM from its internal bay over the Mojave Desert, the first internal-bay air-to-air shot by a Collaborative Combat Aircraft. Anduril's YFQ-44A Fury fired an AMRAAM back in July, but from an external pylon, which is the whole engineering distinction: the bay is what preserves the low-observable shaping and the drag budget."
+    },
+    {
+      "headline": "Brussels says Meta broke the DSA by letting AI-generated scam ads run",
+      "summary": "The European Commission issued preliminary findings that Meta failed to assess the risk of ads using AI-generated impersonations of public figures pushing fake investments, and that its fake-account detection and user reporting tools were inadequate. It is a preliminary step rather than a fine, but a final adverse decision carries exposure of up to 6 percent of Meta's global annual turnover."
+    }
+  ],
+  "sections": [
+    {
+      "name": "AI",
+      "items": [
+        {
+          "headline": "AI-assisted intrusions reached CIA, FBI and USDA networks",
+          "summary": "US officials told the NYT that China-linked hackers used a tool called Artex to automate multiple stages of intrusions into an unclassified CIA system, the FBI's National Crime Information Center and likely a USDA network. The tool was reportedly built as a defensive red-team utility, and the FBI warned in a November alert that a range of actors had been abusing it since at least August. Microsoft has previously tied the tool to China-aligned groups including Salt Typhoon; Beijing denies the allegations.",
+          "sources": [
+            { "label": "Japan Times", "url": "https://japantimes.co.jp/news/2026/12/05/asia-pacific/ai-china-us-agencies-hacking" },
+            { "label": "IBTimes SG", "url": "https://www.ibtimes.sg/ai-hacking-tool-artex-suspected-cia-fbi-usda-breaches-china-linked-hackers-under-scrutiny-97090" }
+          ]
+        },
+        {
+          "headline": "EU preliminarily finds Meta in breach of the DSA over AI scam ads",
+          "summary": "The Commission's preliminary view is that Meta did not adequately assess risks from deceptive ads built on AI-generated or manipulated impersonations of public figures, and that fake accounts posting them at volume went underdetected. Regulators say the ads racked up billions of impressions in the EU; the probe dates to April 2024 and draws on complaints routed through the Irish, Czech and Austrian Digital Services Coordinators. Meta rejects the findings and says it removed 16 million accounts linked to scam centres and over 159 million scam ads in the past year.",
+          "sources": [
+            { "label": "Quartz", "url": "https://qz.com/eu-meta-ai-scam-ads-facebook-instagram-120326" },
+            { "label": "Unite.AI", "url": "https://www.unite.ai/metas-scam-ad-safeguards-fall-short-in-preliminary-eu-dsa-findings/" }
+          ]
+        },
+        {
+          "headline": "Gemini 4 Neon lands in AI Mode in Search",
+          "summary": "Google said on Dec 4 that Neon is rolling out inside AI Mode in Search for AI Pro and Ultra subscribers, though Hydrogen keeps the default model slot and no completion date was given. Neon launched Nov 18 as the middle tier of the Gemini 4 family, between Hydrogen and Carbon, priced around 3 dollars per million input tokens and 15 per million output, with a 1 million-token context window and a 95 percent discount on cached input. The pitch is Carbon-class reasoning at closer to Flash latency for software engineering and knowledge work.",
+          "sources": [
+            { "label": "9to5Google", "url": "https://9to5google.com/2026/11/18/gemini-4-neon-announcement/" },
+            { "label": "TestingCatalog", "url": "https://www.testingcatalog.com/google-launches-gemini-4-neon-on-gemini-antigravity-and-apis/" }
+          ]
+        },
+        {
+          "headline": "Cognition's valuation triples in seven months to 78 billion dollars",
+          "summary": "Reuters reported the coding-agent startup raised more than 3 billion dollars at a 78 billion dollar valuation, over 60 percent above the 48 billion it carried in September. The raise stands out against the same week's gloom about OpenAI's revenue pace, which suggests capital is still flowing hard to agentic coding specifically rather than to AI broadly.",
+          "sources": [
+            { "label": "The Outpost", "url": "https://theoutpost.ai/news-story/cognition-s-valuation-has-tripled-in-seven-months-to-78-billion-34565/" }
+          ]
+        },
+        {
+          "headline": "Banks start asking whether the chips in Asian AI data centers are even legal to ship",
+          "summary": "Lenders including Citigroup and ING are reportedly tightening diligence on loans for Asian AI data centers after the Nov 19 US export rules put Indonesia, Malaysia, Singapore, Thailand and Brazil on a license-required list. One lender is said to be asking an Indonesian neocloud, which closed a 3.1 billion dollar term loan in September, whether its hardware can lawfully arrive at all. Export control is now a credit question, not just a compliance one.",
+          "sources": [
+            { "label": "AI Weekly (Reuters summary)", "url": "https://aiweekly.co/ai-news-today" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Space",
+      "items": [
+        {
+          "headline": "Falcon 9 lofts MDA's CHORUS radar satellites, plus a passenger nobody will name",
+          "summary": "A Falcon 9 lifted off from Cape Canaveral SLC-40 on Friday morning with MDA Space's first CHORUS C-band SAR satellites, in what was reported as the 126th Falcon 9 flight of 2026. Five satellites total rode up, including an unidentified smallsat variously called Rose or PECCY that neither SpaceX nor MDA has explained. MDA expects CHORUS commercial operations to begin in 2027 as the follow-on to RADARSAT-2.",
+          "sources": [
+            { "label": "Spaceflight Now", "url": "https://spaceflightnow.com/2026/12/04/spacex-launches-canadian-radar-imaging-satellites-from-cape-canaveral" },
+            { "label": "Space.com", "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-4-earth-observing-radar-satellites-and-1-mystery-spacecraft-to-orbit-from-florida-video" }
+          ]
+        },
+        {
+          "headline": "NROL-132 slips a day to today, carrying the 16th batch of the NRO's proliferated constellation",
+          "summary": "The mission moved from Thursday to a three-hour window opening 11:48 a.m. PT today from Vandenberg SLC-4E, with a Sunday backup at 11:34 a.m. PT. It is the sixteenth tranche of the National Reconnaissance Office's proliferated architecture built with Northrop Grumman, the Starshield-derived program that has quietly become the highest-cadence classified constellation in orbit. OneWeb 21 and NROL-53 are queued behind it next week.",
+          "sources": [
+            { "label": "GSM Global News", "url": "https://gsmglobalnews.com/article/d20261205-nrol1321.html" },
+            { "label": "Spaceflight Now (prior NRO batch)", "url": "https://spaceflightnow.com/2026/11/21/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-national-reconnaissance-office-3/" }
+          ]
+        },
+        {
+          "headline": "Neutron slides to 2027 and Rocket Lab raises the sticker price 27 percent",
+          "summary": "A manufacturing problem in part of a propellant tank pushed Neutron's debut into 2027, and management now expects adjusted EBITDA to turn positive within six months of a first successful flight. Even so the order book grew to 16 Neutron missions, eight of them signed in Q3 for over 515 million dollars, and the base price moved from 55 million to 70 million dollars. Raising price 27 percent while slipping schedule is a bet that medium-lift supply, not demand, is the binding constraint.",
+          "sources": [
+            { "label": "Globe and Mail", "url": "https://www.theglobeandmail.com/investing/markets/stocks/RKLB/pressreleases/8822322/the-honeymoon-is-over-between-rocket-lab-and-its-investors/" },
+            { "label": "Motley Fool", "url": "https://fool.com/investing/2026/12/05/my-5-boldest-predictions-for-space-stocks-in-2027" }
+          ]
+        },
+        {
+          "headline": "The Artemis III plan of record now starts with an uncrewed Blue Moon on New Glenn",
+          "summary": "NASA's restructured architecture has Blue Origin flying a Blue Moon Mk2 test article on New Glenn first, followed by an SLS/Orion crew launch for rendezvous and docking demonstrations, with a Starship test article also in the sequence. Blue Origin is still working back to flight after the hot-fire anomaly at LC-36A and has been vocal about holding a Q4 2026 lander milestone. Whichever of Blue Origin and SpaceX performs better on Artemis III shapes the Artemis IV selection, so this is a competitive flyoff dressed as a test campaign.",
+          "sources": [
+            { "label": "NASASpaceflight", "url": "https://www.nasaspaceflight.com/2026/10/blue-origin-update-2/" },
+            { "label": "CNN", "url": "https://www.cnn.com/2026/10/23/science/nasa-artemis-update-spacex-starship-blue-origin" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tech, drones & defense",
+      "items": [
+        {
+          "headline": "YFQ-42A Vengeance fires an AMRAAM from its internal bay",
+          "summary": "General Atomics and the Air Force put a live AIM-120 out of the Vengeance's internal weapons bay against a digital target over the Mojave, reportedly a first for any CCA-class aircraft. The bay is sized for two AMRAAMs, and getting a clean separation out of an enclosed cavity at speed is a genuinely hard aero problem: you fight cavity acoustics and unsteady shear-layer flow that an external pylon simply does not have. Preceding tests used weapons surrogates to clear carriage loads, datalink integration and operator command execution.",
+          "sources": [
+            { "label": "FlightGlobal", "url": "https://www.flightglobal.com/defence/2026/12/general-atomics-fires-first-air-to-air-missile-from-yfq-42as-internal-bay/" },
+            { "label": "TWZ", "url": "https://www.twz.com/air/yfq-42a-vengeance-fires-its-first-missile-and-did-it-from-its-weapons-bay" }
+          ]
+        },
+        {
+          "headline": "The FAA's statutory BVLOS deadline arrives Monday with the rule still at OIRA",
+          "summary": "The FAA Reauthorization Act of 2024 gave the agency until Dec 7, 2026 to issue the final Part 108 rule, and as of Dec 1 it was still under White House OIRA review with no publication date confirmed. The proposal would cover aircraft up to 1,320 lb and create a companion Part 146 to certify the data service providers handling traffic coordination. Until it lands, routine beyond-visual-line-of-sight work still runs on Part 107 waivers and exemptions.",
+          "sources": [
+            { "label": "DRONELIFE", "url": "https://dronelife.com/2026/12/01/faa-bvlos-rule-december-7-deadline/" },
+            { "label": "AVweb", "url": "https://avweb.com/aviation-news/faa-deadline-part-108-approaches/" }
+          ]
+        },
+        {
+          "headline": "The FAA accepts Tulsa's citywide drone airspace net days before Part 108",
+          "summary": "Tulsa's SAFE-T system, which fuses shared radar returns with Remote ID data into a city-scale picture for BVLOS operations, got FAA acceptance this week. It is the kind of municipal detect-and-avoid infrastructure Part 146 would formalize, and the timing suggests regulators are pre-positioning reference deployments. Worth noting that neither the city's release nor the SAFE-T site spells out exactly what the FAA's acceptance legally confers.",
+          "sources": [
+            { "label": "DroneXL", "url": "https://dronexl.co/2026/12/03/faa-accepts-tulsa-safe-t-citywide-drone-airspace-part-108" }
+          ]
+        },
+        {
+          "headline": "Elroy Air goes public, putting heavy autonomous cargo VTOL on the tape",
+          "summary": "Elroy Air completed its business combination with Inflection Point Acquisition Corp on Dec 2, giving the hybrid-electric autonomous cargo aircraft maker public-market funding. Its Chaparral targets the few-hundred-pound payload class with a modular pod that loads and unloads without ground handling, which is the actual bottleneck in contested or austere logistics. The listing is a read on investor appetite for cargo autonomy specifically, as distinct from passenger air taxis.",
+          "sources": [
+            { "label": "DRONELIFE", "url": "https://dronelife.com/2026/12/04/heavy-cargo-drones-elroy-air-public-investment/" }
+          ]
+        },
+        {
+          "headline": "Joby and Archer both push first US passenger service to 2027",
+          "summary": "Neither company holds an FAA type certificate yet: Joby is in the fifth and final stage of type certification, and Archer says it has closed Phase 3 of four and is working Phase 4. Both have moved initial US passenger operations from 2026 to 2027, with Joby planning FAA pilot training and more flight test in the first half under the eVTOL Integration Pilot Program. Archer's nearer-term revenue path runs through the UAE on a restricted type certificate track instead.",
+          "sources": [
+            { "label": "AVweb", "url": "https://avweb.com/aviation-news/joby-archer-initial-passenger-ops-2027/" },
+            { "label": "FlightGlobal", "url": "https://www.flightglobal.com/business-general-aviation/2026/12/your-ride-is-on-the-way-uae-readies-for-evtol-operations/" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Automotive & motorsport",
+      "items": [
+        {
+          "headline": "Factorial signs its sixth top-10 automaker for 450 Wh/kg solid-state cells",
+          "summary": "Factorial announced a joint development agreement with an unnamed top-10 global automaker for its sulfide-based Solstice all-solid-state platform, which the company claims can reach roughly 450 Wh/kg. That joins Mercedes-Benz, Stellantis, Hyundai, Kia and VW's PowerCo, and the CEO said two partners converted from MOUs to full JDAs this year. No vehicle test or production timeline was given for the new partner, which is the detail that still separates solid-state announcements from solid-state cars.",
+          "sources": [
+            { "label": "GlobeNewswire", "url": "https://www.globenewswire.com/news-release/2026/12/01/3412793/0/en/factorial-signs-joint-development-agreement-with-top-10-global-automaker-to-advance-solstice-all-solid-state-battery-technology.html" },
+            { "label": "electrive", "url": "https://www.electrive.com/2026/12/02/factorial-secures-another-major-partner-for-solid-state-batteries/" }
+          ]
+        },
+        {
+          "headline": "Ford will end vehicle production at Cologne in June 2028 and kill the Explorer and Capri EVs",
+          "summary": "Ford set a June 2028 end date for assembly at Cologne-Niehl, affecting about 2,300 jobs and carrying charges reported at up to 2.2 billion dollars. The plant opened in mid-2023 after a roughly 2 billion dollar conversion with capacity for 250,000 EVs a year and never came close to that utilization. A spokesperson confirmed the European electric Explorer and Capri get discontinued rather than relocated, so two MEB-based Fords disappear with the line.",
+          "sources": [
+            { "label": "electrive", "url": "https://www.electrive.com/2026/12/01/ford-to-end-vehicle-production-in-cologne-by-2028/" },
+            { "label": "FleetPoint", "url": "https://www.fleetpoint.org/ford-2/ford-to-end-explorer-and-capri-production-at-cologne/" }
+          ]
+        },
+        {
+          "headline": "Porsche commits the electric 718 Boxster to series production for 2027",
+          "summary": "Porsche confirmed the battery-electric 718 Boxster for a 2027 debut with a promised sub-three-second sprint, continuing the mid-engine car's move to a mid-mounted battery pack. It lands in a week when Porsche is also understood to be hedging via a flexible-architecture powertrain concept spanning BEV, hybrid and combustion. The company is effectively keeping both doors open while committing hardware to one of them.",
+          "sources": [
+            { "label": "autoevolution", "url": "https://www.autoevolution.com/news/" }
+          ]
+        },
+        {
+          "headline": "Abu Dhabi closes 2026 with a 95 million dollar fight for third in the constructors'",
+          "summary": "With the drivers' and constructors' titles already settled, the live money at Yas Marina is the prize-fund gap for P3, reported at around 95 million dollars, and McLaren took the advantage into qualifying after Lando Norris topped final practice at 1:24.902 with George Russell 0.160s back. Qualifying ran this morning but only mid-session timing snapshots were indexed when this was compiled, and they conflict, so the final grid is not stated here. Check the official FIA classification before betting anything on a pole claim you read today.",
+          "sources": [
+            { "label": "PlanetF1", "url": "https://www.planetf1.com/news/abu-dhabi-grand-prix-2026-fp3-report" },
+            { "label": "RaceFans", "url": "https://www.racefans.net/2026/12/05/norris-leads-russell-in-uneventful-final-practice-session-at-yas-marina/" }
+          ]
+        }
+      ]
+    }
+  ],
+  "engineersCorner": {
+    "headline": "450 Wh/kg is roughly 1.6x the best cells shipping in cars today",
+    "body": "Factorial's claimed Solstice figure sits against roughly 250-300 Wh/kg for strong current NMC pouch cells. For a UAV that ratio matters more than it does for a car, because endurance scales with pack specific energy at fixed mass fraction: swapping 280 Wh/kg for 450 Wh/kg buys about 60 percent more energy for the same battery mass, or the same energy for 38 percent less mass. On an airframe where every kilogram of battery is a kilogram not spent on payload or structure, that is the difference between a demonstrator and a mission."
+  },
+  "footnote": "Compiled from public reporting, cross-referenced across outlets where possible. Direct article fetches were blocked in this run, so items rest on search summaries; single-source and provisional items are flagged in the text."
+}
