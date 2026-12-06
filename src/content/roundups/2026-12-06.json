@@ -1,0 +1,276 @@
+{
+  "date": "2026-12-06",
+  "title": "Daily Briefing — Sunday, December 6",
+  "coverage": "Covering roughly Dec 5 - Dec 6, 2026, with a few Dec 3-4 items where they are still the freshest news in their area. This session's network policy blocked every direct article fetch (nytimes.com, en.wikipedia.org, space.com and spaceflightnow.com all refused to resolve), so the NYT technology, science and business sections could not be read directly and nothing below is a verbatim read of a paywalled page. Items were assembled from search summaries cross-referenced across outlets, and anything resting on one report or on company claims is flagged in the text.",
+  "top": [
+    {
+      "headline": "Anthropic and OpenAI confirm their models found real flaws in internet cryptography",
+      "summary": "In a joint statement Saturday both labs said unreleased models independently turned up weaknesses in cryptography that protects the internet, that they reported the findings to the US government, and that they are withholding technical details while adding model safeguards. Both are pulling their own post-quantum migration forward to the first half of 2027, and the Financial Times reports the findings did not compromise RSA-2048."
+    },
+    {
+      "headline": "Verstappen wins the Abu Dhabi finale on lap 57 of 58; Antonelli is the 2026 champion",
+      "summary": "Max Verstappen passed Oscar Piastri with two laps left to win by 1.672 seconds, from fourth on the grid and after radioing that the car was falling apart. Kimi Antonelli finished third and closes the year as world champion on 442 points, with Mercedes already holding its ninth constructors' title."
+    },
+    {
+      "headline": "Nvidia delays its quarterly report and reopens its Taiwan shipments to compliance review",
+      "summary": "Nvidia disclosed material weaknesses in internal controls, including senior managers failing to disclose potential conflicts of interest, and said it is re-examining some Taiwan product shipments for US export compliance. The filings follow Jensen Huang's congressional testimony in which he acknowledged under oath that Nvidia AI chips were diverted into China, reversing earlier denials."
+    }
+  ],
+  "sections": [
+    {
+      "name": "AI",
+      "items": [
+        {
+          "headline": "Joint OpenAI-Anthropic disclosure: AI-found cryptographic weaknesses, migration pulled to H1 2027",
+          "summary": "Both companies said Saturday they are accelerating safeguards on commercial and internal models to stop them being used to build attacks on widely used cryptography, after researchers at each lab separately found flaws while testing unreleased models in recent months. They say there is no immediate danger to the public, that the findings do not affect NIST's post-quantum standards, and that their own RSA and ECC exit now targets the first half of 2027 with critical systems moving sooner. For anyone shipping embedded or avionics software, that is the real signal: start the crypto inventory now, because long-lived keys in flight hardware are the hardest to rotate.",
+          "sources": [
+            {
+              "label": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html"
+            },
+            {
+              "label": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/6/openai-anthropic-say-speeding-up-efforts-to-upgrade-encryption-systems"
+            },
+            {
+              "label": "BleepingComputer",
+              "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/"
+            }
+          ]
+        },
+        {
+          "headline": "The disclosure draws a backlash, and RSA-2048 is still standing",
+          "summary": "Rumors that a frontier model had cracked RSA-2048 ran for days before the statement, bitcoin fell by double digits Thursday after eight large tech companies urged faster quantum-resistant adoption, and critics are now faulting both labs for letting the panic run without correcting it. The FT, citing people briefed on the findings, reports RSA-2048 was not compromised, and the labs say the results are unrelated to Anthropic's lattice-cryptography paper published Monday. Treat the RSA-2048 conclusion as secondhand until technical detail is published.",
+          "sources": [
+            {
+              "label": "BleepingComputer",
+              "url": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/"
+            },
+            {
+              "label": "Decrypt",
+              "url": "https://decrypt.co/384540/your-coins-are-fine-openai-anthropic-havent-broken-encryption"
+            }
+          ]
+        },
+        {
+          "headline": "MI6 chief tells Britain to buckle up for AI-scaled cognitive warfare",
+          "summary": "Speaking at the Doha Forum on Saturday, MI6 head Blaise Metreweli called the AI threat potentially catastrophic and said to expect increased cognitive warfare as Russia sharply raises its disinformation budget and AI scales personalized manipulation. She said the service is also tracking catastrophic risks around AI-assisted chemical and biological weapons development, and urged Chinese and American developers to keep a human in the loop. Her remarks followed a Kremlin-spread fake transcript of a call between Andy Burnham and Emmanuel Macron that both London and Paris denied ever happened.",
+          "sources": [
+            {
+              "label": "The Washington Post",
+              "url": "https://www.washingtonpost.com/world/2026/12/05/mi6-chief-warns-cognitive-warfare-increased-threats-by-russia/"
+            },
+            {
+              "label": "LBC",
+              "url": "https://www.lbc.co.uk/article/mi6-chief-calls-britain-buckle-up-potentially-catastrophic-ai-threats-5Hjdp4Z_2/"
+            }
+          ]
+        },
+        {
+          "headline": "Chinese AI firms still reach top US chips by renting capacity inside US data centers",
+          "summary": "NBC News reports that ByteDance, Tencent, Alibaba and others spend billions renting compute in US data centers, which experts describe as a loophole in current export rules: the chips never leave the country, so the controls on exporting hardware do not bite. It lands the same week Huang conceded diversion into China and a separate CNBC report traced an A800 to the AI training of a Chinese-built satellite later used in an Iranian attack on US assets. Expect this to be the next thing Congress legislates against, because it is a rules problem rather than a hardware one.",
+          "sources": [
+            {
+              "label": "NBC News",
+              "url": "https://www.nbcnews.com/tech/tech-news/nvidia-chips-ai-china-bytedance-tencent-alibaba-access-loophole-data-rcna612234"
+            },
+            {
+              "label": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Space",
+      "items": [
+        {
+          "headline": "Falcon 9 puts up NROL-132 from Vandenberg; booster B1088 logs its 21st flight",
+          "summary": "The mission lifted off from SLC-4E at Vandenberg at 1 p.m. EST Saturday carrying another batch of the National Reconnaissance Office's proliferated low-Earth-orbit reconnaissance constellation, and the first stage landed on Of Course I Still Love You about eight and a half minutes later. B1088's 21st flight is the engineering story here: the Falcon 9 booster fleet is now routinely running past the 20-flight recertification mark SpaceX once treated as the ceiling. The payload count and orbit are classified, as usual for NRO proliferated-architecture flights.",
+          "sources": [
+            {
+              "label": "Spaceflight Now",
+              "url": "https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro/"
+            },
+            {
+              "label": "Space.com",
+              "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-classified-spy-satellites-from-california-for-us-national-reconnaissance-office-photos"
+            }
+          ]
+        },
+        {
+          "headline": "New Glenn's second stage hot-fires at Stennis on the old Saturn V stand",
+          "summary": "Blue Origin fired both BE-3U engines on a GS2 acceptance test at NASA Stennis and says the run met its pre-launch objectives, the first upper-stage hot-fire at the refurbished facility. It is a meaningful step back after the NG-3 failure in April and the May 28 ground explosion at LC-36, with the company pointing to a return to flight in early 2027 on NG-4.1 and giving no firm date. Using a historic Saturn V test stand for liquid-hydrogen upper-stage acceptance gives Blue Origin a cadence path that does not tie up the Florida pad.",
+          "sources": [
+            {
+              "label": "FlightGlobal",
+              "url": "https://www.flightglobal.com/space/2026/12/blue-origin-conducts-initial-new-glenn-hot-fire-test-at-refurbished-stennis-facility"
+            },
+            {
+              "label": "NewSpace Economy",
+              "url": "https://newspaceeconomy.ca/2026/12/05/new-glenn-first-upper-stage-hotfire-stennis/"
+            }
+          ]
+        },
+        {
+          "headline": "Starship Flight 16 slides to no earlier than Dec. 16 after a single-engine static fire",
+          "summary": "Ship 43 has completed its static fire and the current operations listing puts Flight 16 at NET Dec. 16, about 33 days after Flight 15 on Nov. 13, with an earlier FAA-referenced Dec. 10 target now stale. The flight's stated goals are catching both stages and deploying Starlink V3 satellites, and the Flight 17 booster is already being prepped for transport to Florida. A 33-day turnaround with a dual-stage catch attempt is the tightest cadence-plus-complexity combination the program has tried.",
+          "sources": [
+            {
+              "label": "Starlust (static fire)",
+              "url": "https://starlust.org/spacex-conducts-starships-static-fire-test-for-flight-16-prepares-flight-17-booster-for-transport-to-florida/"
+            },
+            {
+              "label": "Starlust (Flight 16 date)",
+              "url": "https://starlust.org/starship-flight-16-mega-rocket-could-launch-again-on-december-16-just-33-days-from-flight-15/"
+            }
+          ]
+        },
+        {
+          "headline": "Amazon Leo commits nearly 2 billion dollars in Washington and buys 120 New Glenn launches",
+          "summary": "Amazon leased a 700,000-square-foot Seattle-area satellite factory and will build a Bellevue mission control as part of a roughly 2 billion dollar regional expansion it says will more than triple Leo satellite production. Separately it booked 120 more launches on New Glenn starting in 2029, a striking vote of confidence in a rocket that has not flown since May. With about 450 satellites up, Amazon says Leo service begins at certain latitudes within weeks.",
+          "sources": [
+            {
+              "label": "GeekWire",
+              "url": "https://www.geekwire.com/2026/after-amazons-2b-leo-expansion-gov-ferguson-warns-aerospace-lead-isnt-guaranteed/"
+            },
+            {
+              "label": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/03/amazon-blue-origin-new-glenn-launches.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tech, drones & defense",
+      "items": [
+        {
+          "headline": "Nvidia's compliance problem is now a controls problem",
+          "summary": "Nvidia delayed its quarterly financial report after identifying material weaknesses in internal controls, including senior management failing to disclose relationships that could create conflicts of interest, and told regulators it is reevaluating some Taiwan product shipments for US compliance. Huang's Senate Banking testimony Thursday was more cooperative than earlier appearances and he broke from his prior position that there was no evidence Megaspeed International helped move chips to China; Megaspeed denies wrongdoing. Nvidia's own prepared statement still maintains it followed every export law, so the company's public account and the House readout do not fully agree.",
+          "sources": [
+            {
+              "label": "Bloomberg",
+              "url": "https://www.bloomberg.com/news/articles/2026-12-05/nvidia-flags-taiwan-chip-shipments-in-us-compliance-review"
+            },
+            {
+              "label": "The Washington Post",
+              "url": "https://www.washingtonpost.com/technology/2026/12/04/nvidia-reveals-internal-management-failures-it-probes-ceo-chip-shipments/"
+            }
+          ]
+        },
+        {
+          "headline": "X-Bow clears three more flights of Buckler, a sub-100,000-dollar supersonic drone interceptor",
+          "summary": "X-Bow Systems says a second campaign of three successful flights produced clear skies and a lot of performance data for Buckler, the ground-launched supersonic interceptor it unveiled at Farnborough in July and aimed squarely at Group 3 UAS. The company builds the airframe, the solid rocket motor and the propellant in house, and additively manufactures the propellant grain, which is the part that makes a sub-100,000-dollar unit price plausible at volume. X-Bow has not disclosed the test site, flight range, guidance fit, or whether live aerial targets were engaged, so the performance claims are company-sourced.",
+          "sources": [
+            {
+              "label": "Defence Blog",
+              "url": "https://defence-blog.com/x-bows-sub-100k-buckler-drone-killer-passes-three-test-flights/"
+            },
+            {
+              "label": "Defence Industry Europe",
+              "url": "https://defence-industry.eu/x-bow-launches-buckler-interceptor-under-100000-to-counter-group-3-drones-and-ease-allied-air-defense-cost-pressure-at-scale/"
+            }
+          ]
+        },
+        {
+          "headline": "A Ukrainian Vampire bomber survives an attack by four Russian interceptor drones mid-mission",
+          "summary": "Operator SkyFall says its heavy multirotor bomber was engaged by four Russian FPV interceptors during a sortie, took the hits, and continued the mission, which is the clearest public sign yet that drone-on-drone air combat is now a routine threat axis rather than a novelty. For anyone building large multirotors, the takeaway is survivability design: redundant arms and ESCs, a flight controller that can hold attitude with lost thrust, and enough structural margin to fly home damaged. Single-source account from the operating company, not independently verified.",
+          "sources": [
+            {
+              "label": "Militarnyi",
+              "url": "https://militarnyi.com/en/news/vampire-bomber-drone-fends-off-attack-by-four-russian-interceptor-drones/"
+            }
+          ]
+        },
+        {
+          "headline": "FAA extends comment on Zipline's bid for up to 65,000 deliveries a day in Arizona",
+          "summary": "The FAA gave the public until Dec. 24 on the draft environmental assessment for Zipline's Phoenix and Tucson expansion after a required public notice never ran in Tucson, a procedural slip with real schedule cost. The requested volume, up to 65,000 deliveries a day, would be a step change from Zipline's current Dallas-Fort Worth, Houston, Austin and Cleveland operations, and the company says it hopes to launch Phoenix next year with no timeline for Tucson. It is a reminder that the binding constraint on scaled drone delivery is NEPA paperwork and airspace integration, not airframes.",
+          "sources": [
+            {
+              "label": "DroneXL",
+              "url": "https://dronexl.co/2026/12/04/zipline-arizona-draft-ea-comments-extended-december-24-tucson/"
+            },
+            {
+              "label": "KGUN 9",
+              "url": "https://kgun9.com/news/local-news/zipline-seeks-faa-approval-to-expand-commercial-drone-deliveries-in-arizona-including-tucson-area"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Automotive & motorsport",
+      "items": [
+        {
+          "headline": "Verstappen beats a one-stop Piastri with two laps left to win the 2026 finale",
+          "summary": "Isack Hadjar took a maiden pole for Red Bull but lost the lead to Kimi Antonelli into turn one; McLaren then gambled Piastri onto a one-stop that looked like it would finally deliver his first win of the year. Verstappen, who had been complaining the car was falling apart and was close to retiring it, came through to pass on lap 57 of 58 and won by 1.672 seconds, his sixth Yas Marina victory. Classic tyre-degradation arithmetic: the one-stop bought track position but left Piastri with nothing to defend with on the last two laps.",
+          "sources": [
+            {
+              "label": "Autosport",
+              "url": "https://www.autosport.com/f1/live-text/f1-abu-dhabi-gp-follow-the-race-from-yas-marina-with-live-timing-/1128556/"
+            },
+            {
+              "label": "Crash.net results",
+              "url": "https://www.crash.net/f1/results/1112208/1/f1-abu-dhabi-grand-prix-full-race-results"
+            }
+          ]
+        },
+        {
+          "headline": "Final 2026 standings: Antonelli 442, Verstappen 341, Russell 292",
+          "summary": "Antonelli's title, mathematically settled before Abu Dhabi, closes out a season Mercedes dominated on both counts after sealing its ninth constructors' championship at Sao Paulo. The late drama was behind them: McLaren took third in the constructors' by a single point over Red Bull on the last lap. A 101-point drivers' margin in the first year of the new power-unit and active-aero regulations says the 2026 ruleset rewarded whoever got the energy-deployment software right first.",
+          "sources": [
+            {
+              "label": "RacingNews365",
+              "url": "https://racingnews365.com/final-2026-f1-championship-standings-after-abu-dhabi-grand-prix"
+            },
+            {
+              "label": "GPblog",
+              "url": "https://www.gpblog.com/en/news/f1-standings-mclaren-beat-red-bull-to-p3-after-last-lap-drama"
+            }
+          ]
+        },
+        {
+          "headline": "Tesla widens the robotaxi map while NHTSA questions how Cybercab was certified",
+          "summary": "Musk says service is coming soon to Las Vegas and Arizona, Tesla claims more than 1,000 Cybercabs operating in Texas, and paid rides are slated to start in Miami on Dec. 10, with the Austin geofence reportedly out to roughly 690 square miles. Meanwhile NHTSA is examining how Tesla self-certified a vehicle with no steering wheel as meeting Federal Motor Vehicle Safety Standards, and records show at least a few Cybercab crashes. Fleet size, mileage and city counts here are company-reported, and a Phoenix tracker still listed Tesla as testing with no public rides as of Dec. 4.",
+          "sources": [
+            {
+              "label": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/musk-says-robotaxi-coming-soon-232024396.html"
+            },
+            {
+              "label": "BigGo Finance",
+              "url": "https://finance.biggo.com/news/9de3071e-5d42-4474-9cdb-d0d16bbf8f70"
+            }
+          ]
+        },
+        {
+          "headline": "Ford prices the 2027 Fathom pickup at 28,350 dollars with in-house hands-free driving",
+          "summary": "Ford's first Fathom electric pickups are coming off the Louisville line, with a base price of 28,350 dollars and a hands-free driving system developed in-house rather than licensed, gated behind a subscription or trial. The open question is manufacturing: scaling the simplified assembly process Ford designed for this platform is still unproven at volume, and it is the whole basis of the price. Ford is simultaneously ending vehicle production at Cologne by 2028, so the company is betting the cheap North American truck works.",
+          "sources": [
+            {
+              "label": "Benzinga",
+              "url": "https://www.benzinga.com/markets/tech/26/12/63901747/ford-tesla-mobility-week-ev"
+            }
+          ]
+        },
+        {
+          "headline": "Nissan confirms a combustion-engine Skyline reveal this month",
+          "summary": "Nissan put out an engine-sound teaser on Dec. 1 and its CEO has confirmed the V38 Skyline sports sedan will be unveiled in December, keeping an internal combustion engine rather than going electric. Reports point to a 3.0-litre twin-turbo V6, though Nissan has not released specifications. A performance sedan launching on a turbo V6 in late 2026 is a notable read on how fast the premium-EV sedan market actually cooled.",
+          "sources": [
+            {
+              "label": "Autoevolution",
+              "url": "https://www.autoevolution.com/news/nissan-confirms-december-2026-reveal-for-the-v38-skyline-sports-sedan-275871.html"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "engineersCorner": {
+    "headline": "The counter-drone cost curve is now a propellant-manufacturing problem",
+    "body": "X-Bow's Buckler targets a unit price under 100,000 dollars against Group 3 UAS, the 55-to-1,320-pound class that flies to roughly 18,000 feet. The way it gets there is not the seeker or the airframe but the motor: X-Bow 3D-prints its own solid propellant grain in house. Printing the grain lets you tailor burn-surface geometry per design iteration without cutting new mandrels, which is what turns a missile from a forging-and-tooling program into something you can actually build at drone-swarm quantities."
+  },
+  "footnote": "Compiled from public reporting on Dec. 5-6, 2026. Direct article fetches were blocked by this session's network policy, so items were cross-referenced from search summaries; single-source and company-reported claims are flagged inline."
+}
