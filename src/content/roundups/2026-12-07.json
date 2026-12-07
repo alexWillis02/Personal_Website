@@ -1,0 +1,203 @@
+{
+  "date": "2026-12-07",
+  "title": "Daily Briefing — Monday, December 7",
+  "coverage": "Covering roughly the last 72 hours (Friday, December 4 through Monday morning, December 7) to bridge the weekend. Several outlets on the usual list — the New York Times, Reuters, AP, WSJ, FT, Ars Technica and The Verge — block automated retrieval from this environment, so their stories are reflected here via CNBC, SpaceNews, Semafor, TechCrunch and trade press that cite them.",
+  "top": [
+    {
+      "headline": "Blue Origin closes its first outside round at a roughly 140 billion dollar valuation",
+      "summary": "The company said Monday it raised more than 10 billion dollars in its first external funding round, led by Coatue and Jeff Bezos, with OpenAI, Nvidia, Amazon, JPMorgan, Goldman Sachs and Fidelity participating. It is a startling number for a company whose New Glenn is still grounded pending pad repairs, and it puts Blue Origin's paper value within range of a mid-cap defense prime."
+    },
+    {
+      "headline": "INDOPACOM confirms China fired a weapon from orbit",
+      "summary": "Adm. Samuel Paparo said on December 5 that China tested an orbital weapon, declaring that the veil on space-based weapons has been removed. Reuters, citing three unnamed sources, reported the test was a space-based interceptor launched from the Shiyan-33 satellite in low Earth orbit against a missile fired from the ground."
+    },
+    {
+      "headline": "Tianwen-2 touches an asteroid and collects its first samples",
+      "summary": "China's Tianwen-2 spacecraft made contact with the near-Earth quasi-moon Kamo'oalewa on December 5 and successfully collected its first material, with more attempts planned before it departs. Kamo'oalewa is only about 40 to 100 meters across, which makes station-keeping and a controlled touch-and-go far harder than at Bennu or Ryugu."
+    }
+  ],
+  "sections": [
+    {
+      "name": "AI",
+      "items": [
+        {
+          "headline": "WSJ: OpenAI ended November about 20 percent below its own Q4 revenue target",
+          "summary": "OpenAI finished November at roughly 50 billion dollars in annualized revenue, nearly 20 percent short of its internal fourth-quarter goal, according to the Wall Street Journal. Neocloud and chip stocks sold off sharply on the report, which lands while the company is still trying to close a round it already cut from about 30 billion to as much as 20 billion dollars at a 1.25 trillion dollar valuation. The read-through matters well beyond OpenAI, since much of the current data center buildout is underwritten by assumptions about its growth curve.",
+          "sources": [
+            { "label": "CNBC", "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html" },
+            { "label": "CNBC (funding target cut)", "url": "https://www.cnbc.com/2026/10/31/openai-fundraising-20-billion-valuation.html" }
+          ]
+        },
+        {
+          "headline": "Meta is weighing a smartphone-like device built around its Muse agent",
+          "summary": "Semafor reported Sunday that Meta is considering a phone-shaped device, with its CTO describing an ecosystem centered on the Muse AI agent. It follows the 299 dollar Muse Charm pendant, which ships bundled with a Verizon 5G plan. The strategic logic is obvious — every frontier lab wants to stop renting the interface layer from Apple and Google — but analysts remain unconvinced consumers want a fourth device when phones and smart glasses already run the same agents.",
+          "sources": [
+            { "label": "Semafor", "url": "https://www.semafor.com/article/12/06/2026/meta-looks-to-deepen-ai-hardware-push" },
+            { "label": "CNBC", "url": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html" }
+          ]
+        },
+        {
+          "headline": "Alibaba's Qwen4-35B-A3B puts a sparse frontier-adjacent model on a laptop",
+          "summary": "Alibaba released the first open-weight model of its fourth-generation family under Apache 2.0, a mixture-of-experts design that holds 35 billion parameters but activates only about 3 billion per token, with native text, image and video understanding and a one-million-token context window. Quantized builds reportedly run in 18 to 25 GB, meaning a 24 GB MacBook Air or a 32 GB Windows laptop can host it. Artificial Analysis ranks it top among models under 150 billion total or 5 billion active parameters, though still well behind closed frontier systems, and its Openness Index score of 39 out of 100 reflects published weights with withheld training data.",
+          "sources": [
+            { "label": "VentureBeat", "url": "https://venturebeat.com/technology/qwen4-35b-a3b-stuns-a-small-fast-cheap-apache-2-0-open-weights-model-that-can-run-locally-on-standard-laptops" }
+          ]
+        },
+        {
+          "headline": "New AlphaFold3 benchmark finds alignment depth beats clever pairing",
+          "summary": "A paper published Monday in Nature Structural and Molecular Biology systematically tested how multiple sequence alignment pairing strategies affect AlphaFold3's protein-protein complex predictions, and concluded that deeper alignments outperform more elaborate pairing schemes — a depth-over-pairing principle. It is independent academic work on a DeepMind model rather than a lab release. For anyone running structure prediction, it is a practical tuning result: spend your compute budget on gathering more homologs, not on sophisticated pairing heuristics.",
+          "sources": [
+            { "label": "Nature Structural & Molecular Biology", "url": "https://www.nature.com/articles/s41594-026-01951-z" }
+          ]
+        },
+        {
+          "headline": "Pangram raises 50 million dollars, and its CEO warns against trusting it too much",
+          "summary": "The AI-text-detection startup announced a 50 million dollar Series A led by Andreessen Horowitz, with FirstMark, Menlo Ventures, Haystack and ScOp joining — a jump from the 9 million dollar round it closed in July. In TechCrunch coverage Sunday, CEO Max Spero said it is a mistake to treat the detector as infallible and acknowledged it may not score fully AI-generated text at 100 percent. That candor is unusual and useful, because these tools are increasingly being wired into publishing and academic workflows where a false positive has real consequences.",
+          "sources": [
+            { "label": "TechCrunch", "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/" },
+            { "label": "VentureBeat", "url": "https://venturebeat.com/business/pangram-raises-50-million-series-a-led-by-andreessen-horowitz" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Space",
+      "items": [
+        {
+          "headline": "Blue Origin's 10 billion dollar raise values it near 140 billion dollars",
+          "summary": "The round closed Monday after months of being oversubscribed but unsigned, with Coatue and Bezos leading and OpenAI, Nvidia and Amazon among the strategic investors. Bezos has now put roughly 30 billion dollars into the company since 2000, including about 2 billion in this raise. The capital arrives alongside Amazon's deal for 120 New Glenn launches to loft some 5,000 Leo broadband satellites, and a 330 million dollar Florida expansion — all of which depends on New Glenn returning to flight, now targeted for January 2027 after the May pad explosion.",
+          "sources": [
+            { "label": "CNBC", "url": "https://www.cnbc.com/2026/12/07/blue-origin-funding-round-valuation.html" },
+            { "label": "CNBC (Florida expansion)", "url": "https://www.cnbc.com/2026/10/16/blue-origin-new-glenn-florida-expansion.html" }
+          ]
+        },
+        {
+          "headline": "A space-based interceptor test, confirmed from the top of INDOPACOM",
+          "summary": "Adm. Paparo's December 5 remarks are the first on-the-record US military confirmation that China fired a weapon from orbit, and a Pentagon official separately confirmed the test to Breaking Defense without elaborating. Reuters reported it was an interceptor released from Shiyan-33 in low Earth orbit against a ground-launched missile. Satellite trackers have not independently verified it — LeoLabs said the satellite's behavior was possibly consistent with launching a projectile but could not confirm it, which is itself a useful reminder of how thin commercial space domain awareness still is.",
+          "sources": [
+            { "label": "SpaceNews", "url": "https://spacenews.com/top-u-s-pacific-commander-confirms-china-fired-a-weapon-from-orbit/" },
+            { "label": "Breaking Defense", "url": "https://breakingdefense.com/2026/12/china-tested-a-space-based-interceptor-report" }
+          ]
+        },
+        {
+          "headline": "Tianwen-2 collects material from a 40-to-100-meter quasi-moon",
+          "summary": "The sampling head contacted Kamo'oalewa on December 5, and SpaceNews reports the first collection succeeded with further attempts planned. The mission carries three sampling modes — touch-and-go, hover, and anchor-and-attach — with the touch-and-go head using spinning brushes and bursts of pressurized gas to sweep regolith into a collection chamber. The spacecraft is expected to depart around April and return a capsule to Earth in late 2027, then continue on to comet 311P in the mid-2030s.",
+          "sources": [
+            { "label": "SpaceNews", "url": "https://spacenews.com/tianwen-2-collects-first-samples-from-tiny-asteroid-kamooalewa/" },
+            { "label": "Scientific American", "url": "https://www.scientificamerican.com/article/chinas-tianwen-2-spacecraft-arrives-at-one-of-earths-mysterious-quasi-moons/" }
+          ]
+        },
+        {
+          "headline": "Falcon 9 flies OneWeb from Vandenberg as the Starlink cadence pauses",
+          "summary": "A Falcon 9 was set to lift a batch of Eutelsat OneWeb broadband satellites into polar orbit from SLC-4E this morning, with the booster returning to LZ-4 beside the pad. Notably, SpaceX has now gone a full month without a Falcon 9 Starlink launch for the first time in four years, having stopped flying them from Florida in August — a deliberate shift as Starship takes over constellation deployment. NROL-53 is next up from Vandenberg on December 10.",
+          "sources": [
+            { "label": "Spaceflight Now", "url": "https://spaceflightnow.com/launch-schedule/" },
+            { "label": "Space.com", "url": "https://www.space.com/space-exploration/launches-spacecraft/a-vision-of-the-future-spacex-goes-a-full-month-without-a-falcon-9-starlink-launch" }
+          ]
+        },
+        {
+          "headline": "ESA wants to move 260 million euros into human spaceflight, and NASA loses its HEO chief",
+          "summary": "ESA will ask member states to redirect about 260 million euros of exploration funding toward new human spaceflight and lunar initiatives, a reshuffle rather than new money. Separately, the head of NASA's human spaceflight directorate will retire at the end of the year. Both land at an awkward moment, with the Artemis plan of record recently restructured to start with an uncrewed Blue Moon landing on New Glenn.",
+          "sources": [
+            { "label": "SpaceNews", "url": "https://spacenews.com/esa-to-propose-redirecting-exploration-funds-for-human-spaceflight-and-lunar-missions/" },
+            { "label": "SpaceNews", "url": "https://spacenews.com/nasa-human-spaceflight-head-to-retire/" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tech, drones & defense",
+      "items": [
+        {
+          "headline": "Ukraine says it now downs 80 percent of Russia's jet-powered drones",
+          "summary": "Commander-in-chief Mykhailo Drapatyi said Saturday that Ukrainian units neutralize at least 80 percent of jet-powered Geran and Shahed-type drones, and called the surviving 20 percent a serious problem. He also said F-16s account for 40 percent of all jet-drone kills, and flagged supply problems with air-to-air missiles for the F-16 and MiG fleets. That is the cost-exchange problem in one sentence: a fast jet burning a guided missile to kill a mass-produced airframe is a trade you cannot sustain, which is exactly why interceptor-drone and laser programs are being rushed to the front.",
+          "sources": [
+            { "label": "Kyiv Independent", "url": "https://kyivindependent.com/ukraine-now-shooting-down-80-of-russias-jet-powered-drones-drapatyi-says/" },
+            { "label": "Kyiv Independent (laser intercept)", "url": "https://kyivindependent.com/ukrainian-combat-lasers-intercept-russian-jet-powered-drone-for-first-time/" }
+          ]
+        },
+        {
+          "headline": "Huang's testimony transcript lands badly, and Nvidia tightens its own controls",
+          "summary": "The published transcript of Jensen Huang's congressional testimony shows him unsure whether Blackwell chips had helped train Chinese AI models and unclear on why a blacklisted customer was blacklisted, while eventually conceding there is evidence of chip smuggling. Nvidia is responding by requiring non-US neocloud providers to adopt its Fleet Intelligence chip-identity tracking and by hiring a chief compliance officer and chief security officer. Separately, reports say server makers have been told to halt Nvidia GPU shipments to Singapore, Thailand, Malaysia and Indonesia pending cloud export licenses.",
+          "sources": [
+            { "label": "CNBC", "url": "https://www.cnbc.com/2026/12/04/jensen-huang-testimony-transcript-live-updates.html" },
+            { "label": "Tom's Hardware", "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-stops-ai-gpu-shipments-to-southeast-asia-report-claims-data-centers-in-singapore-other-countries-in-trouble-as-commerce-department-requires-cloud-providers-to-obtain-export-license" }
+          ]
+        },
+        {
+          "headline": "Chip export bills hitch a ride on the NDAA, and the ride looks bumpy",
+          "summary": "Three export-control bills — the AI Overwatch Act, the MATCH Act and the Chip Security Act — are being pushed as amendments in the defense authorization conference, with the Senate version carrying all three. Support is bipartisan but confidence is fading: Rep. Adam Smith called it probably too heavy a load right now, especially if the NDAA gets paired with a stopgap spending bill, and the White House opposes inclusion. The AI Overwatch Act would give Congress veto power over administration decisions on high-performance chip exports, a structural shift in who controls the list.",
+          "sources": [
+            { "label": "Semafor", "url": "https://www.semafor.com/article/12/02/2026/congress-doubts-more-export-controls" },
+            { "label": "Tom's Hardware", "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/congress-wants-veto-power-over-trump-administration-for-ai-chip-exports-new-proposed-ai-overwatch-act-would-shift-ultimate-control-of-high-performance-chip-exports" }
+          ]
+        },
+        {
+          "headline": "Humanoids 2026 opens in Santa Clara with a general-purpose robot debut",
+          "summary": "The IEEE Humanoids conference runs December 6 through 9 in Santa Clara, and Verne Robotics used the window to unveil Ardan, a general-purpose robot pitched at making automation practical for ordinary businesses rather than research labs. The framing is the story: the field's center of gravity has moved from gait and balance demos toward deployment economics and work-cell integration. Expect the same split at CES next month, where the hard questions are cost per hour and uptime, not degrees of freedom.",
+          "sources": [
+            { "label": "IEEE Spectrum", "url": "https://spectrum.ieee.org/video-friday-general-purpose-robot" }
+          ]
+        },
+        {
+          "headline": "Hoid raises 7.8 million dollars to make models fit whatever silicon you have",
+          "summary": "Axios reported Monday that Hoid closed a 7.8 million dollar seed round for AI agents that automatically tune models to run well across different chip architectures. It is a small round pointed at a real and growing bottleneck: kernel-level optimization for a new accelerator is specialist work, and the shortage of people who can do it is part of why Nvidia's CUDA moat holds. Automating even part of that is how alternative silicon gets competitive.",
+          "sources": [
+            { "label": "Axios Pro", "url": "https://www.axios.com/pro/all-deals/2026/12/07/hoid-seed-ai-chip-optimization" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Automotive & motorsport",
+      "items": [
+        {
+          "headline": "A five-second penalty costs McLaren third in the constructors' championship",
+          "summary": "Lando Norris was penalized after the Abu Dhabi finale for leaving the track while defending from George Russell on the penultimate lap, dropping him from fourth to fifth and handing Red Bull third in the constructors' by a single point. Stewards noted Norris reduced the time gap but never gave the position back, which is why the penalty was reduced from the standard level rather than waived. McLaren says it disagrees and is exploring a Right of Review within the 96-hour window, which requires a significant and relevant new element — a high bar, for roughly 10 million dollars in prize money.",
+          "sources": [
+            { "label": "RaceFans", "url": "https://racefans.net/2026/12/06/mclaren-lose-third-place-in-championship-after-stewards-penalise-norris" },
+            { "label": "Racer", "url": "https://racer.com/2026/12/06/mclaren-exploring-right-of-review-over-penalty" },
+            { "label": "The Race", "url": "https://www.the-race.com/formula-1/our-verdict-on-mclaren-10-million-losing-penalty/" }
+          ]
+        },
+        {
+          "headline": "Nissan's next Skyline breaks cover at the Nismo Festival, combustion intact",
+          "summary": "CEO Ivan Espinosa appeared at Fuji Speedway on December 6 in a camouflaged V38 Skyline prototype wearing GT-R-style round taillights. Nissan has confirmed a combustion-powered rear-drive sports sedan built at Tochigi; the widely reported but unconfirmed expectation is a twin-turbo 3.0-liter V6 over 400 hp, and the drive-by audio and long shift intervals have observers arguing for a manual. A US version is expected as an Infiniti, succeeding the Q50, with a full reveal possibly at the Tokyo Auto Salon in January.",
+          "sources": [
+            { "label": "CarScoops", "url": "https://www.carscoops.com/2337385/nissan-skyline-prototype/" },
+            { "label": "Motor1", "url": "https://www.motor1.com/news/808942/next-gen-nissan-skyline-debut-date/" }
+          ]
+        },
+        {
+          "headline": "BYD signs with the FIA — as a bus supplier, not an F1 entrant",
+          "summary": "The FIA named BYD official vehicle and transportation partner for its General Assemblies and Awards in Shanghai on December 8 through 12, with more than 50 new-energy vehicles across four brands. Read the headlines carefully: this is logistics, not a grid slot. The actual F1 question is still open, with Mohammed Ben Sulayem saying BYD and Geely approached him and that he would open an expression-of-interest process if they committed, and BYD indicating it would rather build a team than buy one.",
+          "sources": [
+            { "label": "Interesting Engineering", "url": "https://interestingengineering.com/transportation/worlds-biggest-ev-maker-partners-formula-1" },
+            { "label": "The Race", "url": "https://www.the-race.com/formula-1/byd-has-to-make-serious-offer-to-become-f1s-12th-team/" }
+          ]
+        },
+        {
+          "headline": "BMW's new i3 starts deliveries and wins a five-car range shootout",
+          "summary": "Customer cars began leaving Munich last week on BMW's sixth-generation eDrive with an 800-volt architecture, rated up to 468 miles EPA in US trim at 61,500 dollars. In a real-world comparison against four rivals it covered 414.1 miles at 3.7 mi/kWh — the efficiency figure being the interesting part, since it implies the win came from drivetrain and aero losses rather than simply hauling a bigger pack. BMW's first electric M3, reportedly 838 hp, is said to debut in January.",
+          "sources": [
+            { "label": "Electrek", "url": "https://electrek.co/2026/12/01/bmw-begins-delivering-new-i3-ultra-long-range-next-gen-ev-tech" },
+            { "label": "Electrek (range test)", "url": "https://electrek.co/2026/12/04/5-long-range-evs-one-charge-which-goes-farthest-video/" }
+          ]
+        },
+        {
+          "headline": "Formula E's Gen4 era will now open in Mexico City",
+          "summary": "With the Jeddah E-Prix postponed, Mexico City on January 16 becomes the opener for the 21-race 2026-27 season and the competitive debut of the Gen4 car. The new machine carries 600 kW — over 815 hp — plus active all-wheel drive, roughly doubling Gen3 peak output and making energy management, not outright pace, the engineering problem. The single collective Gen4 test ran at Jarama in mid-November, where all 24 cars were on track the first morning.",
+          "sources": [
+            { "label": "Motorsport.com", "url": "https://www.motorsport.com/formula-e/news/formula-e-postpones-jeddah-e-prix-with-mexico-now-the-season-opener/10874048/" },
+            { "label": "Autosport", "url": "https://www.autosport.com/formula-e/news/formula-es-future-hinges-on-gen4-being-a-success/10875302/" }
+          ]
+        }
+      ]
+    }
+  ],
+  "engineersCorner": {
+    "headline": "80 percent, and the 40 percent that should worry you",
+    "body": "Ukraine says it downs about 80 percent of Russia's jet-powered Geran drones — but 40 percent of all those kills come from F-16s firing air-to-air missiles, and Kyiv is simultaneously reporting shortages of exactly those missiles. Work the exchange ratio: a jet-powered one-way attack drone costs on the order of tens of thousands of dollars, a modern AAM costs several hundred thousand, and the F-16 sortie itself is not free. That inversion is the whole argument for interceptor drones and directed energy, and it is why a single laser shot that worked in combat last month got more attention than another 80-percent statistic."
+  },
+  "footnote": "Compiled from public reporting, December 4-7, 2026. Items drawn from paywalled or crawler-blocked outlets are attributed to the sources that carried them."
+}
