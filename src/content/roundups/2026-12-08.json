@@ -1,0 +1,172 @@
+{
+  "date": "2026-12-08",
+  "title": "Daily Briefing — Tuesday, December 8",
+  "coverage": "Covering roughly the past 24-36 hours (Dec 7-8). Direct article fetching was blocked by this session's network policy — nytimes.com, space.com, spaceflightnow.com, science.nasa.gov and several trade sites would not resolve — so items are built from search-indexed reporting and cross-referenced across outlets rather than from the original pages. NYT stories below are confirmed through TechCrunch, Variety, UPI and The Hollywood Reporter.",
+  "top": [
+    {
+      "headline": "The New York Times sues SpaceXSI over Grok's training data",
+      "summary": "The Times filed a copyright and DMCA suit in federal court in San Francisco against SpaceX Super Intelligence, the unit that builds Grok, alleging millions of its articles were used without license and that Grok reproduces Times content verbatim. It seeks billions in damages plus an injunction and destruction of the models and training sets built on its work — the first US news-outlet copyright case against SpaceXSI."
+    },
+    {
+      "headline": "Roman Space Telescope releases its first images",
+      "summary": "NASA unveiled the Nancy Grace Roman Space Telescope's first seven images at the AGU meeting, including a roughly 1.3-billion-pixel Carina Nebula panorama and a 28-field mosaic of the Milky Way's core showing about 300 million stars. Roman captured the whole set in a matter of hours and is on track to begin full science operations next month."
+    },
+    {
+      "headline": "Washington weighs Jetson export curbs as Beijing restricts humanoid exports",
+      "summary": "Reporting says US officials are discussing export controls on Nvidia's Jetson edge modules — the perception-and-motion compute inside most Chinese humanoids and many commercial drones — while China's own restrictions on large humanoid robots and the underlying know-how take effect December 29. Nothing is final, but it would be the first time controls reached down from data-center GPUs to embedded robotics silicon."
+    }
+  ],
+  "sections": [
+    {
+      "name": "AI",
+      "items": [
+        {
+          "headline": "NYT sues SpaceXSI over Grok, seeking model destruction",
+          "summary": "The complaint carries two counts — copyright infringement and removal of copyright-management information under the DMCA — and targets both training and Grok's live \"grounding\" feature, which copies articles from the web at query time. Beyond damages the Times wants a permanent injunction and the destruction of every Grok model and dataset incorporating its work, which is the remedy that would actually bite. SpaceXSI (formerly xAI, acquired by SpaceX in February and renamed in October) has not responded publicly.",
+          "sources": [
+            { "label": "TheWrap", "url": "https://www.thewrap.com/industry-news/public-policy-legal/new-york-times-elon-musk-spacex-grok-copyright-lawsuit/" },
+            { "label": "The Next Web", "url": "https://thenextweb.com/news/nyt-sues-spacexsi-grok-ai-training" }
+          ]
+        },
+        {
+          "headline": "OpenAI and Anthropic publish progress \"speedometers\" — with no agreed brakes",
+          "summary": "Both labs have begun disclosing metrics on how fast their model capabilities are advancing, Anthropic on December 4 and OpenAI with its own indicator, but the two scores are not comparable and Anthropic has called OpenAI's measure easy to game. Neither has committed to a threshold that would trigger a slowdown, though both have paused training work before — OpenAI suspended part of its August and September runs and Anthropic pushed its next sprint to January. Google has disclosed nothing comparable.",
+          "sources": [
+            { "label": "Euronews", "url": "https://www.euronews.com/2026/12/08/who-decides-when-ai-should-slow-down-openai-and-anthropic-agree-on-measuring-not-on-the-li" },
+            { "label": "AFP via Yahoo", "url": "https://www.yahoo.com/news/politics/articles/openai-anthropic-unveil-ai-speedometers-070007275.html" }
+          ]
+        },
+        {
+          "headline": "AI data-center debt reopens: Applied Digital prices $1.49B of junk bonds",
+          "summary": "Bloomberg reports data-center developers returned to the high-yield market after a two-month drought, led by an Applied Digital note sale of about $1.49 billion for a Louisiana build reportedly backed by a Meta lease, with TeraWulf also lining up. Separately, India's Adani Group committed $10.8 billion over five years to roughly 1.5 GW of data-center capacity in Telangana. The financing side is now the real constraint on compute buildout, and the junk-bond window reopening is the tell.",
+          "sources": [
+            { "label": "Bloomberg", "url": "https://bloomberg.com/news/articles/2026-12-07/billions-of-ai-junk-bonds-on-deck-from-applied-digital-terawulf" },
+            { "label": "New Straits Times", "url": "https://www.nst.com.my/property/2026/12/1594722/indias-adani-invest-us108bil-ai-data-centres" }
+          ]
+        },
+        {
+          "headline": "The Times buys Letterboxd for $330 million",
+          "summary": "The Times is acquiring the film-logging platform from Tiny Ltd. in an all-cash deal expected to close in Q1 2027 — its largest purchase since The Athletic ($550M in 2022) and more than 20 times Letterboxd's projected 2026 earnings of about $15 million. Letterboxd's 35 million members stay on a standalone product run from Auckland, with the founders in place and the free tier untouched. It is a subscription-funnel play toward the Times' 15-million-subscriber goal, from 13.75 million today.",
+          "sources": [
+            { "label": "TechCrunch", "url": "https://techcrunch.com/2026/12/07/the-new-york-times-is-acquiring-letterboxd-for-330m/" },
+            { "label": "Variety", "url": "https://variety.com/2026/tv/news/new-york-times-letterboxd-buy-330-million-1236967542/" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Space",
+      "items": [
+        {
+          "headline": "Roman's first light: 1.3 gigapixels of Carina, 300 million stars toward the galactic core",
+          "summary": "The seven-image release includes an eight-field Orion Nebula mosaic, the Large Magellanic Cloud's central bar, the first high-resolution panorama of Fornax A, a deep field on the cluster Abell 3128 some 800 million light-years out, and a coronagraph starlight-suppression demo on Beta Carinae. The point of the release is survey throughput, not pretty pictures: a single Roman pointing picks up millions of galaxies where Hubble gets thousands. Commissioning is nearly complete and science operations start next month.",
+          "sources": [
+            { "label": "Space.com", "url": "https://www.space.com/astronomy/nasa-unveils-first-photos-nancy-grace-roman-space-telescope-stunning-images" },
+            { "label": "Phys.org", "url": "https://phys.org/news/2026-12-pictures-nasa-roman-space-telescope.html" },
+            { "label": "NASA", "url": "https://science.nasa.gov/mission/roman-space-telescope/first-images/" }
+          ]
+        },
+        {
+          "headline": "Falcon 9 kicks off Eutelsat's OneWeb constellation renewal",
+          "summary": "SpaceX flew OneWeb Launch 21 from Vandenberg on Monday morning, the first mission in Eutelsat's refresh of its LEO constellation, with the booster back on Landing Zone 4 under eight minutes after liftoff. Eutelsat is renewing an aging first-generation fleet while a far larger IRIS2 and OneWeb next-gen program is still years out — so it is buying continuity of service on a competitor's rocket. Worth watching as the commercial LEO broadband field consolidates around who can actually afford replacement cadence.",
+          "sources": [
+            { "label": "Spaceflight Now", "url": "https://spaceflightnow.com/2026/12/07/live-coverage-spacex-falcon-9-launch-kicks-off-constellation-renewal-for-satellite-internet-rival-eutelsat" }
+          ]
+        },
+        {
+          "headline": "Starship's first Florida booster arrives as LC-39A is declared ready",
+          "summary": "Booster 24 left Starbase on December 4 and is headed to Kennedy Space Center — the first Starship hardware ever shipped to Florida — with SpaceX's launch VP saying Pad 39A is complete and ready. The ship follows after preflight testing in Texas, and both stages still need a first full stack and a wet dress rehearsal at 39A before flight. Musk is pointing at January 2027; NASASpaceflight's read is more like mid-to-late February, with Starlink V3 satellites as the payload.",
+          "sources": [
+            { "label": "Space.com", "url": "https://www.space.com/space-exploration/launches-spacecraft/things-are-going-super-well-at-39a-spacex-gearing-up-to-launch-starship-from-florida-for-1st-time" },
+            { "label": "Teslarati North", "url": "https://teslanorth.com/2026/12/07/spacex-starship-florida-starlink-v3/" }
+          ]
+        },
+        {
+          "headline": "SpaceX takes a $93M Space Force order to launch Rocket Lab-built satellites",
+          "summary": "The SDA-5 task order covers a single Falcon 9 flight in fiscal Q1 2028 carrying satellites Rocket Lab is building for the Space Development Agency's proliferated constellation. It is a neat snapshot of the current market: Rocket Lab is increasingly a spacecraft prime whose own Neutron is not yet certified for these missions, so the bus builder and the launch provider are competitors on one contract.",
+          "sources": [
+            { "label": "GovConWire", "url": "https://www.govconwire.com/articles/spacex-93m-space-force-sda-5-launch-task-order" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tech, drones & defense",
+      "items": [
+        {
+          "headline": "Jetson export controls under discussion; China's humanoid curbs hit December 29",
+          "summary": "Reporting via SCMP and Reuters says the National Security Council and others are weighing controls on Nvidia's Jetson robotics modules, with scope and performance thresholds still undefined and Nvidia silent. Jamestown Foundation research counts at least 14 Chinese firms — Unitree, Zhiyuan, XPeng, Fourier among them — building on Nvidia's robotics dev platform, and the domestic fallback, Rockchip's RK3588, is a real step down in compute. Unitree has already shown a Jetson-free humanoid and UBTech is moving to Huawei Ascend; meanwhile Beijing restricts exports of large humanoids and the underlying technical knowledge from December 29.",
+          "sources": [
+            { "label": "CNBC", "url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html" },
+            { "label": "SCMP via World Today News", "url": "https://www.world-today-news.com/scmp-us-preparing-nvidia-jetson-export-controls-threatening-china-humanoid-industry/" }
+          ]
+        },
+        {
+          "headline": "Ukraine claims first head-on AI interception of a jet-powered Geran-5",
+          "summary": "Ukraine's MoD says an interceptor from Perennial Autonomy downed a Geran-5 on a head-on trajectory using onboard autonomy — a first for that geometry, not for Geran-5 kills generally (Sting took one in September). The engineering argument matters: a head-on intercept drops the requirement that the interceptor substantially out-run a target doing up to 600 km/h, because closing velocity does the work. The trade is guidance difficulty — closing rates near 300 m/s leave a fraction of a second of terminal correction, which is exactly why this is an autonomy problem rather than a pilot-in-the-loop one.",
+          "sources": [
+            { "label": "Militarnyi", "url": "https://militarnyi.com/en/news/first-head-on-interception-of-geran-5/" },
+            { "label": "RBC Ukraine", "url": "https://newsukraine.rbc.ua/news/ai-powered-interceptor-shoots-down-geran-1796728040.html" }
+          ]
+        },
+        {
+          "headline": "Palladyne AI coordinates 300 aircraft in SwarmOS simulation",
+          "summary": "Palladyne reported a new internal record for SwarmOS, coordinating 300 virtual aircraft in a physics-based simulation, and is widening platform support through partnerships with Orkid Tech and NORDA Dynamics. The company frames it as a scaling test rather than a flight demonstration — the interesting question for anyone doing swarm work is whether coordination stays edge-resident and comms-degraded-tolerant at that count, or quietly leans on a central planner that a contested RF environment would break.",
+          "sources": [
+            { "label": "UASweekly", "url": "https://uasweekly.com/2026/12/08/palladyne-ai-swarmos-achieves-record-breaking-autonomous-coordination-of-300-drones" }
+          ]
+        },
+        {
+          "headline": "FAA blows through its December 7 Part 108 BVLOS deadline",
+          "summary": "The statutory deadline for publishing the final beyond-visual-line-of-sight rule passed with the rule still under White House review at OIRA, where it has sat since July 10. Commercial package delivery therefore keeps running on Part 135 air-carrier certificates and case-by-case waivers rather than a general BVLOS framework. One piece of infrastructure did move: the FAA accepted Tulsa's SAFE-T system, billed as the first citywide drone airspace awareness network in the country.",
+          "sources": [
+            { "label": "Unmanned Airspace", "url": "https://www.unmannedairspace.info/uncategorized/faa-misses-part-108-bvlos-deadline/" },
+            { "label": "DroneXL", "url": "https://dronexl.co/2026/12/03/faa-accepts-tulsa-safe-t-citywide-drone-airspace-part-108/" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Automotive & motorsport",
+      "items": [
+        {
+          "headline": "Audi's board backs a ~$4B Georgia plant; 12,500 more German job cuts proposed",
+          "summary": "Audi's supervisory board voted unanimously Monday to approve its first wholly owned US factory, a roughly $4 billion site at the Middle Georgia Mega Site near Macon with capacity for up to 200,000 of the brand's largest SUVs and about 4,500 jobs. It is explicitly a tariff hedge, and BMW and Toyota are reportedly asking Washington whether their own US investments buy similar relief. The same day brought a Neckarsulm framework tying a high-volume EV to deep cost cuts, with German media and unions putting additional cuts at about 12,500 jobs on top of 7,500 already agreed; VW's supervisory board votes Thursday, December 10, and needs a two-thirds majority.",
+          "sources": [
+            { "label": "Motor Illustrated", "url": "https://motorillustrated.com/audis-u-s-factory-plan-advances-while-job-cuts-loom-in-germany/204099/" },
+            { "label": "Electric Vehicles", "url": "https://eletric-vehicles.com/vw-group/audi/audi-u-s-plant-cant-be-blocked-to-save-german-jobs-vw-labor-chief-says/" }
+          ]
+        },
+        {
+          "headline": "FIA locks in 2027 engine upgrade allowances after final review",
+          "summary": "The FIA closed out its 2026 ADUO (additional development upgrade opportunity) assessment and left the allocations unchanged: Mercedes gets one extra homologation, while Audi, Ferrari and Honda each get two, with the first 2027 review spanning Bahrain through Miami. ADUO is the convergence mechanism in a frozen-spec era — extra homologations for the laggards instead of open development — and Red Bull's Ben Hodgkinson says the team has room for significant changes inside those limits.",
+          "sources": [
+            { "label": "Speedcafe", "url": "https://speedcafe.com/f1-news-2026-fia-engine-aduo-update-latest-assessment-2027-fastest-powerful-findings-best/" },
+            { "label": "AutoRacing1", "url": "https://www.autoracing1.com/pl/511992/formula-1-news-red-bull-engine-chief-hodgkinson-promises-major-2027-gains-despite-aduo-limits/" }
+          ]
+        },
+        {
+          "headline": "F1 walks back the 50/50 hybrid split after a rough first season",
+          "summary": "Drivers were blunt about the 2026 cars as the season closed — Verstappen said battery-driven driving \"kills a lot of natural driving,\" Norris just said he hates batteries, and in the Malaysian rain software confusion left several cars crawling to a halt waiting on updates. For 2027 the FIA shifts the power split to roughly 58/42 in favor of the internal combustion engine, then 60/40 in 2028. It is a rare mid-cycle admission that an energy-deployment target drawn on paper did not survive contact with real circuits and real energy budgets.",
+          "sources": [
+            { "label": "AP via WSLS", "url": "https://www.wsls.com/sports/2026/12/07/im-not-going-to-miss-this-car-f1-drivers-bid-good-riddance-to-unloved-2026-regulations/" },
+            { "label": "AP via Taipei Times", "url": "https://www.taipeitimes.com/News/sport/archives/2026/12/08/2003869072" }
+          ]
+        },
+        {
+          "headline": "Audi F1 may give up 2027 to rebuild its power unit for 2028",
+          "summary": "Mattia Binotto said Audi started a clean-sheet engine redesign about a month ago and may sacrifice part of its 2027 development to get it right for 2028, while ruling out wins next year. Honda, meanwhile, has reportedly scaled its promised Aston Martin horsepower step back to an \"adequate\" update. Both are the same calculus under a frozen-architecture ruleset: a concept-level error costs you years, so you eat a bad season rather than iterate on a dead end.",
+          "sources": [
+            { "label": "Yahoo Sports", "url": "https://sports.yahoo.com/f1/articles/mattia-binotto-says-audi-may-070014317.html" },
+            { "label": "AutoRacing1", "url": "https://www.autoracing1.com/pl/512348/formula-1-news-audi-willing-to-sacrifice-2027-for-engine-overhaul/" }
+          ]
+        }
+      ]
+    }
+  ],
+  "engineersCorner": {
+    "headline": "Why head-on beats tail-chase for drone intercept",
+    "body": "Ukraine's MoD made the key point explicitly: intercepting head-on removes the requirement that your interceptor be substantially faster than the target. Against a Geran-5 doing up to 600 km/h (about 167 m/s), a tail-chase needs an interceptor with real speed margin plus endurance to close the gap; head-on, closing velocity is the sum of both airframes — roughly 300 m/s if your interceptor does 480 km/h. The catch is that the same geometry compresses the terminal guidance window to a few hundred milliseconds and shrinks the effective miss-distance budget, so the problem moves from propulsion to seeker update rate and onboard compute latency. That is the trade worth remembering: head-on buys you performance margin and spends it on autonomy."
+  },
+  "footnote": "Compiled from public reporting over roughly the previous 24-36 hours; direct page fetches were blocked by this session's network policy, so items were cross-referenced across indexed reporting rather than read from the original pages."
+}
