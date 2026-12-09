@@ -1,0 +1,302 @@
+{
+  "date": "2026-12-09",
+  "title": "Daily Briefing — Wednesday, December 9",
+  "coverage": "Covering roughly Monday evening through Wednesday morning (Dec 8-9), Mountain time. Research note: this run's network policy blocked direct article fetches, so items were assembled from search results and summaries rather than full article text. Reuters, AP, NYT, The Verge, Ars Technica, WSJ and FT were unreachable; where a story rests on a single or lower-tier source, the bullet says so.",
+  "top": [
+    {
+      "headline": "DOJ indictment puts Nvidia's China chip pipeline back on trial",
+      "summary": "Federal prosecutors expanded an indictment accusing several people of conspiring to route Nvidia AI accelerators into China on behalf of Megaspeed, a Singapore-based cloud firm. It lands a week after Jensen Huang acknowledged under oath that Nvidia chips had in fact been diverted, reversing earlier denials, and it sharpens congressional pressure on how Nvidia vets its customers."
+    },
+    {
+      "headline": "An AI interceptor killed a jet-powered Geran-5 head-on, a first",
+      "summary": "Ukraine's Defense Ministry said a Merops AS4 interceptor running autonomy from Perennial Autonomy destroyed a jet-powered Geran-5 in a head-on engagement, a geometry that compresses the aiming window to near-zero and is effectively impossible to fly manually. The whole chain, detection through thermal terminal guidance, had to run onboard."
+    },
+    {
+      "headline": "Google ships Nano Banana 3 with real layer editing",
+      "summary": "Google released Nano Banana 3 across the Gemini app, Flow and the API, and its headline trick is decomposing a flat image into separate background, object and text layers with the hidden regions inpainted automatically. Adobe and Figma integrated it at launch, and API pricing held flat at roughly $0.034 per 1K image."
+    }
+  ],
+  "sections": [
+    {
+      "name": "AI",
+      "items": [
+        {
+          "headline": "Nano Banana 3 turns generated images into editable stacks",
+          "summary": "Google's new image model generates natively at 1K and 2K with 4K and 8K upscale tiers, supports transparent backgrounds, and can split a finished image into background, object and text layers, filling in occluded regions as it goes. Through the API it will emit layered SVG with live editable text, which is the part that actually threatens a Photoshop round-trip. Reported model ID is gemini-nano-banana-3, and the model card describes it as an adaptation of the Gemini 3.6 Flash base from July.",
+          "sources": [
+            {
+              "label": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/"
+            },
+            {
+              "label": "Google blog",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+            },
+            {
+              "label": "VentureBeat",
+              "url": "https://venturebeat.com/technology/googles-nano-banana-3-is-here-and-now-lets-you-spot-edit-ai-images-upscale-to-8k-and-export-svgs-via-api"
+            }
+          ]
+        },
+        {
+          "headline": "Prosecutors name Megaspeed in expanded Nvidia chip-diversion case",
+          "summary": "The updated U.S. indictment is the most direct allegation yet that Megaspeed, previously led by Alice Huang, moved restricted Nvidia hardware to Chinese end users; Nvidia says it is cooperating with law enforcement. It follows Jensen Huang's sworn admission on Dec 2 that chips had been diverted, and a CNBC report that Nvidia silicon helped train a Chinese satellite's target-recognition model. Separately, reporting attributed to the FT says high-end Nvidia part prices in China have roughly doubled in six months as smuggling routes shift through Europe.",
+          "sources": [
+            {
+              "label": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/8/us-government-accuses-executive-of-diverting-nvidia-ai-chips-to-china"
+            },
+            {
+              "label": "Business Standard",
+              "url": "https://www.business-standard.com/world-news/us-chip-smuggling-case-renews-scrutiny-of-nvidia-s-china-dealings-126120901006_1.html"
+            },
+            {
+              "label": "Bloomberg",
+              "url": "https://www.bloomberg.com/news/articles/2026-12-02/jensen-huang-admits-nvidia-ai-chips-were-diverted-to-china"
+            }
+          ]
+        },
+        {
+          "headline": "The frontier labs pile into drug discovery",
+          "summary": "A Seoul Economic Daily report says Anthropic and OpenAI are both moving into AI drug discovery, the field DeepMind opened with AlphaFold, with Anthropic running deep research collaborations with six pharma and biotech partners including Bristol Myers Squibb. It also says DeepMind unveiled CellGemma, a life-sciences-specialized model, earlier this month. Single-source so far, so treat the collaboration count as reported rather than confirmed.",
+          "sources": [
+            {
+              "label": "Seoul Economic Daily",
+              "url": "https://en.sedaily.com/business/2026/12/09/google-opened-ai-drug-discovery-race-now-openai-and"
+            }
+          ]
+        },
+        {
+          "headline": "Context: the labs are still asking to be regulated",
+          "summary": "Worth holding onto from last week, since it frames the policy fights now in motion: Anthropic, OpenAI and Google DeepMind each published calls for binding external oversight on the same day. Anthropic's proposal included mandatory risk assessments, independent audits, evaluators embedded at labs, and a 60-to-90-day hold before a new model can be used to build its successor.",
+          "sources": [
+            {
+              "label": "Axios",
+              "url": "https://www.axios.com/2026/12/02/anthropic-openai-google-ai-regulation-plea"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Space",
+      "items": [
+        {
+          "headline": "IMAP finds a vortex at the edge of the heliosphere",
+          "summary": "NASA released the first six months of Interstellar Mapping and Acceleration Probe data at AGU, led by a wispy \"filament\" that is the first evidence of a vortex at the heliosphere's boundary, apparently formed as solar wind streams shear against each other through the rise in solar activity. The heliopause looks scalloped and time-varying rather than smooth, the Cassini-era \"belt\" resolves into several distinct features, and the ribbon is narrower than models predicted, which tightens constraints on how the interstellar magnetic field drapes over the bubble. IMAP's instruments span an energy range 15 times wider than IBEX with up to 100 times the sensitivity.",
+          "sources": [
+            {
+              "label": "NASA Science",
+              "url": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/"
+            }
+          ]
+        },
+        {
+          "headline": "Roman's first images land, and the pixel counts are absurd",
+          "summary": "NASA unveiled seven first-light views from the Nancy Grace Roman Space Telescope at AGU, including a Carina Nebula frame over a billion pixels, a 300-million-star mosaic of the galactic center, and an Orion mosaic stitched from eight pointings totaling 11 hours. A deep field of cluster Abell 3128 reaches about 800 million light-years, and the JPL-built Coronagraph Instrument demonstrated starlight suppression by nulling Beta Carinae. Roman's selling point is survey throughput: a Webb-class resolution over a field roughly 100 times larger.",
+          "sources": [
+            {
+              "label": "NASA",
+              "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
+            },
+            {
+              "label": "NASA Science",
+              "url": "https://science.nasa.gov/mission/roman-space-telescope/first-images/"
+            },
+            {
+              "label": "JPL",
+              "url": "https://www.jpl.nasa.gov/news/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
+            }
+          ]
+        },
+        {
+          "headline": "Starship: six-engine static fire done, first booster headed to Florida",
+          "summary": "Ship 43 completed a full-duration six-engine static fire at Massey's on Dec 6, following a single-engine deorbit-burn test two days earlier, clearing it toward Flight 16 as soon as mid-December. Meanwhile SpaceX began barging its first Super Heavy to Florida aboard the vessel You'll Thank Me Later, shipped without its 33 Raptor 3 engines, with LC-39A reported complete and January 2027 the target for the debut Florida flight carrying Starlink V3. That slips a pad SpaceX once promised would fly by the end of 2025.",
+          "sources": [
+            {
+              "label": "Starlust",
+              "url": "https://starlust.org/spacex-conducts-starships-static-fire-test-for-flight-16-prepares-flight-17-booster-for-transport-to-florida/"
+            },
+            {
+              "label": "FOX 35 Orlando",
+              "url": "https://www.fox35orlando.com/news/launch-complex-39a-ready-liftoff-spacex-moves-starship-pieces-florida"
+            }
+          ]
+        },
+        {
+          "headline": "Commercial imaging satellites photograph inside China's Shenlong spaceplane",
+          "summary": "Vantor released WorldView imagery captured by two of its satellites showing the interior of China's autonomous Shenlong spaceplane through its open payload bay doors. Resolving bay internals on a maneuvering orbital target from another orbit is a hard pointing-and-timing problem, and it is a reminder that commercial GEOINT now does space-domain awareness work that used to be exclusively national.",
+          "sources": [
+            {
+              "label": "Space.com",
+              "url": "https://www.space.com/space-exploration/launches-spacecraft/american-satellites-capture-interior-of-chinas-mysterious-shenlong-space-plane-photos"
+            }
+          ]
+        },
+        {
+          "headline": "Rocket Lab stacks up launch and spacecraft wins",
+          "summary": "NASA selected Rocket Lab to design, build, launch and operate a heliophysics spacecraft under a contract worth up to $36.8 million, flying on Electron from Launch Complex 1 in Mahia no earlier than late 2027, a first step toward a larger GDC constellation. Separately, Space Systems Command awarded SpaceX a $93 million task order to loft Rocket Lab-built Tranche 2 Transport Layer satellites on a single Falcon 9, an unusually clean illustration of a company winning the bus work while a rival takes the ride.",
+          "sources": [
+            {
+              "label": "Rocket Lab",
+              "url": "https://investors.rocketlabcorp.com/news-releases/news-release-details/nasa-selects-rocket-lab-build-launch-and-operate-gdc-spacecraft"
+            },
+            {
+              "label": "GovConWire",
+              "url": "https://www.govconwire.com/articles/spacex-93m-space-force-sda-5-launch-task-order"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tech, drones & defense",
+      "items": [
+        {
+          "headline": "First head-on AI interception of a jet-powered Geran-5",
+          "summary": "Ukraine's Defense Ministry said on Dec 8 that a Merops AS4 using Perennial Autonomy's stack downed a jet-powered Geran-5 in a head-on engagement. Closing speeds in that geometry leave an operator essentially no reaction time, so detection, trajectory prediction and thermal-imaging terminal guidance all had to run onboard in the final seconds. Brave1 says two developers in its network are working head-on AI interception and seven are building terminal guidance modules, which tells you the bottleneck is the last 500 meters, not the cruise.",
+          "sources": [
+            {
+              "label": "Kyiv Independent",
+              "url": "https://kyivindependent.com/ai-guided-drone-takes-down-geran-5-head-on-ukraine-says"
+            },
+            {
+              "label": "Militarnyi",
+              "url": "https://militarnyi.com/en/news/first-head-on-interception-of-geran-5/"
+            },
+            {
+              "label": "Kyiv Post",
+              "url": "https://www.kyivpost.com/post/92393"
+            }
+          ]
+        },
+        {
+          "headline": "Archer cuts 20% of staff two days after closing the Boeing deal",
+          "summary": "Archer Aviation will shed about 20% of its combined workforce, 432 positions in California, days after closing its acquisition of Wisk Aero, Insitu and SkyGrid from Boeing, targeting $150-190 million in annual savings. Boeing took 155.3 million Class A shares plus warrants and is now Archer's largest shareholder. Buying three organizations and then cutting a fifth of the merged headcount is a bet that the autonomy and military UAS IP mattered more than the people.",
+          "sources": [
+            {
+              "label": "AIN FutureFlight",
+              "url": "https://www.ainonline.com/aviation-news/futureflight/2026-12-08/archer-cuts-20-workforce-after-closing-wisk-deal"
+            },
+            {
+              "label": "Aviation A2Z",
+              "url": "https://aviationa2z.com/index.php/2026/12/08/archer-aviation-targets-190-million-savings-with-432-job-cuts-after-boeing-acquisition"
+            }
+          ]
+        },
+        {
+          "headline": "eVTOL closes 2026 with routes announced and nobody certified",
+          "summary": "AIN's year-end assessment is blunt: 2026 produced real route announcements and no paying passengers, and no eVTOL holds FAA type certification. Joby and Archer have both slid initial U.S. passenger operations to 2027, with Joby working toward Type Inspection Authorization and FAA pilot training in the first half of the year, and Archer holding a certificate for piloted runway demonstrations in Los Angeles. Joby's S4 remains the only all-electric eVTOL to have flown under the FAA's eIPP.",
+          "sources": [
+            {
+              "label": "AIN FutureFlight",
+              "url": "https://www.ainonline.com/aviation-news/futureflight/2026-12-01/year-evtols-2026-brought-real-routes-no-fares"
+            },
+            {
+              "label": "AVweb",
+              "url": "https://avweb.com/aviation-news/joby-archer-initial-passenger-ops-2027/"
+            }
+          ]
+        },
+        {
+          "headline": "Counter-drone consolidation: autonomy companies are buying sensors",
+          "summary": "Worth tracking as the structural story behind this week's interception news. Shield AI's $5.3 billion acquisition of Echodyne, announced Nov 5 and expected to close in early 2027, puts metamaterials-based electronically scanned radar under the same roof as V-BAT, X-BAT and the Hivemind autonomy stack. Echodyne radars already sit in counter-drone systems in more than 40 countries and hold a $250 million ceiling contract from the Pentagon's JIATF-401, so the logic is tight sensor-to-effector integration rather than selling radar as a component.",
+          "sources": [
+            {
+              "label": "Breaking Defense",
+              "url": "https://breakingdefense.com/2026/11/shield-ai-acquires-radar-firm-echodyne-in-5-3b-deal/"
+            },
+            {
+              "label": "Defense News",
+              "url": "https://www.defensenews.com/industry/techwatch/2026/11/05/shield-ai-to-acquire-radar-maker-echodyne-to-bust-drones/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Automotive & motorsport",
+      "items": [
+        {
+          "headline": "F1's 2030 V8 framework goes to the World Motor Sport Council tomorrow",
+          "summary": "The FIA says teams and manufacturers unanimously agreed on a 2.1-liter turbocharged V8 for 2030, with the WMSC expected to rule in Shanghai on Dec 10. The electric side shrinks hard: deployment drops from the current 350 kW to 200 kW, with only 100 kW available continuously. Minimum weight, the engine cost cap and the harvesting rules are still unsettled, which is where the real lap time lives, and it means the 2026 power units will serve just four seasons.",
+          "sources": [
+            {
+              "label": "The Race",
+              "url": "https://www.the-race.com/formula-1/whats-going-on-with-f1-confusing-v8s-2030-future-announcement/"
+            },
+            {
+              "label": "GrandPrix.com",
+              "url": "https://www.grandprix.com/news/fia-confirms-agreement-on-2-1-liter-turbo-v8-framework-for-2030.html"
+            },
+            {
+              "label": "Motorsport Week",
+              "url": "https://www.motorsportweek.com/2026/11/20/fia-issues-major-announcement-on-v8-f1-return/"
+            }
+          ]
+        },
+        {
+          "headline": "House takes up a 15-year ban on Chinese vehicles today",
+          "summary": "H.R. 8730, the Connected Vehicle Security Act, is on the floor this week under suspension of the rules, meaning no amendments and a two-thirds threshold. It would bar vehicles tied to China and other foreign adversaries from being imported, built or sold in the U.S., including U.S.-built ones, and block Chinese-developed connected-car software and hardware. Carve-outs protect automakers that built in the U.S. for at least five years and sold here for at least 20 before Sept 1, 2026, which is how Volvo and Polestar-adjacent operations survive it; the Senate and a signature still stand between this and law.",
+          "sources": [
+            {
+              "label": "Electrek",
+              "url": "https://electrek.co/2026/12/07/house-vote-chinese-car-ban-connected-vehicle-security-act/"
+            },
+            {
+              "label": "Automotive News",
+              "url": "https://www.autonews.com/regulation-safety/an-house-vote-china-ban-1204/"
+            },
+            {
+              "label": "Sen. Slotkin",
+              "url": "https://www.slotkin.senate.gov/2026/12/03/slotkin-moreno-reach-bipartisan-bicameral-agreement-to-ban-chinese-vehicles-in-america/"
+            }
+          ]
+        },
+        {
+          "headline": "GM's cheapest EV dies in January",
+          "summary": "Reports put final assembly of the $28,995 Chevy Bolt EV at Fairfax ending Jan 15, cutting an intended 18-month run to roughly 14 months; GM has not confirmed the date. Fairfax switches to the gas Chevrolet Equinox around mid-2027 with a Buick compact crossover following in 2028. Killing the one genuinely affordable American EV while retooling for a combustion crossover is the clearest signal yet of how far GM has walked back its EV plan.",
+          "sources": [
+            {
+              "label": "Electrek",
+              "url": "https://electrek.co/2026/12/02/30k-chevy-bolt-ev-about-to-disappear-production-reportedly-ends-next-month/"
+            },
+            {
+              "label": "GM Authority",
+              "url": "https://gmauthority.com/blog/2026/12/heres-when-2027-chevy-bolt-production-will-end/"
+            }
+          ]
+        },
+        {
+          "headline": "Ford writes off Cologne and starts moving LFP cells in-house",
+          "summary": "Ford will close its Cologne plant by mid-2028 and write off a roughly $2 billion investment made to convert the site for EV production, a brutal mark on Europe's EV retreat. More interesting technically: Ford has begun shipping lithium iron phosphate cells from Marshall, Michigan to Louisville Assembly, bringing LFP, cheaper and more thermally tolerant than NMC at the cost of energy density, onto a domestic supply line. Tariffs remain the backdrop, with the 2026 light-vehicle and parts bill running near $89 billion.",
+          "sources": [
+            {
+              "label": "Foley Automotive Update",
+              "url": "https://natlawreview.com/article/foley-automotive-update-december-2026"
+            }
+          ]
+        },
+        {
+          "headline": "Porsche's electric 718 surfaces again in testing",
+          "summary": "Fresh spy photos of the 2027 Porsche 718 Boxster Electric point to a Q1 2027 reveal, with Porsche having confirmed the electric variant last month. It stays rear-wheel drive with a sub-3-second 0-100 km/h claim and is expected to be the most powerful 718 ever; output figures are still unannounced. Keeping a mid-engine car's polar moment and balance once you replace the engine bay with a floor pack is the whole engineering problem here.",
+          "sources": [
+            {
+              "label": "AutoIndustriya",
+              "url": "https://autoindustriya.com/auto-industry-news/spied-take-a-closer-look-at-2027-porsche-718-boxster-electric.html"
+            },
+            {
+              "label": "BMW Blog",
+              "url": "https://www.bmwblog.com/2026/11/25/porsche-previews-electric-boxster-no-bmw-rival/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "engineersCorner": {
+    "headline": "350 kW to 200 kW, and only 100 kW you can lean on",
+    "body": "F1's 2030 framework cuts electrical deployment from 350 kW to 200 kW, with just 100 kW continuously available. That is not a step backward so much as an admission about energy, not power: the 2026 cars are limited by how much they can harvest per lap, which turned racing into a battery-management exercise and forced heavy ERS hardware. Cutting deployable power lets the battery and inverters shrink, and mass saved low in the chassis pays off twice, once in acceleration and again in the cornering the car can carry. Compare the other end of the spectrum from today's news: IMAP's instruments buy their science with 15 times the energy range and up to 100 times the sensitivity of IBEX, because out at the heliopause the signal is single atoms and there is no substitute for raw sensor dynamic range."
+  },
+  "footnote": "Compiled from public reporting. This edition was assembled from search-result summaries because direct article fetching was blocked by the session network policy; single-source items are flagged in the text."
+}
