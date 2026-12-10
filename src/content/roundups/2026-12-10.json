@@ -1,0 +1,191 @@
+{
+  "date": "2026-12-10",
+  "title": "Daily Briefing — Thursday, December 10",
+  "coverage": "Covering roughly Tuesday evening through Thursday midday (Dec 8-10), Mountain time. Research note: this session's network policy blocked all direct article fetches, so items were assembled from search results and summaries rather than full article text. The New York Times, Reuters, AP, The Verge, Ars Technica, WSJ, FT and SpaceNews were unreachable; a few items reach back to Dec 7 where that was the freshest reporting, and bullets resting on secondary sources say so.",
+  "top": [
+    {
+      "headline": "FIA signs off on F1's 2030 V8 return",
+      "summary": "The World Motor Sport Council approved the framework for a 2.1-litre turbocharged V8 on sustainable fuel at its final meeting of the year in Shanghai, with a 150 kg minimum power-unit mass against 185 kg under the 2026 rules. Hybrid deployment drops to roughly 100 kW plus a 100 kW overtake boost, ending the current 50-50 split era."
+    },
+    {
+      "headline": "Broadcom's AI chip business nearly quadruples, and custom silicon is most of it",
+      "summary": "Fiscal Q4 revenue hit a record $35.4 billion, up 97% year over year, with AI semiconductor revenue up 245% to $22.3 billion. Custom XPUs built for individual customers made up roughly three-quarters of that, and Broadcom lifted FY2027 AI guidance to $125 billion from $115 billion."
+    },
+    {
+      "headline": "Nvidia's delayed 10-Q lands, and it names four investigators",
+      "summary": "Nvidia filed the quarterly report it had pushed past deadline for the first time since 2006, disclosing material weaknesses in internal financial controls and inquiries from the SEC, DOJ, Commerce and state authorities tied to the Megaspeed chip-diversion matter. The board's independent directors also have outside counsel investigating CEO Jensen Huang and possible export-control violations."
+    }
+  ],
+  "sections": [
+    {
+      "name": "AI",
+      "items": [
+        {
+          "headline": "Broadcom posts $22.3B AI quarter and raises the 2027 bar to $125B",
+          "summary": "Fiscal Q4 revenue was a record $35.4 billion, up 97% and ahead of its own $34.8 billion guide, with adjusted EPS of $3.91. AI semiconductor revenue rose 245% to $22.3 billion, and roughly 75% of that came from custom XPUs, up about 270% year over year, with Ethernet switching and optics making up most of the rest. Management guided Q1 to $38.7 billion total including $26 billion of AI, said it is taking customer prepayments to lock down scarce components, and framed in-house accelerator programs at the frontier labs as a certainty rather than a hedge.",
+          "sources": [
+            { "label": "CNBC", "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html" },
+            { "label": "Converge Digest", "url": "https://convergedigest.com/broadcom-q4-fy2026-ai-semiconductor-ethernet-optics/" }
+          ]
+        },
+        {
+          "headline": "Nvidia files the late 10-Q and discloses material weaknesses",
+          "summary": "After asking the SEC for a five-day extension last week, Nvidia filed its quarterly report on Dec 9 and acknowledged material weaknesses in internal financial controls. The filing says the SEC, Justice Department, Commerce Department and state authorities are all looking into matters related to Megaspeed, the reseller at the center of the chip-diversion case, and that the company cannot estimate a possible loss given the early stage. Independent board members have retained outside counsel for an investigation of Jensen Huang that also covers export-control compliance; this is Nvidia's first late 10-Q since the 2006 stock-option review.",
+          "sources": [
+            { "label": "CNBC (filing)", "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html" },
+            { "label": "CNBC (delay)", "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html" }
+          ]
+        },
+        {
+          "headline": "Google opens the Gemini agent worldwide and lets admins run Claude inside it",
+          "summary": "Sundar Pichai announced global availability of the Gemini agent for business, and the notable part is model pluralism: Workspace administrators can opt into Claude Opus 5.5 and Claude Sonnet 5.5 today, with OpenAI models arriving in preview next week alongside Google's own Gemini 4 line. A unified console at gemini.admin.google.com lets IT inspect, manage or block every agent, connector, skill and plugin, choose which models are exposed, and watch usage and spend in real time, with team agent creation off by default for enterprises. Neither Google nor the coverage explains how the agent picks between models or how each is priced.",
+          "sources": [
+            { "label": "Google", "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/" },
+            { "label": "VentureBeat", "url": "https://venturebeat.com/orchestration/google-launches-its-gemini-agent-for-workspace-with-support-for-anthropic-openai-and-new-minis-for-individual-employees" }
+          ]
+        },
+        {
+          "headline": "California's ASSURE Act would put auditors on site at the frontier labs",
+          "summary": "Assemblymember Rebecca Bauer-Kahan introduced AB 1, co-sponsored by Attorney General Rob Bonta and safety groups Encode AI and the Secure AI Project, as a successor to the 2025 SB 53 transparency law. As described in early reporting it would place independent auditors inside the largest developers including OpenAI and Anthropic, require safety assessments at least every 90 days and before major launches, and give state officials emergency authority to halt a frontier model's training, deployment or release. Full bill text was not published when the first stories ran, so definitions, including what counts as frontier, are still open; coverage so far is secondhand from WSJ and Engadget reporting.",
+          "sources": [
+            { "label": "ASSURE Act", "url": "https://assureact.org/" },
+            { "label": "Startup Fortune", "url": "https://startupfortune.com/californias-assure-act-would-put-state-auditors-inside-openai-and-anthropic/" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Space",
+      "items": [
+        {
+          "headline": "Congress's new NASA authorization bill asks for $26B, well above the request",
+          "summary": "House and Senate committees released a bipartisan NASA authorization bill that would authorize about $26 billion, against the $18.8 billion the administration requested and the $24.4 billion Congress appropriated for FY2026. The Senate version directs NASA to sustain continuous human presence in low Earth orbit through September 2032 without specifying that it must be the ISS, and requires reporting on the transition to commercial LEO platforms. Authorization is not appropriation: none of the 12 FY2027 spending bills have cleared Congress, and the Senate CJS subcommittee mark sits at $24.874 billion.",
+          "sources": [
+            { "label": "SpacePolicyOnline", "url": "https://spacepolicyonline.com/news/house-and-senate-committees-release-new-nasa-authorization-bill/" }
+          ]
+        },
+        {
+          "headline": "Blue Origin walks reporters through the rebuilt LC-36A, and the year-end target slips",
+          "summary": "Dave Limp toured media around the Florida pad destroyed in May when a New Glenn first stage exploded during a test firing, showing a site with more than a dozen cranes and a workforce in the thousands and describing the rebuild as nearly complete. Lessons from 36A are being folded into neighboring 36B, which is being built for the larger New Glenn 9x4 variant. Limp has publicly held to flying before year-end, but reporting now points to the second half of January for return to flight, and Blue Origin has not posted an official new date.",
+          "sources": [
+            { "label": "WFTV", "url": "https://www.wftv.com/news/local/blue-origin-begins-rebuilding-launch-complex-36-after-new-glenn-explosion/ONR55CEAFZGQRA3VLTE6TPI5LY/" },
+            { "label": "NASASpaceflight", "url": "https://www.nasaspaceflight.com/2026/10/blue-origin-lc-36-rebuild-new-glenn/" }
+          ]
+        },
+        {
+          "headline": "Artemis III's headless SLS stack is cleared to roll to 39B on Dec 28",
+          "summary": "NASA opened media accreditation for the Artemis III tanking test, with rollout of the short stack, core stage plus both solid boosters and no upper stage or Orion, no earlier than Dec 28. The point is to wring out newly installed quick-disconnect interfaces for liquid hydrogen and liquid oxygen by loading both propellants and running the count to a hold 30 seconds before liftoff. The crew get their first full launch-day rehearsal and emergency egress walkdown at the pad while it is there, ahead of a mission targeted no earlier than June 2027.",
+          "sources": [
+            { "label": "NASA", "url": "https://www.nasa.gov/blogs/missions/2026/10/13/nasa-completes-artemis-iii-booster-stacking-shares-status-update/" },
+            { "label": "NASASpaceflight", "url": "https://www.nasaspaceflight.com/2026/10/artemis-iii-teams-prepare-short-stack-tanking-test/" },
+            { "label": "Starlust", "url": "https://starlust.org/artemis-iii-update-nasa-to-move-sls-rocket-short-stack-to-launch-pad-later-this-month-for-testing" }
+          ]
+        },
+        {
+          "headline": "Flight 17's Super Heavy is on the road to Kennedy for Starship's Florida debut",
+          "summary": "SpaceX has started moving the Flight 17 booster from Starbase to Kennedy Space Center, where an upper stage will join it in the coming weeks for the first Starship launch from LC-39A, targeted for January 2027. Flight 16 should fly from Texas first, possibly as soon as mid-December, after a full-duration upper stage static fire. Starship's first Artemis-program flight is the planned 2027 Earth-orbit docking demonstration with Orion on Artemis III, so the Florida pad coming online is on the critical path for the lander.",
+          "sources": [
+            { "label": "Space.com", "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-ships-super-heavy-booster-to-florida-ahead-of-1st-starship-launch-from-space-coast-photos" },
+            { "label": "Starlust", "url": "https://starlust.org/watch-spacexs-flight-17-starship-booster-begins-its-journey-to-kennedy-space-center-in-florida/" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tech, drones & defense",
+      "items": [
+        {
+          "headline": "FAA blows the statutory Part 108 deadline, and BVLOS stays a waiver business",
+          "summary": "The congressional deadline for a final beyond-visual-line-of-sight rule passed on Dec 7 with nothing published; the 2024 law required a final rule within 16 months of the August 2025 proposal. The rule has been sitting at the White House regulatory affairs office since July 10, roughly 150 days, and the FAA had said in September it hoped to publish by year-end. Until it lands, routine BVLOS operations still run on Part 107 waivers, exemptions and one-off approvals, and AUVSI is pushing for Part 108 and the companion Part 146 together.",
+          "sources": [
+            { "label": "DRONELIFE", "url": "https://dronelife.com/2026/12/08/bvlos-rule-deadline-part-108-regulatory-review/" },
+            { "label": "DroneXL", "url": "https://dronexl.co/2026/12/07/faa-misses-part-108-deadline-white-house-review-150-days/" },
+            { "label": "AVweb", "url": "https://avweb.com/aviation-news/faa-misses-congressional-part-108-deadline/" }
+          ]
+        },
+        {
+          "headline": "L3Harris takes up to $500M for the sensors that find the drones",
+          "summary": "The Army awarded an indefinite-delivery, indefinite-quantity contract worth up to $500 million for WESCAM MX-Series electro-optical/infrared targeting turrets to detect, identify and track aerial threats, with AI-assisted surveillance, supporting the Domestic Shield initiative and Joint Interagency Task Force 401. The interesting signal is that the money is going to the sense-and-track half of counter-UAS rather than the shooter: effectors are cheap and plentiful, reliable discrimination at range is not. L3Harris says the turrets have flown on its VAMPIRE counter-drone system in Europe since 2023.",
+          "sources": [
+            { "label": "Army Technology", "url": "https://www.army-technology.com/news/l3harris-us-army-counter-drone-sensors/" },
+            { "label": "DroneXL", "url": "https://dronexl.co/2026/12/08/l3harris-500m-army-wescam-counter-drone-aerovironment-locust-x3/" }
+          ]
+        },
+        {
+          "headline": "Air Force buys a single LOCUST X3 laser to learn how to use it",
+          "summary": "AeroVironment picked up a $12.93 million order for one LOCUST X3 high-energy laser for the 704th Test Group, explicitly for testing, operator training and tactics development rather than as a program of record. The system is reported in the 20 to 35-plus kilowatt class with AI-assisted detection and tracking, rated against Group 3 drones, and follows the Army's $464.8 million Enduring High Energy Laser award in September. A per-shot cost measured in electricity is the whole argument for directed energy against cheap one-way attack drones; the open question these tests address is duty cycle and atmospherics, not whether the beam burns.",
+          "sources": [
+            { "label": "The Defense Post", "url": "https://thedefensepost.com/2026/12/08/aerovironment-us-counter-drone-laser/" },
+            { "label": "Airforce Technology", "url": "https://www.airforce-technology.com/news/av-locust-x3-laser-system-air-force-testers/" }
+          ]
+        },
+        {
+          "headline": "Wing switches on Tampa Bay and sketches a 10-metro 2027",
+          "summary": "Walmart drone delivery went live at three Tampa Bay Supercenters with a fourth site in Tarpon Springs due shortly, and Wing says it is aiming to reach more than 10% of the US population by 2027. Separately, Wing and DoorDash laid out a 2027 plan for 50 communities across 10 metros, adding Houston, Cincinnati, Detroit, Kansas City, Orlando, Phoenix and Philadelphia, with average weekly completed deliveries on DoorDash more than doubling between May and November. All of this is still being built on waivers and exemptions, which is why the Part 108 delay above matters commercially.",
+          "sources": [
+            { "label": "DRONELIFE (Tampa)", "url": "https://dronelife.com/2026/12/09/wing-and-walmart-bring-drone-delivery-to-tampa-bay/" },
+            { "label": "DRONELIFE (DoorDash)", "url": "https://dronelife.com/2026/12/07/wing-and-doordash-plan-2027-drone-delivery-expansion-across-10-u-s-metros/" }
+          ]
+        },
+        {
+          "headline": "Group14 and Amprius sign a multi-year US silicon anode deal for drone cells",
+          "summary": "The two signed a multi-year supply agreement for domestically produced silicon anode material, aimed squarely at the drone battery supply chain, with terms and volumes undisclosed. Silicon-dominant anodes are the practical lever on gravimetric energy density for small UAS, where every Wh/kg buys endurance directly, and the domestic-sourcing angle matters because NDAA-compliant airframes still lean heavily on imported cells. Worth watching whether this translates into published cell-level specs rather than just material tonnage.",
+          "sources": [
+            { "label": "DRONELIFE", "url": "https://dronelife.com/2026/12/09/domestic-drone-battery-supply-chain-group14-amprius/" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Automotive & motorsport",
+      "items": [
+        {
+          "headline": "World Motor Sport Council approves the 2030 V8 framework",
+          "summary": "Meeting in Shanghai, the WMSC ratified the framework the manufacturers had already agreed unanimously in November: a 2.1-litre turbocharged V8 on sustainable fuel, minimum power-unit mass of 150 kg against 185 kg under the 2026 rules, and electrical deployment cut to roughly 100 kW with a further 100 kW available in overtake mode. The Power Unit Advisory Committee now has to settle the remaining parameters, consulting the Technical Advisory Committee where chassis integration is involved. Detailed power-unit regulations are due in June 2027 and chassis rules by the end of that year, so the architecture is fixed and the numbers are not.",
+          "sources": [
+            { "label": "Motorsport Week", "url": "https://www.motorsportweek.com/2026/12/10/fia-f1-v8-meeting/" },
+            { "label": "RacingNews365", "url": "https://racingnews365.com/f1-overcomes-final-hurdle-for-highly-anticipated-v8-return" },
+            { "label": "GPblog", "url": "https://www.gpblog.com/en/news/world-motor-sport-council-gives-green-light-for-f1-v8-return" }
+          ]
+        },
+        {
+          "headline": "House passes the Connected Vehicle Security Act by voice vote",
+          "summary": "H.R. 8730 cleared the House on Dec 9 with no recorded tally, banning the import, sale and manufacture of vehicles primarily designed or built in China, Russia, Iran or North Korea or by companies tied to them. It goes further than the existing Commerce rule by reaching complete vehicles even without Chinese or Russian parts, with software restrictions starting at model year 2027 and hardware restrictions in 2030; enacted in 2027 it would run roughly 15 years. Reporting notes no carve-outs specifically naming Ford's CATL licensing deal, Waymo's Zeekr platforms, Volvo or Mercedes, and the measure may ride the NDAA if it stalls in the Senate.",
+          "sources": [
+            { "label": "electrive", "url": "https://electrive.com/2026/12/10/us-house-of-representatives-votes-for-sweeping-ban-on-chinese-cars" },
+            { "label": "House Select Committee", "url": "https://chinaselectcommittee.house.gov/media/press-releases/house-passes-moolenaar-s-bill-to-ban-chinese-vehicles-from-the-united-states" },
+            { "label": "SCMP", "url": "https://www.scmp.com/news/china/diplomacy/article/3377496/us-house-passes-chinese-car-ban-after-lengthy-negotiations" }
+          ]
+        },
+        {
+          "headline": "Audi gets a tariff relief term sheet for its $4B Georgia plant",
+          "summary": "Senator Bernie Moreno said the administration has handed Audi a term sheet outlining tariff relief tied to its proposed $4 billion Georgia assembly plant, the clearest sign yet that plant commitments are being traded for import duty treatment. It is a proposal rather than a finalized agreement. BMW has been making the same argument from the other direction, pointing at its $1.7 billion South Carolina EV investment as grounds for relief.",
+          "sources": [
+            { "label": "Automotive News", "url": "https://www.autonews.com/volkswagen/audi/an-audi-georgia-plant-tariff-relief-1209/" }
+          ]
+        },
+        {
+          "headline": "Tesla loses its head of battery production",
+          "summary": "Bonne Eggleston, who ran battery production, has left the company, with Scott Kohn reported to have taken over the battery team. The timing is awkward: Tesla's Q3 report put 4680 annual cell capacity in Texas above 40 GWh, and that in-house ramp is also the hedge against tariffs on imported cells and materials. Executive turnover in the cell organization is worth tracking because 4680 yield and cost, not pack design, is what determines whether the cheaper models pencil out.",
+          "sources": [
+            { "label": "electrive", "url": "https://electrive.com/2026/12/09/tesla-loses-head-of-battery-production" }
+          ]
+        },
+        {
+          "headline": "61 cars on the provisional entry for the 65th Rolex 24",
+          "summary": "IMSA published a 61-car provisional list for January's Daytona opener, with former F1 Academy champion Doriane Pin confirmed as the fourth driver in the No. 22 United Autosports ORECA 07-Gibson. Grid size at Daytona is a decent proxy for the health of GTP and LMP2 budgets heading into a season. Elsewhere in the junior ranks, McLaren restructured its driver development program for 2027 and will not field a driver in F2 or F3 next year, while Williams added 15-year-old karter Klara Kowalczyk to its academy for a British F4 campaign.",
+          "sources": [
+            { "label": "RACER", "url": "https://racer.com/2026/12/09/61-car-provisional-entry-for-65th-rolex-24-at-daytona" },
+            { "label": "The Race", "url": "https://www.the-race.com/formula-1/mclaren-revamps-f1-junior-team-for-2027/" },
+            { "label": "Motorsport Week", "url": "https://www.motorsportweek.com/2026/12/09/williams-f1-team-announce-new-academy-driver-for-british-f4/" }
+          ]
+        }
+      ]
+    }
+  ],
+  "engineersCorner": {
+    "headline": "150 kg against 185 kg",
+    "body": "The 2030 F1 power unit gets a 150 kg minimum mass, 35 kg under the 2026 floor, which is about a 19% cut on an assembly that currently sits near the car's center of mass. Almost none of that comes from the combustion side; it comes from deleting hybrid hardware as deployment falls to roughly 100 kW plus 100 kW of overtake. Energy storage scales with the power and duration you have to deliver, so halving sustained deployment lets you shrink cells, busbars, cooling and inverter mass together. That is the real reason a V8 can be lighter than a V6 hybrid despite two more cylinders."
+  },
+  "footnote": "Compiled from public reporting, dated Dec 7-10, 2026. Direct article fetches were blocked this run, so items were built from search summaries; figures from single or secondary sources are flagged in the text."
+}
