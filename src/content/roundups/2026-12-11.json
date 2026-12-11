@@ -1,0 +1,205 @@
+{
+  "date": "2026-12-11",
+  "title": "Daily Briefing — Friday, December 11",
+  "coverage": "Covering roughly Wednesday evening through Friday midday (Dec 9-11), Mountain time. Research note: this session's network policy blocked all direct article fetches again, so items were assembled from search results and summaries rather than full article text. The New York Times, Reuters, AP, The Verge, Ars Technica, WSJ, FT, SpaceNews and Spaceflight Now could not be loaded directly; NYT coverage is reflected via secondary summaries where noted. Two items reach back to Dec 9 where that was the freshest reporting.",
+  "top": [
+    {
+      "headline": "Nscale pauses the Anthropic data center, and the AI debt crunch gets physical",
+      "summary": "Nscale began a staged ramp-down of its Monarch Compute Campus in West Virginia, the site underpinning a $45 billion, six-year compute deal with Anthropic, saying project financing is not in place and may not close until Q1 2027. It has also frozen hiring, slowed invoice payments, dropped a $1.65 billion acquisition of Anyscale and postponed its IPO."
+    },
+    {
+      "headline": "TIME names Dario Amodei its 2026 Person of the Year",
+      "summary": "The Anthropic CEO got the nod weeks after the company's record $81 billion IPO, with editor-in-chief Sam Jacobs calling him \"the author of this dizzying moment.\" It is the second straight year TIME has pointed the title at the AI industry, after 2025's \"Architects of AI.\""
+    },
+    {
+      "headline": "Auterion raises $150M as it claims 100,000 drones shipped running its software",
+      "summary": "The drone operating-system company closed an oversubscribed all-equity Series C led by Valor Equity Partners at a reported $1.75 billion post-money valuation. Auterion builds no airframes; it sells the autonomy stack and avionics that other manufacturers' aircraft run on, and the money goes to production in Manassas, Virginia and Germany."
+    }
+  ],
+  "sections": [
+    {
+      "name": "AI",
+      "items": [
+        {
+          "headline": "Nscale begins a managed ramp-down at Anthropic's West Virginia campus",
+          "summary": "Nscale confirmed it is pausing construction of Monarch in stages rather than stopping sitewide, and reports put the remaining financing need at roughly $30 billion, with an Nvidia credit backstop for bridge financing slow to materialize. Anthropic reportedly has the right to exit the $45 billion commitment if the compute arrives late. Nvidia's own quarterly filing had already warned that financing trouble among AI cloud providers could slow the buildout, which makes this the first large, named instance of that risk landing.",
+          "sources": [
+            { "label": "Bloomberg", "url": "https://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic" },
+            { "label": "Yahoo Finance", "url": "https://finance.yahoo.com/technology/article/nscale-begins-managed-ramp-down-at-data-center-anthropic-promised-45b-toward-160310846.html" },
+            { "label": "Business Standard", "url": "https://www.business-standard.com/world-news/nvidia-backed-nscale-halts-anthropic-data-centre-work-over-funding-crunch-126121001551_1.html" }
+          ]
+        },
+        {
+          "headline": "Dario Amodei is TIME's 2026 Person of the Year",
+          "summary": "TIME built the cover from interviews with more than 40 people and framed Amodei as a high-conviction bettor with a sense of history and morality. Coverage notes he is only the second figure to land back-to-back TIME honors after Richard Nixon, counting last year's \"Architects of AI\" group pick. TIME is careful to call the title a measure of influence rather than an award, and some of the commentary around it read that way too.",
+          "sources": [
+            { "label": "TIME (PR Newswire)", "url": "https://www.prnewswire.com/news-releases/time-names-the-2026-time-person-of-the-year-dario-amodei-302963449.html" },
+            { "label": "TheWrap", "url": "https://www.thewrap.com/media-platforms/journalism/time-person-of-the-year-2026-dario-amodei/" },
+            { "label": "Gizmodo", "url": "https://gizmodo.com/dario-amodei-just-pulled-off-a-person-of-the-year-feat-not-seen-since-richard-nixon-2000851443" }
+          ]
+        },
+        {
+          "headline": "OpenAI publishes per-query energy and water numbers for ChatGPT",
+          "summary": "The study puts a typical query at about 0.33 Wh of electricity with an average of roughly 2.9 Wh, and on-site data center water at a median near 0.002 mL against an average close to 1 mL. Adding the water consumed generating the electricity, US facilities come in around a 0.91 mL median and an 11 mL average per request. OpenAI also reports average electricity per query fell 27 percent from March to July 2026 and direct water use fell 49 percent, though the figures come from tracing 0.1 percent of requests and exclude model training entirely.",
+          "sources": [
+            { "label": "Data Center Dynamics", "url": "https://www.datacenterdynamics.com/en/news/openai-average-chatgpt-query-consumes-29-watt-hours-of-electricity-and-091-milliliters-of-water/" },
+            { "label": "TechXplore", "url": "https://techxplore.com/news/2026-12-openai-reveals-extent-chatgpt-electricity.html" }
+          ]
+        },
+        {
+          "headline": "Musk warns that funding AI data centers is getting as hard as powering them",
+          "summary": "Musk argued that if a company with Meta's balance sheet is struggling to borrow, AI firms without investment-grade credit have little hope, pointing at the financing squeeze rather than the grid as the binding constraint. The remarks landed the same week as the Nscale pause and a second Fed rate hike since September pushed up the cost of the debt these campuses run on. Slower construction feeds straight back into chip orders and available compute.",
+          "sources": [
+            { "label": "Interesting Engineering", "url": "https://interestingengineering.com/ai-robotics/musk-warns-of-ai-funding-crisis-as-45-billion-us-data-center-deal-hits-snag" }
+          ]
+        },
+        {
+          "headline": "Rubio says agencies are split on Nvidia export limits",
+          "summary": "At his year-end press conference, Secretary of State Marco Rubio said State and the NSC pushed national security concerns on chip exports while Commerce, which he said holds the final say, had other priorities. Reporting says Commerce Secretary Howard Lutnick resisted advice to blacklist Megaspeed, a Singapore firm suspected of helping route restricted chips to China; Lutnick faces lawmakers later this month. The New York Times, which first reported the agency split, is paywalled here, so this rests on secondary summaries.",
+          "sources": [
+            { "label": "Yahoo News", "url": "https://www.yahoo.com/news/politics/articles/rubio-distances-himself-lutnick-megaspeed-211742095.html" },
+            { "label": "Political Wire", "url": "https://politicalwire.com/2026/12/09/rubio-says-agencies-disagree-on-nvidia-scandal/" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Space",
+      "items": [
+        {
+          "headline": "NROL-53 finally flies from Vandenberg after a range-clearance scrub",
+          "summary": "Thursday's attempt was called off when the hazard area could not be cleared, and the Falcon 9 went up Friday morning with a classified National Reconnaissance Office payload, the eighth NRO mission of 2026. The interesting part is the trajectory: Spaceflight Now reported the mission targets a rarely used retrograde orbit, meaning it flies against Earth's rotation and gives up the roughly 400 m/s of free eastward launch assist a prograde flight gets. Booster B1097 flew its 15th mission and came back for a return-to-launch-site landing at Vandenberg.",
+          "sources": [
+            { "label": "Space.com", "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-classified-spy-satellite-nrol-53" },
+            { "label": "Spaceflight Now", "url": "https://spaceflightnow.com/2026/12/10/live-coverage-spacex-to-launch-classified-payload-for-the-national-reconnaissance-office-2/" },
+            { "label": "KEYT", "url": "https://keyt.com/vandenberg-space-base/2026/12/09/nrol-53-mission-set-to-liftoff-from-vandenberg-sfb-early-thursday-morning/" }
+          ]
+        },
+        {
+          "headline": "Space Force stands up an acquisition shop for orbital cargo delivery",
+          "summary": "Maj. Gen. Stephen Purdy used the close of the Spacepower conference to announce a new unit inside the service's Advanced Capabilities portfolio aimed at a space logistics network: cargo moved through space and delivered from space to forces anywhere on Earth. The stated goals are extending spacecraft lifespans, enabling maneuver on demand, and making supply routes less predictable for an adversary to target. It is a stand-up, not a program of record, and it will have to coordinate with the Defense Logistics Agency and the Space Access program office.",
+          "sources": [
+            { "label": "Breaking Defense", "url": "https://breakingdefense.com/2026/12/space-force-standing-up-new-acquisition-shop-for-global-orbital-cargo-delivery-network/" }
+          ]
+        },
+        {
+          "headline": "Space Force acquisition reorg reaches initial operating capability",
+          "summary": "Assistant Secretary Erich Hernandez-Baquero said the restructured acquisition enterprise hit IOC, replacing program-by-program management with a nine-mission-area portfolio model, with the next phase running through November 2027. Gen. Douglas Schiess said the service wants to use the reorg as the Pentagon's test case for budget reform, asking Congress for freedom to move money between programs. The FY2027 request is $71.1 billion.",
+          "sources": [
+            { "label": "DVIDS", "url": "https://www.dvidshub.net/news/581047/dr-erich-hernandez-baquero-highlights-acquisition-speed-budget-urgency-spacepower-conference" },
+            { "label": "SpaceNews", "url": "https://spacenews.com/a-new-test-for-space-force-acquisition/" }
+          ]
+        },
+        {
+          "headline": "SpaceX says Starship goes to multiple launches a week by late 2027",
+          "summary": "A SpaceX executive told SpaceNews the company expects to go from roughly one Starship launch a month now to multiple per week by the end of next year, as full vehicle reuse comes online and new towers open. CFO Bret Johnsen put the figure at five towers and called catching the ship, not just the booster, the last big step toward what he termed the holy grail of rocketry. The constraint is regulatory as much as mechanical: Starbase is currently licensed for 25 Starship launches a year, with a request pending to raise that to 456.",
+          "sources": [
+            { "label": "SpaceNews", "url": "https://spacenews.com/spacex-predicts-rapid-increase-in-starship-launches/" }
+          ]
+        },
+        {
+          "headline": "Flight 16 lines up for a 33-day turnaround",
+          "summary": "FAA planning documents list Starship Flight 16 as no earlier than December 16, and Boca Chica airspace hazard notices cover seven consecutive days from the 16th through the 22nd. The flight pairs Booster 23 with Ship 43, which cleared a single-engine static fire at Massey's on December 4 and has now finished pre-flight testing. If it goes in that window it would be the shortest gap between Starship flights yet, 33 days after Flight 15, which is the cadence number that actually matters for the claims above.",
+          "sources": [
+            { "label": "Fox Weather", "url": "https://www.foxweather.com/earth-space/starship-flight-16-countdown-spacex-rapid-turnaround-texas-kalshi" },
+            { "label": "New Space Economy", "url": "https://newspaceeconomy.ca/2026/12/09/boca-chica-launch-december-16-22-aviation-hazard-periods/" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tech, drones & defense",
+      "items": [
+        {
+          "headline": "Auterion closes a $150M Series C on the strength of its drone OS",
+          "summary": "Valor Equity Partners led the all-equity round with 137 Ventures and existing backers, at a reported $1.75 billion post-money valuation that Auterion itself did not confirm. The company says 100,000 drones running its software shipped for combat use in 2026, a company-reported figure worth treating as an estimate. Funds go to expanding production in Manassas, Virginia and Germany and to Auterion Fabric, the layer meant to tie autonomous vehicles and operators together across vendors, which is the real pitch: breaking airframe vendor lock-in.",
+          "sources": [
+            { "label": "DroneXL", "url": "https://dronexl.co/2026/12/10/auterion-150m-series-c-1-75b-valuation-100000-drones/" },
+            { "label": "Venturelab", "url": "https://www.venturelab.swiss/Auterion-raises-USD-150-million-to-scale-its-drone-software-platform" }
+          ]
+        },
+        {
+          "headline": "Skydio ships a software fix for an R10 power board that can kill the aircraft in flight",
+          "summary": "Safety bulletin SOSB-26-V03, issued December 4, says a motor driver on the R10's power board can fail. Most failures show up harmlessly on the ground at power-up, with the drone simply refusing to boot, but in rare cases the failure occurs in flight, the aircraft loses all power and crashes. Software 47.70.30, released December 9, changes how the R10 sequences its motor drivers at power-up and power-down to avoid the conditions that damage the board, with no effect on flight performance; a latent hardware fault patched by changing the switching sequence is a tidy reminder of how much of a modern airframe's reliability lives in firmware.",
+          "sources": [
+            { "label": "DroneXL", "url": "https://dronexl.co/2026/12/10/skydio-r10-power-loss-motor-driver-software-fix/" },
+            { "label": "Skydio Support", "url": "https://support.skydio.com/hc/en-us/articles/50147050870811-Skydio-R10-System-Limitations" }
+          ]
+        },
+        {
+          "headline": "TSMC posts NT$561.91 billion in November revenue, up 63.5 percent",
+          "summary": "The December 10 filing shows November sales up 63.5 percent year over year but down 4.3 percent from October's NT$586.89 billion, which remains the all-time monthly record. January through November totals NT$5.0475 trillion, up 45.3 percent on 2025. Worth pairing with the financing stories above: TSMC's chairman has noted an AI chip ordered today takes about nine months to produce, so the order book reflects decisions made well before the current credit squeeze.",
+          "sources": [
+            { "label": "TSMC 6-K (SEC)", "url": "https://www.sec.gov/Archives/edgar/data/0001046179/000104617926000870/tsm-revenue20261210.htm" },
+            { "label": "TheStreet", "url": "https://thestreet.com/investing/stocks/tsmc-just-sent-a-loud-message-about-ai-chip-demand" }
+          ]
+        },
+        {
+          "headline": "Drone delivery's noise problem turns into a local-permitting problem",
+          "summary": "Amazon declined New Haven's invitation to a public meeting on its North Haven delivery plan, with the city citing a 92-decibel hover measurement, while in Idaho complaints about the Nampa operation have spread to neighboring Star. Portland is weighing an emergency ordinance that would bar the city from accepting any application, pre-application conference or noise review for a commercial drone delivery facility for 120 days. With Part 108 still stuck in White House review past its statutory deadline, acoustic footprint is becoming the practical gate on scaling delivery, not BVLOS approval.",
+          "sources": [
+            { "label": "DroneXL (New Haven)", "url": "https://dronexl.co/2026/12/10/amazon-new-haven-drone-meeting-amazon-declined-residents-noise/" },
+            { "label": "DroneXL (Idaho)", "url": "https://dronexl.co/2026/12/11/amazon-drone-complaints-star-eagle-idaho-nampa-neighbors/" }
+          ]
+        },
+        {
+          "headline": "Ponderosa.ai and Fire Foresight pair AI fire detection with suppression drones",
+          "summary": "The two companies announced a partnership linking Ponderosa's detection models to Fire Foresight's FireSparrow suppression aircraft, targeting roughly $100,000 a year for a 10-drone swarm. That price point is the notable part: at about $10,000 per aircraft-year it is aimed at county and utility budgets rather than federal firefighting contracts, which is where persistent-surveillance autonomy has to land to actually get deployed.",
+          "sources": [
+            { "label": "DroneXL", "url": "https://dronexl.co/2026/12/11/ponderosa-fire-foresight-firesparrow-wildfire-drone-swarm" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Automotive & motorsport",
+      "items": [
+        {
+          "headline": "Aston Martin makes Wheatley team principal and sends Newey back to engineering",
+          "summary": "Jonathan Wheatley takes over as team principal from January 1, 2027, running the trackside operation and race-weekend performance after nearly 20 years at Red Bull and a spell at Sauber. Adrian Newey gives up the interim team principal duties he had held since Andy Cowell's departure and returns to his Managing Technical Partner role, with Wheatley and newly promoted Enrico Cardile, now Managing Director of Performance and Technical, both reporting to him. Newey called the hire the final piece of the jigsaw, which is a polite way of saying the 2026 car did not need its chief designer running the garage.",
+          "sources": [
+            { "label": "Aston Martin F1", "url": "https://www.astonmartinf1.com/en-GB/news/announcement/aston-martin-aramco-welcomes-jonathan-wheatley-as-team-principal" },
+            { "label": "The Race", "url": "https://www.the-race.com/formula-1/wheatley-joins-aston-martin-as-team-boss-in-latest-reshuffle/" },
+            { "label": "Formula 1", "url": "https://www.formula1.com/en/latest/article/aston-martin-announce-wheatley-as-new-team-principal-in-managerial-reshuffle.6H2o0obz0nexXWW5aSGsZV" }
+          ]
+        },
+        {
+          "headline": "McLaren's right of review over Norris's Abu Dhabi penalty is heard today",
+          "summary": "McLaren petitioned under Article 14 of the FIA International Sporting Code against the five-second penalty for leaving the track and gaining a lasting advantage, which dropped Norris from fourth to fifth and cost the team two points and third in the constructors' championship to Red Bull by a single point. The FIA set the hearing for Friday, December 11 at 11:00 CET. The bar is high and procedural rather than about the merits: McLaren has to produce a significant and relevant new element that was unavailable to it and to the stewards at the time, and the same stewards rule on whether it qualifies.",
+          "sources": [
+            { "label": "Sky Sports", "url": "https://www.skysports.com/f1/news/13621651/mclaren-submit-right-of-review-over-lando-norris-penalty-that-lost-third-in-constructors-championship-to-red-bull-in-abu-dhabi-gp" },
+            { "label": "Formula 1", "url": "https://www.formula1.com/en/latest/article/mclaren-lodge-petition-against-norris-abu-dhabi-penalty.3aV6ewbzlCR1oqwJTaPZOK" },
+            { "label": "PlanetF1", "url": "https://www.planetf1.com/news/fia-mclaren-hearing-date-95-million-lando-norris-penalty" }
+          ]
+        },
+        {
+          "headline": "Nissan puts $1.4 billion into US plants and not a dollar into BEVs",
+          "summary": "The investment goes to gasoline engines, hybrids and V6-powered trucks and SUVs across Nissan's American manufacturing base, with no battery-electric product in the plan. It is the clearest single data point yet in the industry's retreat from US EV capacity commitments, and it lands against the backdrop of analysts noting Ford, GM and Stellantis spend under $400 per vehicle on EV development against up to $2,750 at Chinese rivals. Hybrid-heavy capex is the rational hedge on current US demand; it is also how you fall behind on pack and inverter learning curves.",
+          "sources": [
+            { "label": "Electrek", "url": "https://electrek.co/2026/12/11/nissan-1-4-billion-us-manufacturing-investment-no-evs" }
+          ]
+        },
+        {
+          "headline": "Porsche keeps the entry sports car, and it is electric",
+          "summary": "Porsche's North America chief said the brand is not abandoning its cheapest sports cars, and that the next 718 line will be all-electric with the Boxster EV as the entry point, debuting in the first quarter of 2027 and followed shortly by the Cayman. Spy shots from December 9 show the car essentially undisguised. Reporting on the prototypes describes simulated gearshifts and synthesized sound along with a deliberate mid-engine mass distribution, which is the engineering problem Porsche actually has to solve: making a skateboard-pack car feel like it pivots about its middle.",
+          "sources": [
+            { "label": "Electrek", "url": "https://electrek.co/2026/12/10/luxury-brand-isnt-giving-up-on-lower-priced-evs/" },
+            { "label": "CarBuzz", "url": "https://carbuzz.com/porsche-718-boxster-ev-spy-dec-9" }
+          ]
+        },
+        {
+          "headline": "EVE Energy claims a 100C racing cell that charges in 36 seconds",
+          "summary": "The BMW supplier unveiled a cell rated for a 100C charge rate, which in theory fills it in 36 seconds. It is a motorsport cell built for power density rather than road range, and the number is a lab figure, not a product promise. Run the arithmetic and you see why: a 100C rate on even a modest 75 kWh pack implies roughly 7.5 MW of charge power, about five times BYD's 1,500 kW flash chargers, the most aggressive production hardware announced anywhere.",
+          "sources": [
+            { "label": "Electrek", "url": "https://electrek.co/2026/12/09/eve-energy-100c-battery-cell-36-second-charge/" }
+          ]
+        }
+      ]
+    }
+  ],
+  "engineersCorner": {
+    "headline": "A median that is 9x smaller than the mean",
+    "body": "OpenAI's per-query numbers put the median ChatGPT request at about 0.33 Wh and the average at about 2.9 Wh. That roughly 9x gap between median and mean is the whole story of inference economics in one ratio: the distribution is extremely tail-heavy, so a small slice of long-context and heavy-reasoning requests is consuming most of the energy, while the typical request is genuinely cheap. Which means efficiency work aimed at the average query barely moves the bill; the savings live entirely in the tail. Same lesson as sizing a structure for the peak load case rather than the mean."
+  },
+  "footnote": "Compiled from public reporting, Dec 9-11, 2026. Direct article fetches were blocked by this session's network policy, so items rest on search summaries and secondary sources; figures attributed to companies are company-reported unless noted."
+}
