@@ -1,0 +1,186 @@
+{
+  "date": "2026-12-12",
+  "title": "Daily Briefing — Saturday, December 12",
+  "coverage": "Covering roughly Thursday morning through Saturday midday (Dec 10–12), Mountain time, with a couple of slightly older items where a quiet Friday news cycle left a section thin. Research note: this session's network policy blocked direct article fetches (Reuters, SpaceNews and others fail to resolve), so items are built from search-result reporting and cross-checked across outlets rather than read in full. Dates and figures flagged as single-source should be verified before you quote them.",
+  "top": [
+    {
+      "headline": "OpenAI ships GPT-6.3 Astra after a rough reception for 6.2",
+      "summary": "OpenAI launched GPT-6.3 Astra on Thursday, pitched explicitly as a fix for the complaints that dogged GPT-6.2 a month earlier, with new native perception of sound and motion. It is rolling out in ChatGPT and Codex for Plus, Pro, Business, Edu and Enterprise users and in the API as gpt-6.3-astra."
+    },
+    {
+      "headline": "Nvidia will rent, not sell, AI systems to some overseas customers",
+      "summary": "Jensen Huang told a closed-door House Intelligence Committee hearing that Nvidia will retain ownership of AI infrastructure placed abroad, renting capacity instead of selling hardware so it can see where chips actually end up. It is a structural change to how the most valuable company in the AI supply chain books revenue, and it trades upfront sales for recurring income on depreciating assets."
+    },
+    {
+      "headline": "Lockheed flies a 30-plus drone swarm under one operator, and tests a Stinger successor",
+      "summary": "Lockheed Martin announced two tests on Thursday covering both halves of the drone fight: a single operator directing a swarm of more than 30 small aircraft, including defensive swarms cued by a counter-UAS system, and a guided flight test of its candidate to replace the Army's Stinger. The Army explicitly wants the Stinger replacement to be better at killing drones than the missile it succeeds."
+    }
+  ],
+  "sections": [
+    {
+      "name": "AI",
+      "items": [
+        {
+          "headline": "GPT-6.3 Astra lands with sound and motion perception",
+          "summary": "OpenAI announced GPT-6.3 Astra on Dec 11, and Sam Altman framed it bluntly as a response to the reception of 6.2: \"Clearly, there was stuff people didn't like about 6.2.\" CNBC reports the model can perceive sound and motion directly for the first time, which matters for anything doing real-time interpretation of a physical scene rather than text about one. OpenAI's own safety report raises fresh concerns about some model behaviors, though CNBC notes it scored similarly to its predecessor on most alignment evaluations.",
+          "sources": [
+            { "label": "CNBC", "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html" },
+            { "label": "Gizmodo", "url": "https://gizmodo.com/openai-really-wants-you-to-know-its-new-model-doesnt-suck-2000851978" }
+          ]
+        },
+        {
+          "headline": "Nvidia moves to an ownership-retained rental model abroad",
+          "summary": "In prepared remarks to a House Intelligence Committee hearing on suspected chip smuggling into China, Huang said Nvidia will keep ownership of overseas AI infrastructure and require cloud providers to disclose end users and hold any needed Commerce Department licenses before granting access. Nvidia also offered to share intelligence with Washington to flag unauthorized use. Reuters analysts noted the obvious engineering-economics catch: Nvidia would now carry the depreciation risk on accelerators that lose value fast, instead of handing that problem to the buyer.",
+          "sources": [
+            { "label": "Al Jazeera", "url": "https://www.aljazeera.com/economy/2026/12/11/nvidias-huang-announces-new-safeguards-to-prevent-chip-transfers-to-china" },
+            { "label": "Reuters analysis via U.S. News", "url": "https://money.usnews.com/investing/news/articles/2026-12-11/analysis-nvidia-trades-chip-sales-for-rentals-taking-on-risks-of-aging-hardware" }
+          ]
+        },
+        {
+          "headline": "AI chip export bills stall when the House blocks the NDAA",
+          "summary": "The MATCH Act, AI Overwatch Act and Chip Security Act had been tucked into the FY2027 defense authorization, which would have added licensing and tracking requirements for AI chips, chipmaking equipment and remote access to compute. The House voted down the rule to advance the NDAA on Dec 10, reported as 197-224, leaving the chip provisions in limbo and possibly slipping into 2027. The draft text would have codified an 18-month floor on restrictions for the most advanced US AI chips to China, which industry groups argue is too rigid to put in statute.",
+          "sources": [
+            { "label": "CNBC", "url": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html" },
+            { "label": "Quartz", "url": "https://qz.com/congress-fast-tracking-ai-chip-export-controls-ndaa-120926" }
+          ]
+        },
+        {
+          "headline": "TIME names Anthropic's Dario Amodei Person of the Year",
+          "summary": "TIME gave Amodei solo billing on Dec 10, a year after putting him on a group \"Architects of AI\" cover, citing his role in \"leading an epoch-defining race\" and in articulating its risks. The backdrop is Anthropic's Nasdaq debut on Nov 19 at $111.50 a share. TIME's writeup also points to Amodei's Nov 30 essay saying Anthropic paused its next training run for at least six weeks to put more time into security and alignment work — a rare case of a frontier lab publicly spending schedule on safety.",
+          "sources": [
+            { "label": "ABC7 News", "url": "https://abc7news.com/story/anthropic-ceo-san-francisco-native-dario-amodei-named-times-2026-person-year/20142185/" },
+            { "label": "The Next Web", "url": "https://thenextweb.com/news/dario-amodei-time-person-of-the-year-2026" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Space",
+      "items": [
+        {
+          "headline": "Falcon 9 lofts NROL-53 from Vandenberg",
+          "summary": "SpaceX launched a classified National Reconnaissance Office payload on Dec 11 from Vandenberg, extending an already dense run of national security missions this year. The first stage came back for a vertical powered landing at Vandenberg. Routine by now, which is itself the point: NRO architecture has shifted toward proliferated constellations that depend on exactly this kind of high-cadence, recoverable West Coast launch.",
+          "sources": [
+            { "label": "Space.com", "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-classified-spy-satellite-nrol-53" }
+          ]
+        },
+        {
+          "headline": "Artemis III SLS \"short stack\" heads for a pad fueling test",
+          "summary": "NASA is preparing to roll the partially assembled Artemis III SLS to LC-39B at Kennedy for a cryogenic fueling test and countdown demonstration, with the move set for no earlier than Dec 28. A wet dress rehearsal on a short stack lets engineers wring out loading, chilldown and countdown timing before the full vehicle exists. Artemis III is the mission that needs both SpaceX's Starship HLS and, later in the program, Blue Origin's Blue Moon, so every schedule-risk hour retired here matters.",
+          "sources": [
+            { "label": "Central Florida Public Media", "url": "https://cfpublic.org/space/2026-12-10/nasas-artemis-iii-short-stack-prepares-for-long-trip-to-launch-pad-for-tests" }
+          ]
+        },
+        {
+          "headline": "Starship Flight 16 targets Dec 16 and the program's fastest turnaround",
+          "summary": "After a full-duration static fire at Starbase, SpaceX is working toward a window opening as early as Dec 16 for Flight 16, using Super Heavy Booster 23 and Ship 43. That would be roughly 33 days after Flight 15, the shortest gap between Starship missions to date. Sources disagree on exactly which stages have completed static fires, so treat the date as a target rather than a commitment.",
+          "sources": [
+            { "label": "Fox Weather", "url": "https://www.foxweather.com/earth-space/starship-flight-16-countdown-spacex-rapid-turnaround-texas-kalshi" },
+            { "label": "Starlust", "url": "https://starlust.org/starship-flight-16-mega-rocket-could-launch-again-on-december-16-just-33-days-from-flight-15/" }
+          ]
+        },
+        {
+          "headline": "Blue Origin's BE-7 runs 72 minutes on the stand",
+          "summary": "Blue Origin qualification-fired the BE-7 for about 72 minutes, which the company calls the longest static fire qualification burn for any single engine, and says it far exceeds the maximum expected operating pressure duration required for any GS3 third-stage mission. The BE-7 is the hydrolox engine behind both the newly announced New Glenn GS3 stage and the Blue Moon lander, with over 460 seconds of vacuum specific impulse claimed for GS3 duty. The test dates to Dec 5, so it is the oldest item here, but it is the most interesting propulsion number of the week.",
+          "sources": [
+            { "label": "FlightGlobal", "url": "https://www.flightglobal.com/space/2026/12/be-7-engine-for-new-glenn-third-stage-undergoes-long-burn-tests/" },
+            { "label": "Space.com", "url": "https://www.space.com/space-exploration/launches-spacecraft/blue-origin-announces-3rd-stage-for-its-powerful-new-glenn-rocket-and-a-new-engine" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tech, drones & defense",
+      "items": [
+        {
+          "headline": "Lockheed demonstrates 30-plus aircraft swarm autonomy and a Stinger replacement shot",
+          "summary": "Lockheed Martin disclosed on Dec 11 that one operator directed a swarm of more than 30 small uncrewed aircraft, including defensive swarms cued automatically by a counter-drone system — effectively drones as interceptors against other drones. Separately it flew a guided test of its candidate for the Army's Stinger replacement program, where the stated requirement is better performance against UAS than the legacy missile. The operator-to-aircraft ratio is the figure to watch: autonomy that collapses span of control is what makes mass affordable in manpower, not just in dollars.",
+          "sources": [
+            { "label": "Defense News", "url": "https://www.defensenews.com/industry/techwatch/2026/12/11/lockheed-demonstrates-drone-swarm-autonomy-guided-test-of-potential-stinger-replacement" }
+          ]
+        },
+        {
+          "headline": "Shield AI lights the X-BAT's engine, but first untethered flight slips to 2027",
+          "summary": "Shield AI has started the X-BAT's powerplant at its Kansas test site as final preparation for the initial flight campaign, with untethered flight now expected February or March 2027 — later than the \"before year's end\" Aviation Week reported in November. The test sequence is deliberately conservative for a tailsitting VTOL jet: horizontal engine runs on the launch and recovery vehicle, then vertical engine tests, then crane-supported early flights to avoid losing the prototype to an engine stall. Navy personnel will attend at least some testing.",
+          "sources": [
+            { "label": "TWZ", "url": "https://www.twz.com/air/x-bat-vtol-fighter-drone-nears-first-flight" },
+            { "label": "Aviation Week", "url": "https://aviationweek.com/defense/aircraft-propulsion/shield-ais-x-bat-moves-toward-first-flight" }
+          ]
+        },
+        {
+          "headline": "Germany stands its Army air defense branch back up around the drone threat",
+          "summary": "Germany has re-established the Army air defense branch it disbanded in 2012, activating a dedicated counter-drone battery at Lüneburg and starting with the Ozelot light system handed over from the Luftwaffe in October. Skyranger 30 guns and IRIS-T SLS and SLM missiles follow, with the first fully established Army air defense formation targeted for 2028. Army chief Lt. Gen. Christian Freuding's stated plan is drone defense platoons in every formation first, built eventually into every battalion — a tiered Army-plus-Luftwaffe architecture rather than a single point solution.",
+          "sources": [
+            { "label": "TWZ", "url": "https://www.twz.com/land/germany-revives-army-air-defense-force-to-counter-drone-threat" },
+            { "label": "The Defense Post", "url": "https://thedefensepost.com/2026/12/08/germany-revives-army-air-defense-branch-disbanded-in-2012/" }
+          ]
+        },
+        {
+          "headline": "Marine Corps Stalker UAV fleet gets a navigation upgrade",
+          "summary": "Redwire received orders around Dec 10 to modernize the Marine Corps' Stalker UAV fleet with navigation upgrades to Block 30 systems. Navigation is the right place to spend money on a small ISR airframe operating in contested spectrum, where GPS denial is the assumed condition rather than the exception. It is a modest contract but a useful signal about which subsystems the services are quietly hardening across existing inventory.",
+          "sources": [
+            { "label": "C4Defence", "url": "https://www.c4defence.com/en/stalker-uav-fleet-upgrade/" }
+          ]
+        },
+        {
+          "headline": "Joby flies near-daily in Dubai as US passenger ops hold at 2027",
+          "summary": "Joby's current Dubai campaign began in early December and is focused on integrating the aircraft into existing airspace and ground infrastructure rather than on vehicle envelope expansion. A commercial launch date is still unconfirmed, with regulatory approval, aircraft qualification, pilot training and passenger-onboard testing all outstanding. Both Joby and Archer have been pointing at 2027 for initial US passenger service, and Archer picked up a UAE design organization approval on Dec 1 that it calls an eVTOL first.",
+          "sources": [
+            { "label": "Gulf News", "url": "https://gulfnews.com/business/aviation/dubai-air-taxis-joby-begins-near-daily-test-flights-ahead-of-commercial-rollout-1.500777263" },
+            { "label": "AVweb", "url": "https://avweb.com/aviation-news/joby-archer-initial-passenger-ops-2027/" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Automotive & motorsport",
+      "items": [
+        {
+          "headline": "Antonelli finally collects the F1 trophy at the FIA gala in Shanghai",
+          "summary": "The FIA Prize Giving Gala runs today at the West Bund International Convention Center in Shanghai, starting 6pm local, the first time China has hosted it, with Cadillac reserve Zhou Guanyu co-hosting. Kimi Antonelli receives the championship trophy here because FIA rules require the presentation at the annual gala — F1 asked to hand it over in Mexico on the day and was refused, and the trophy goes back to the FIA afterward for the 2027 champion. Antonelli is also sticking with number 12 rather than running the number one next season. Max Verstappen is skipping the event for personal reasons; third-place George Russell is attending.",
+          "sources": [
+            { "label": "Crash.net", "url": "https://www.crash.net/f1/news/1112358/1/how-watch-kimi-antonelli-pick-f1-trophy-fia-prize-giving-gala" },
+            { "label": "RacingNews365", "url": "https://racingnews365.com/max-verstappen-to-miss-fia-end-of-season-awards-ceremony-in-shanghai" }
+          ]
+        },
+        {
+          "headline": "Vasseur admits Ferrari got its 2026 development priorities backwards",
+          "summary": "Fred Vasseur conceded Ferrari miscalculated in developing its 2026 car by prioritizing chassis work over the power unit — a costly call in the first year of regulations that split output nearly evenly between internal combustion and electrical power. The Abu Dhabi post-season test underlined it: Leclerc stopped early with a power unit problem and lost about two hours to a unit change before completing 72 laps, then Hamilton hit another PU issue in the afternoon and finished slowest on 20 laps. Hamilton said last month the Ferrari unit is down roughly 40 bhp to the front of the field.",
+          "sources": [
+            { "label": "Yahoo Sports", "url": "https://sports.yahoo.com/f1/articles/paid-price-fred-vasseur-admits-010000948.html" },
+            { "label": "Sky Sports", "url": "https://www.skysports.com/f1/news/13621550/f1-abu-dhabi-post-season-test-isack-hadjar-fastest-as-lewis-hamilton-charles-leclerc-suffer-ferrari-power-unit-issues" }
+          ]
+        },
+        {
+          "headline": "NHTSA closes the 2.2-million-car Tesla sudden acceleration petition",
+          "summary": "NHTSA denied defect petition DP23002, which sought a recall of roughly 2.2 million Model S, 3, X and Y vehicles from 2013 through 2023 over sudden unintended acceleration, with the Federal Register notice appearing Dec 9. The petitioner's theory was an electronics fault involving intermittent high current demand on the 12-volt system; the agency found \"no basis to correlate the petitioner's hypothesis with reports of sudden unintended acceleration\" and pointed to pedal misapplication as the likelier explanation. It closes this proceeding without ending broader oversight of Tesla.",
+          "sources": [
+            { "label": "S&P Global AutoTechInsight", "url": "https://autotechinsight.spglobal.com/news/5287336/nhtsa-rejects-petition-seeking-recall-of-226-million-tesla-vehicles" },
+            { "label": "Drive Tesla", "url": "https://driveteslacanada.ca/news/nhtsa-denies-tesla-unintended-acceleration-electronics-petition" }
+          ]
+        },
+        {
+          "headline": "Porsche formalizes a multi-powertrain hedge through 2035",
+          "summary": "Porsche's \"Sportwagenschmiede '35\" strategy, detailed again on Dec 10, commits the brand to a deliberate mix of combustion, hybrid and electric powertrains rather than a hard EV cutover. Reporting puts its 2030 range at roughly two combustion or plug-in hybrid models for every full EV, with senior executives confirming V6, V8 and PHEV SUV development continuing well into the 2030s and a new B-segment SUV from 2028 offered with ICE or PHEV. It is closer to BMW's \"power of choice\" platform philosophy than to the single-architecture bet Porsche was making three years ago.",
+          "sources": [
+            { "label": "The Korea Times", "url": "https://www.koreatimes.co.kr/business/companies/20261210/porsche-extends-sporting-dna-into-electric-era-with-cayenne-electric" },
+            { "label": "carsales", "url": "https://www.carsales.com.au/editorial/details/porsche-readying-three-new-petrol-suvs-as-ev-alternatives-152127/" }
+          ]
+        },
+        {
+          "headline": "Battery pack prices went up this year, only the second rise on record",
+          "summary": "BloombergNEF's 2026 survey puts the average lithium-ion pack at $117/kWh, up 5% in real terms — the first increase since the 2022 metals spike and only the second since the series began in 2010. The regional split is the interesting part for anyone sourcing cells: North American packs rose 16% to $145/kWh while European packs fell 4% to $130/kWh, and stationary storage racks jumped 23% to $89/kWh on booming grid demand. BNEF expects pack prices to resume falling in 2027 as material costs ease and LFP share keeps growing.",
+          "sources": [
+            { "label": "Bloomberg", "url": "https://www.bloomberg.com/news/articles/2026-12-01/battery-prices-post-rare-annual-rise-as-storage-demand-booms" },
+            { "label": "Charged EVs", "url": "https://chargedevs.com/newswire/bnef-survey-finds-battery-pack-prices-rose-5-in-2026-to-117-kwh/" }
+          ]
+        }
+      ]
+    }
+  ],
+  "engineersCorner": {
+    "headline": "One operator, thirty-plus aircraft",
+    "body": "Lockheed's demonstration put a swarm of more than 30 small UAS under a single operator, with defensive swarms cued automatically by a counter-drone system. The number that decides whether drone mass is actually fieldable is not unit cost, it is the operator-to-aircraft ratio — and a 1:30 ratio with machine-cued engagement is a different staffing model from the 1:1 or 2:1 that most fielded systems still assume. For contrast on the other end of the week's engineering spectrum: Blue Origin's BE-7 held a 72-minute qualification burn at better than 460 seconds vacuum Isp, and Ferrari spent a season roughly 40 bhp down on a power unit it chose to develop second."
+  },
+  "footnote": "Compiled from public reporting over roughly Dec 10–12, 2026. Direct article fetching was blocked by this session's network policy, so items are summarized from search-result reporting cross-checked across outlets; verify specific figures against the primary source before citing."
+}
