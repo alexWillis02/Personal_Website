@@ -1,0 +1,296 @@
+{
+  "date": "2026-12-13",
+  "title": "Daily Briefing — Sunday, December 13",
+  "coverage": "Covering roughly Thursday evening through Sunday morning (Dec 10-13), Mountain time, with the window stretched to about 72 hours where a quiet weekend left a section thin. Research note: this session's network policy blocked direct article fetches (nytimes.com, tomshardware.com, keeptrack.space and others fail to resolve), so items are built from search-result reporting cross-checked across outlets rather than read in full. Where outlets disagree on a date or figure, the briefing says so.",
+  "top": [
+    {
+      "headline": "Anthropic joins the Nasdaq-100 as CoreWeave gets thrown out",
+      "summary": "Nasdaq's annual reconstitution, announced Dec 11 and effective before the open on Dec 21, adds Anthropic, General Motors, Hilton, Kimberly-Clark and Medline while dropping CoreWeave about six months after it joined. CoreWeave is down roughly 63 percent since its June entry and fell out of the top 125 by market value, so within one index the market just swapped an AI infrastructure landlord for an AI model developer."
+    },
+    {
+      "headline": "SpaceX static-fires Booster 23, putting Starship Flight 16 as early as Dec 16",
+      "summary": "Super Heavy Booster 23 completed a full-duration static fire at Starbase Pad 2, pairing with Ship 43, which ran its own six-engine full-duration fire on Dec 6. If Flight 16 goes on Dec 16 it would be 33 days after Flight 15, the fastest turnaround in the program's history."
+    },
+    {
+      "headline": "The FIA signs off on Formula 1's 2030 V8",
+      "summary": "The World Motor Sport Council approved the framework for a 2.1-litre turbocharged V8 on sustainable fuel with a 150 kg minimum power-unit mass and roughly 100 kW of base electrical output plus a 100 kW overtake boost. That is a deliberate retreat from the current near-50/50 hybrid split, aimed at cutting cost and lowering the barrier for new manufacturers."
+    }
+  ],
+  "sections": [
+    {
+      "name": "AI",
+      "items": [
+        {
+          "headline": "Anthropic enters the Nasdaq-100, CoreWeave exits",
+          "summary": "Nasdaq confirmed on Dec 11 that CoreWeave leaves the index before the Dec 21 open, with Friday Dec 18 the last trading day on the old list. CoreWeave joined in June 2026 at $111.29 and closed Dec 11 at $40.75; reported market value at the ranking date ranges from about $19 billion to $26.7 billion depending on which cutoff a source uses. More than 200 products tracking over $800 billion in assets follow the index, so the funds holding it have to sell.",
+          "sources": [
+            {
+              "label": "24/7 Wall St.",
+              "url": "https://247wallst.com/investing/2026/12/12/coreweave-stock-gets-kicked-out-of-the-nasdaq-100-just-six-months-after-joining/"
+            },
+            {
+              "label": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/coreweave-stock-gets-kicked-nasdaq-142240421.html"
+            }
+          ]
+        },
+        {
+          "headline": "GPT-6.3 Astra's Persistent Mode will grind on one problem for 24 hours",
+          "summary": "Follow-up reporting on Friday's launch fills in the numbers: OpenAI claims 67.3 percent on Terminal-Bench 4.1 at $4.40 per task, ahead of Claude Fable 5.2 at 65.8 and Gemini 4 Neon at 61.2, all OpenAI-published rather than independent. The new Persistent Mode in Codex and the Responses API will keep a single task running up to 24 hours, and on math research problems OpenAI reports 78.5 percent versus 67.3 at max effort. On its general index, though, persistent mode scored one point lower than max effort for three times the cost, which is the real lesson about letting an agent run long.",
+          "sources": [
+            {
+              "label": "MarkTechPost",
+              "url": "https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/"
+            },
+            {
+              "label": "Wccftech",
+              "url": "https://wccftech.com/gpt-6-3-astra-is-tipped-to-land-today-with-a-new-persistent-mode-that-keeps-codex-agents-working-until-the-job-is-done-as-openai-turns-to-china-for-its-consumer-device/"
+            }
+          ]
+        },
+        {
+          "headline": "Gemini passes 70 connected apps and lines up Apple Health",
+          "summary": "Google added seven integrations on Dec 10 (any.do, Read AI, GoDaddy, Hublocal, Realtor.com, Calm and Cost Plus Drugs) and said Apple Health data is coming to the Gemini app and Search for fitness insights. No date, no regions and no detail on data handling have been given for the Health piece. The interesting part is the direction of travel: Google pulling first-party health data off a competitor's platform into its assistant.",
+          "sources": [
+            {
+              "label": "Google blog",
+              "url": "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/"
+            },
+            {
+              "label": "Android Authority",
+              "url": "https://www.androidauthority.com/gemini-connected-apps-december-rollout-3745334/"
+            }
+          ]
+        },
+        {
+          "headline": "UK regulator moves against Meta over rival AI agents on WhatsApp",
+          "summary": "The CMA opened a Chapter II abuse-of-dominance investigation on Dec 9 after Meta launched its own Muse agent in the UK with direct WhatsApp access while reversing access for competing agents. The authority says it is minded to impose interim measures to keep rivals available while the case runs, which would be an unusually fast intervention. Meta says there is no reason to intervene because users can reach AI tools other ways; the European Commission ordered similar restoration of third-party access across the EEA in June.",
+          "sources": [
+            {
+              "label": "Euronews",
+              "url": "https://www.euronews.com/2026/12/09/uk-launches-investigation-into-metas-ai-dominance-on-whatsapp"
+            },
+            {
+              "label": "ITV News",
+              "url": "https://www.itv.com/news/2026-12-09/competition-watchdog-investigates-meta-over-rival-ai-access-to-whatsapp"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Space",
+      "items": [
+        {
+          "headline": "Booster 23 lights up, Flight 16 targets the program's fastest turnaround",
+          "summary": "SpaceX ran a full-duration static fire of Super Heavy Booster 23 at Starbase Pad 2; sources split on whether the burn was Dec 11 or Dec 12, with one tracker calling it a 15-second test. Paired with Ship 43, which did its own six-engine full-duration fire at Massey's on Dec 6, the stack is targeting launch no earlier than Dec 16 per FAA airspace notices, though one tracker reads the window as Dec 16-22. Flight 15 flew Nov 13, so a Dec 16 liftoff would be a 33-day turnaround.",
+          "sources": [
+            {
+              "label": "Starlust",
+              "url": "https://starlust.org/watch-spacex-completes-full-duration-static-fire-test-of-starships-booster-for-flight-16/"
+            },
+            {
+              "label": "Starlust (Flight 16 timing)",
+              "url": "https://starlust.org/starship-flight-16-mega-rocket-could-launch-again-on-december-16-just-33-days-from-flight-15/"
+            }
+          ]
+        },
+        {
+          "headline": "USSF-321 flies from Vandenberg today",
+          "summary": "A Falcon 9 is set to lift the classified USSF-321 mission from SLC-4E between 4:11 and 8:11 p.m. PST Sunday, with a backup window Monday at 4:02 p.m. PST. It is described as the fourth in a classified Space Force TH-series going to polar orbit, thought to support space-based sensing and targeting. The booster recovers downrange on Of Course I Still Love You in the Pacific, and residents should expect sonic booms.",
+          "sources": [
+            {
+              "label": "KEYT",
+              "url": "https://keyt.com/vandenberg-space-base/2026/12/11/ussf-321-mission-set-to-launch-from-vandenberg-space-force-base-sunday/"
+            },
+            {
+              "label": "SpaceX",
+              "url": "https://www.spacex.com/launches/ussf321"
+            }
+          ]
+        },
+        {
+          "headline": "Voyager 1 is talking again after a 24-day silence",
+          "summary": "NASA said on Dec 10 that engineering telemetry resumed Dec 8 after the team reset the flight data subsystem, the computer that packages data for downlink, and corrected settings that had gone wrong. Engineers worked from documentation of the 1981 and 2023 interruptions to do it. Science data is still held while they confirm spacecraft health, and the next step is commanding a full FDS memory readout to find the root cause, with each round trip taking about 48 hours.",
+          "sources": [
+            {
+              "label": "NASA",
+              "url": "https://science.nasa.gov/blogs/voyager/2026/12/10/nasas-voyager-1-sending-data-to-earth-again/"
+            },
+            {
+              "label": "Space.com",
+              "url": "https://www.space.com/space-exploration/missions/voyager-1-interstellar-spacecraft-finds-its-voice-again-as-nasa-restores-communications"
+            }
+          ]
+        },
+        {
+          "headline": "Umbra starts selling whole radar-satellite programs to foreign governments",
+          "summary": "Umbra has opened a line selling turnkey synthetic-aperture radar constellations to nations that would rather buy a space program than build one, after what the company describes as repeated overseas requests. It is a notable shift for US commercial remote sensing, which is normally sold as imagery rather than as hardware and ground segment. Treat this one as lightly sourced: the reporting is mostly aggregator-grade, no specific export licence or approval surfaced, and Umbra announced a similar Mission Solutions line back in 2024.",
+          "sources": [
+            {
+              "label": "Archyde",
+              "url": "https://www.archyde.com/umbra-sells-turnkey-space-radar-systems-to-foreign-nations/"
+            },
+            {
+              "label": "Breaking Defense (background)",
+              "url": "https://breakingdefense.com/2026/11/umbra-iceye-tout-higher-resolution-radar-imaging-with-new-satellites/"
+            }
+          ]
+        },
+        {
+          "headline": "New Glenn's return to flight slips to January 2027",
+          "summary": "Blue Origin has pushed New Glenn's next launch to January after the May pad explosion at Launch Complex 36, with the first flight expected to carry Blue Ring. To avoid waiting on a new transporter-erector, the company will lift the rocket vertical with a crane instead. That matters for Artemis: NASA is counting on New Glenn for the Blue Moon Mark 1 and Mark 2 landers, with Mark 1 nominally targeted for Q1 2027.",
+          "sources": [
+            {
+              "label": "Ars Technica via Yahoo",
+              "url": "https://finance.yahoo.com/technology/articles/blue-origin-rebuilt-rocket-pad-100502691.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tech, drones & defense",
+      "items": [
+        {
+          "headline": "Congress weighs handing counter-drone authority to private security",
+          "summary": "A reauthorization push would widen counter-UAS authority beyond the federal agencies that hold it today, with industry groups asking that certified private security personnel at critical infrastructure sites, public airport authorities and the National Guard all be covered. Right now only DoD, DHS and DOJ can interfere with, seize or destroy a drone they judge a credible threat under 10 USC 130i and 6 USC 124n. The FAA's separate Section 2209 rulemaking lets fixed-site operators petition for airspace restrictions but explicitly grants no mitigation authority, which is the gap this bill is aimed at.",
+          "sources": [
+            {
+              "label": "DroneLife",
+              "url": "https://dronelife.com/2026/12/11/congress-counter-drone-authority-critical-infrastructure/"
+            },
+            {
+              "label": "House Transportation & Infrastructure",
+              "url": "https://transportation.house.gov/news/documentsingle.aspx?DocumentID=409042"
+            }
+          ]
+        },
+        {
+          "headline": "FAA says it has cleared over 1,000 joint counterdrone deployments",
+          "summary": "FAA official Liam McKenna said the agency has approved more than 1,000 coordinated counterdrone efforts with the Pentagon and DHS, against a reported baseline of more than 1,000 drone incursions a month along the US-Mexico border alone. In parallel the FAA moved the central Miami G20 drone ban to start 9 a.m. Saturday and added a 32-nautical-mile ring, with the Secret Service saying it can locate pilots and bring down drones it cannot otherwise reach. The operational problem is no longer detection so much as the legal authority to act on it.",
+          "sources": [
+            {
+              "label": "Reuters via The Watch",
+              "url": "https://thewatch-journal.com/2026/12/11/u-s-vows-to-speed-up-deployment-of-counterdrone-systems/"
+            },
+            {
+              "label": "DroneXL",
+              "url": "https://dronexl.co/2026/12/12/secret-service-g20-drone-detection-mitigation-miami-tfr-changes/"
+            }
+          ]
+        },
+        {
+          "headline": "An AI interceptor takes a jet-powered Geran-5 head-on",
+          "summary": "Ukraine's Ministry of Defense says an AI-guided interceptor from American-Ukrainian firm Perennial Autonomy destroyed a jet-powered Geran-5 in a frontal engagement, which it calls a first against that target. The interceptor detects and tracks the target, predicts the meeting point, builds a convergence trajectory and handles terminal guidance autonomously in the last seconds. The Geran-5 is credited with roughly 600 km/h, and outlets differ (one cites about 560 km/h), so treat the speed as approximate; everything here traces back to the Ukrainian MoD with no independent confirmation.",
+          "sources": [
+            {
+              "label": "Kyiv Post",
+              "url": "https://www.kyivpost.com/post/92393"
+            },
+            {
+              "label": "Unmanned Airspace",
+              "url": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/first-successful-head-on-interception-of-a-geran-5-drone-by-ai-powered-perennial-c-uas-interceptor/"
+            },
+            {
+              "label": "Ukrinform",
+              "url": "https://www.ukrinform.net/rubric-ato/4192989-aipowered-interceptor-drone-downs-russian-geran5-for-first-time-in-headon-interception-in-ukraine.html"
+            }
+          ]
+        },
+        {
+          "headline": "The UAE, not the FAA, is clearing the way for air taxis",
+          "summary": "Archer said on Dec 10 that the UAE's GCAA issued it a Design Organization Approval on Dec 1, the first granted to an eVTOL manufacturer, and an Abu Dhabi operator picked up its own key approval on Dec 11. The GCAA is routing Archer through a restricted type certificate, which only requires showing Midnight meets airworthiness requirements for its specific intended use, so limited commercial service can start while full certification continues. No eVTOL holds an FAA type certificate; Joby has finished three of five FAA stages, Archer closed phase three of four in April, and Dubai is now aiming at Q2 2027.",
+          "sources": [
+            {
+              "label": "FlightGlobal",
+              "url": "https://www.flightglobal.com/business-general-aviation/2026/12/your-ride-is-on-the-way-uae-readies-for-evtol-operations/"
+            },
+            {
+              "label": "The National",
+              "url": "https://www.thenationalnews.com/news/uae/2026/12/11/abu-dhabi-air-taxis-prepare-for-lift-off-as-operator-wins-key-regulatory-approval/"
+            }
+          ]
+        },
+        {
+          "headline": "Strong foundry numbers, weak chip stocks",
+          "summary": "TSMC reported November revenue up 63.5 percent year over year and Broadcom posted 245 percent growth in AI chip sales, yet Micron, Marvell, Intel and SanDisk all fell in Thursday pre-market trading. TSMC also added $100 billion to its Arizona commitment and broke ground on its fifth fab there. The split tells you where the money is going: leading-edge logic and custom AI accelerators, not memory or general-purpose silicon.",
+          "sources": [
+            {
+              "label": "TipRanks",
+              "url": "https://www.tipranks.com/news/why-micron-marvell-intel-and-sandisk-stocks-are-falling-despite-strong-tsmc-and-broadcom-results"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Automotive & motorsport",
+      "items": [
+        {
+          "headline": "F1's 2030 engine is a 2.1-litre turbo V8",
+          "summary": "The WMSC approved the framework in Shanghai on Dec 10 after unanimous team backing on Nov 16 and manufacturer backing on Nov 18: a 2.1-litre turbocharged V8 on advanced sustainable fuel, 150 kg minimum power-unit mass, about 100 kW of electrical output plus a 100 kW overtake mode. Detailed engine regulations go to the WMSC in June 2027, chassis rules close out by the end of 2027, dyno testing starts October 2027 and current powertrain development winds down in summer 2028. A proposal to cap manufacturers at their works team plus one customer is still being negotiated and would squeeze Mercedes HPP.",
+          "sources": [
+            {
+              "label": "Autosport",
+              "url": "https://www.autosport.com/f1/news/wmsc-approves-f1-return-to-v8-in-2030/10881992/"
+            },
+            {
+              "label": "Crash.net",
+              "url": "https://www.crash.net/f1/news/1112309/1/f1s-v8-return-2030-confirmed-key-framework-details-emerge"
+            }
+          ]
+        },
+        {
+          "headline": "McLaren's Right of Review fails and third place stays gone",
+          "summary": "Stewards heard McLaren's petition over Lando Norris's Abu Dhabi five-second penalty on Dec 11 and rejected it, finding the team's 360-degree onboard footage relevant and new but neither significant nor previously unavailable, since it had been accessible to stewards and the team at the time. A review needs all four tests met to be admissible, and the stewards said the petition failed to reach the high threshold. McLaren finishes 2026 fourth in the constructors' standings behind Red Bull, worth a reported $10 million in prize fund alone.",
+          "sources": [
+            {
+              "label": "Formula1.com",
+              "url": "https://www.formula1.com/en/latest/article/verdict-delivered-in-mclarens-abu-dhabi-gp-right-of-review-appeal.6r0ThGGpqTxJRqON9i8biD"
+            },
+            {
+              "label": "Motorsport Week",
+              "url": "https://www.motorsportweek.com/2026/12/12/mclaren-responds-to-fia-rejection-of-f1-right-to-review/"
+            }
+          ]
+        },
+        {
+          "headline": "Ben Sulayem wants a Chinese constructor on the grid",
+          "summary": "Speaking in Shanghai, the FIA president told Chinese outlet The Paper that talks are underway with interested parties about a Chinese Formula 1 team, arguing the sport already has the Grand Prix and the driver. The context is BYD supplying more than 50 vehicles as official partner for the FIA's Shanghai general assemblies and awards. BYD has previously said it is not aware of any plans to enter F1, so this remains an FIA ambition rather than a manufacturer commitment.",
+          "sources": [
+            {
+              "label": "CarNewsChina",
+              "url": "https://carnewschina.com/2026/12/12/fia-president-in-shanghai-we-have-the-grand-prix-we-have-the-driver-now-we-need-a-chinese-team"
+            }
+          ]
+        },
+        {
+          "headline": "GMC Sierra 1500 takes MotorTrend's 2027 Truck of the Year",
+          "summary": "Announced Dec 10, it is GMC's first win in the category, on the strength of two new V8 engines and a cabin built around GM's Super Cruise. Picking a pair of fresh V8s in a Truck of the Year cycle is its own commentary on where full-size pickup buyers actually are. GM also joins the Nasdaq-100 on Dec 21 in the same reconstitution that dropped CoreWeave.",
+          "sources": [
+            {
+              "label": "GlobeNewswire",
+              "url": "https://globenewswire.com/news-release/2026/12/10/3419543/0/en/motortrend-s-ed-loh-reveals-the-2027-truck-of-the-year.html"
+            }
+          ]
+        },
+        {
+          "headline": "Ford recalls 56,000-plus vehicles over connecting rods that can break",
+          "summary": "The defect appeared in NHTSA's Dec 7-11 recall roundup alongside actions from Lucid and Lincoln. A connecting rod failure is about as bad as an engine recall gets, since a rod letting go typically takes the block with it and can dump oil onto a hot exhaust. Ford has not published a root cause in the reporting available here.",
+          "sources": [
+            {
+              "label": "Vehicle Service Pros",
+              "url": "https://vehicleservicepros.com/industry-news/service-repair/article/55424569/national-highway-traffic-safety-administration-nhtsa-nhtsa-recalls-dec-711-2026-ford-lucid-lincoln"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "engineersCorner": {
+    "headline": "Head-on geometry beats raw speed",
+    "body": "The reason Ukraine's AI interceptor can kill a roughly 600 km/h Geran-5 is not that it is faster. In a tail-chase the interceptor must exceed the target's speed to ever close the gap, which is why subsonic interceptors lose to jet-powered Shaheds. Head-on, closing velocity is the sum of both speeds, so a 200 km/h interceptor meeting a 600 km/h target closes at 800 km/h and only has to be in the right place at the right instant. That moves the entire engineering problem out of propulsion and into prediction: detect, estimate the target's track, solve for the convergence point, and hold terminal guidance through the last fraction of a second, when at 800 km/h you cover about 222 metres every second."
+  },
+  "footnote": "Compiled from public reporting over roughly the preceding 72 hours. Direct article fetches were blocked by this session's network policy, so items were cross-checked across search-result reporting rather than read in full; figures flagged as varying between sources should be verified before quoting."
+}
