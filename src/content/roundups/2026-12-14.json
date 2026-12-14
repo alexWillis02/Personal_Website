@@ -1,0 +1,183 @@
+{
+  "date": "2026-12-14",
+  "title": "Daily Briefing — Monday, December 14",
+  "coverage": "Covering roughly Saturday evening through Monday morning (Dec 12-14), Mountain time, with the window stretched toward 72 hours in the automotive section where a quiet weekend left it thin. Research note: this session's network policy again blocked direct article fetches (nytimes.com, spaceflightnow.com and others fail to resolve), so items are assembled from search-result reporting cross-checked across outlets rather than read in full. Where outlets disagree on a date or figure, the briefing says so.",
+  "top": [
+    {
+      "headline": "OpenAI's claimed abc and Riemann proofs survive an outside machine check",
+      "summary": "OpenAI posted twelve AI-generated manuscripts on Dec 12, including an 82-page abc conjecture paper and a 145-page extended Riemann hypothesis paper, and MIT's Andrew Sutherland independently rebuilt the accompanying Lean proofs without errors. The check validates that the formal code compiles, not that the Lean statements say what the prose claims, and no paper has been peer reviewed."
+    },
+    {
+      "headline": "Israel moves to buy a million attack drones in three years",
+      "summary": "Calcalist reported that the IDF is preparing a procurement plan for roughly one million attack drones over three years under its Hoshen 2026-30 modernization program, run by a new Unmanned Systems and AI branch. A senior officer said the buy would come at the cost of more expensive guided munitions, which is the clearest statement yet that attritable mass is displacing precision inventory."
+    },
+    {
+      "headline": "Joby flies Dubai's first airport-to-Marina air taxi route",
+      "summary": "Joby operated the first piloted operational test flight between the vertiports at Dubai International and Dubai Marina on Monday, covering about 32 km in roughly 10 minutes. The run exercised both vertiports, the charging systems and the handoffs between pilots, ground crews and air traffic control, with passenger trials said to begin early next year."
+    }
+  ],
+  "sections": [
+    {
+      "name": "AI",
+      "items": [
+        {
+          "headline": "Twelve AI-written math manuscripts, and a Lean check that mostly passes",
+          "summary": "OpenAI added twelve manuscripts from an unreleased internal model to its public math repository on Dec 12, claiming proofs of the abc conjecture, Schanuel's conjecture and an extended Riemann hypothesis. MIT's Andrew Sutherland re-ran the machine-readable Lean proofs and reported that the Riemann family passed every test and three of four abc challenges passed cleanly; the fourth failed OpenAI's own comparator tool because an auxiliary proof term differed between files, which he characterized as a bookkeeping discrepancy rather than a mathematical one. Reaction is split on readability rather than validity, with one mathematician calling the Riemann paper a psychedelic dream conjured up by a superhuman AI that bears little resemblance to recognisable human mathematics.",
+          "sources": [
+            { "label": "The Decoder", "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/" },
+            { "label": "Notebookcheck", "url": "https://www.notebookcheck.net/OpenAI-claims-an-AI-proof-of-the-abc-conjecture-What-is-verified.1476883.0.html" },
+            { "label": "Implicator.ai", "url": "https://www.implicator.ai/openai-releases-twelve-manuscripts-claiming-solutions-long/" }
+          ]
+        },
+        {
+          "headline": "DeepSeek ships a V4.1-Flash build aimed at long-horizon agents",
+          "summary": "DeepSeek pushed a V4.1-Flash-1214 update to its API this weekend, positioned for multi-step agent work rather than chat. The V4.1-Flash line is a mixture-of-experts model whose published technical work leans on aggressive KV-cache compression, which is what makes long agent trajectories affordable to run; DeepSeek claims 90.6 on Terminal-Bench 2.1 and 74.2 percent on DeepSWE v1.1. Independent evaluations are less flattering on whole-task completion, with one benchmark finding a wide gap between local goal progress and tasks actually accepted as finished, and it is unclear whether open weights accompany this build.",
+          "sources": [
+            { "label": "Crypto Briefing", "url": "https://cryptobriefing.com/deepseek-v4-1-flash-1214-agent-update" },
+            { "label": "LavX News", "url": "https://news.lavx.hu/article/deepseek-v4-1-flash-1214-lands-amid-new-u-s-bills-targeting-open-models" },
+            { "label": "DataCamp", "url": "https://www.datacamp.com/blog/deepseek-v4-1-flash" }
+          ]
+        },
+        {
+          "headline": "Washington circles open-weight models from several directions at once",
+          "summary": "Reporting places the introduction of Senator Josh Hawley's AI National Security and Export Control Act on Dec 14; it would classify proprietary model weights as controlled technical data under the Export Administration Regulations, target frontier models trained above 10^26 FLOPs, and require cloud providers to screen customers. It lands alongside the TRACE Act, which would make Hugging Face and GitHub verify identities for uploads and downloads of certain models, and the Open-Source AI Leadership Act, which takes the opposite tack of promoting US open models rather than restricting foreign ones. Treat the Hawley details as single-source for now: the bill text and cosponsors were not yet visible on congress.gov at the time of writing.",
+          "sources": [
+            { "label": "Dealroom", "url": "https://dealroom.co/news/181090-trace-act-would-require-id-checks-to-download-chinese-ai-models/" },
+            { "label": "SCMP", "url": "https://www.scmp.com/news/us/economy-trade-business/article/3366035/congress-advances-new-bill-give-us-edge-open-source-ai-race-china" }
+          ]
+        },
+        {
+          "headline": "Nvidia starts renting accelerators instead of selling them",
+          "summary": "Reuters analysis published Dec 11 digs into Jensen Huang's statement that Nvidia will retain ownership of the systems it supplies to regional cloud providers abroad, converting hardware sales into recurring rental revenue. The stated motive is control, making diverted chips easier to trace, but the financial consequence is that Nvidia keeps depreciating silicon on its own balance sheet rather than shipping that risk to customers. For anyone modeling AI capex, it moves accelerators closer to leased capital equipment than to purchased parts.",
+          "sources": [
+            { "label": "Reuters via U.S. News", "url": "https://money.usnews.com/investing/news/articles/2026-12-11/analysis-nvidia-trades-chip-sales-for-rentals-taking-on-risks-of-aging-hardware" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Space",
+      "items": [
+        {
+          "headline": "USSF-321 flies, adding a fourth batch to the Space Force's airborne-target tracker",
+          "summary": "A Falcon 9 lifted off from Vandenberg's SLC-4E at 6:10 p.m. Pacific on Sunday, Dec 13, on the fourth mission supporting the Space-Based Airborne Moving Target Indicator program, with booster B1103 recovered downrange on a droneship. SB-AMTI is the interesting part: moving target indication from orbit means detecting aircraft-sized returns against a cluttered, rotating Earth background, a radar-processing problem historically handed to aircraft like JSTARS. The payload is classified, so orbital insertion has not been publicly confirmed.",
+          "sources": [
+            { "label": "Spaceflight Now", "url": "https://spaceflightnow.com/2026/12/14/live-coverage-spacex-to-launch-satellites-for-the-space-force-to-aid-tracking-airborne-targets/" },
+            { "label": "Orbital Wire", "url": "https://orbital-wire.com/launch-mission-tracking/spacex-ussf-321-th-4-vandenberg-launch/" }
+          ]
+        },
+        {
+          "headline": "Kazakhstan signs the Artemis Accords, capping a record year at 79 signatories",
+          "summary": "Kazakhstan became the 79th Artemis Accords signatory on Dec 13, signing on the sidelines of the G20 in Miami Beach and closing out a year in which 20 countries joined, the most in a single year since the accords opened in 2020. Kazakhstan matters more than a typical signature because Baikonur sits on its territory, so the country is simultaneously Russia's launch landlord and a US lunar-norms partner.",
+          "sources": [
+            { "label": "NASA", "url": "https://nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year" },
+            { "label": "SpaceNews", "url": "https://spacenews.com/kazakhstan-signs-the-artemis-accords" }
+          ]
+        },
+        {
+          "headline": "NASA adds a solid kick stage to get Orion into low lunar orbit",
+          "summary": "NASA said on Dec 12 it is working with Northrop Grumman on a kick stage derived from the CASTOR 30B solid motor to place Orion in low lunar orbit, supporting a crewed surface return targeted for 2028. The architectural tell is that SLS and Orion's own service module cannot comfortably reach and leave low lunar orbit, which is why Artemis has lived at the high, elliptical near-rectilinear halo orbit; bolting on a solid stage buys delta-v without waiting on a new cryogenic upper stage.",
+          "sources": [
+            { "label": "Universe Space Tech", "url": "https://universemagazine.com/en/nasa-prepares-additional-kick-stage-for-artemis" }
+          ]
+        },
+        {
+          "headline": "Long March 12 flies from Hainan's commercial pad",
+          "summary": "A Long March 12 lifted off from the Hainan International Commercial Launch Center at Wenchang on Dec 14, with the Philippine Space Agency publishing the debris drop zone about 25 nautical miles off Puerto Princesa, Palawan. Hainan's commercial complex is China's attempt to decouple commercial cadence from its military-run inland sites, and the routine foreign-government debris notices are a reminder that expendable boosters still rain hardware into other countries' waters.",
+          "sources": [
+            { "label": "AvGeek Philippines", "url": "https://avgeek.ph/philsa-confirms-chinas-long-march-12-rocket-launch-with-debris-drop-zone-near-palawan-and-tubbataha-reefs/" }
+          ]
+        },
+        {
+          "headline": "Starship Flight 16 still sits at no earlier than Dec 16, awaiting the FAA",
+          "summary": "Booster 23 and Ship 43 finished their static fire campaign on Dec 11, and FAA hazard notices cover daily windows from Dec 16 through Dec 22, but SpaceX has issued no formal launch announcement and trackers disagree, with one listing Dec 20. If it goes on the 16th it would be 33 days after Flight 15, the fastest turnaround in the program.",
+          "sources": [
+            { "label": "New Space Economy", "url": "https://newspaceeconomy.ca/2026/12/09/boca-chica-launch-december-16-22-aviation-hazard-periods/" },
+            { "label": "Starlust", "url": "https://starlust.org/starship-flight-16-mega-rocket-could-launch-again-on-december-16-just-33-days-from-flight-15/" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tech, drones & defense",
+      "items": [
+        {
+          "headline": "Joby connects Dubai's first two vertiports with a piloted air taxi flight",
+          "summary": "Joby flew the first operational test between the skyports at Dubai International (VDX) and Dubai Marina (VMR) on Monday, about 32 km in roughly 10 minutes, coordinated with the GCAA, Dubai Civil Aviation Authority and Dubai Air Navigation Services. The test was as much about ground infrastructure as the aircraft, exercising charging systems and the pilot, ground-ops and ATC handoffs across what the authority calls the first certified route between two dedicated eVTOL vertiports. Two more vertiports are planned in a four-site network; the RTA now points to passenger trials early next year and service in the first half of 2027.",
+          "sources": [
+            { "label": "Joby Aviation", "url": "https://ir.jobyaviation.com/news-events/press-releases/detail/198/joby-brings-dubais-air-taxi-network-to-life-with-first-flights-between-dubai-international-airport-and-marina-vertiports" },
+            { "label": "Gulf News", "url": "https://gulfnews.com/business/aviation/dubai-to-launch-air-taxi-services-with-at-least-three-vertiports-in-2027-rta-1.500782948" },
+            { "label": "Arabian Business", "url": "https://www.arabianbusiness.com/business/transport/dubais-flying-taxis-inch-closer-to-lift-off-after-test-flight-between-airport-and-dubai-marina" }
+          ]
+        },
+        {
+          "headline": "The IDF plans a million attack drones, and fewer missiles to pay for them",
+          "summary": "Calcalist reported that the IDF is formulating a plan to acquire roughly one million attack drones over three years, mostly Israeli-built and including one-way loitering munitions, managed by a new Unmanned Systems and AI branch with separate robotics and AI divisions. The explicit trade-off, per a senior officer quoted in the report, is reduced procurement of more expensive munitions. Neither the IDF nor the report has been officially confirmed, so the figure is best read as a planning target rather than a contract.",
+          "sources": [
+            { "label": "Calcalist", "url": "https://www.calcalistech.com/ctechnews/article/jqyg11bu5" },
+            { "label": "JNS", "url": "https://www.jns.org/news/israel-news/israel-plans-production-of-a-million-attack-drones" }
+          ]
+        },
+        {
+          "headline": "One operator, 30-plus drones, five missions: Lockheed's Lion swarm demo",
+          "summary": "Lockheed Martin's Lion Swarm Autonomy coordinated more than 30 mixed quadcopter and fixed-wing drones from several vendors, including Swarmer and Orqa, across five missions at Grand Sky in North Dakota under Pentagon's Project Agincourt, with a single operator and human strike approval retained. The run progressed from the operator hand-flying a few aircraft to the swarm allocating targets and flying attack and defense missions largely on its own, forming a defensive swarm when cued by Lockheed's Sanctum counter-drone system. Lockheed reports sensor-to-system targeting latency under one second and claims the swarm degrades gracefully under GPS and radio jamming; none of the performance data is independently verified.",
+          "sources": [
+            { "label": "The Defense Post", "url": "https://thedefensepost.com/2026/12/13/lockheed-ai-lets-one-operator-run-swarm-of-30-plus-drones/" },
+            { "label": "Lockheed Martin", "url": "https://www.lockheedmartin.com/en-us/news/features/2026/collaborative-swarm-autonomy-demo.html" },
+            { "label": "New Atlas", "url": "https://newatlas.com/military/lockheed-martin-drone-swarm-control-voice" }
+          ]
+        },
+        {
+          "headline": "Chip stocks rebound into Monday as TSMC is said to raise mature-node prices",
+          "summary": "Asian semiconductor names opened higher on Dec 14 after Friday's US rebound, with SK Hynix up about 4.6 percent and Samsung up 1.7 percent, following a roughly 4.2 percent jump in the Philadelphia Semiconductor Index on Dec 11. Separately, a Taiwanese report says TSMC plans to lift mature-node wafer prices about 10 percent next quarter as supply tightens, which TSMC has not confirmed. Mature nodes are the unglamorous 28 nm and above processes that power management, sensors and automotive microcontrollers depend on, so a 10 percent wafer increase there propagates into bills of materials far outside AI.",
+          "sources": [
+            { "label": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-reportedly-plans-10-price-081942929.html" },
+            { "label": "MLQ.ai", "url": "https://mlq.ai/news/tsmc-plans-10-mature-node-wafer-price-hike-next-quarter-as-supply-tightens-report-says" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Automotive & motorsport",
+      "items": [
+        {
+          "headline": "Fred Vasseur resigns as Ferrari team principal, effective immediately",
+          "summary": "Ferrari announced on Dec 14 that Vasseur has stepped down for personal reasons with immediate effect, four years after arriving from Sauber. CEO Benedetto Vigna takes interim charge of all team activities while Ferrari considers internal and external candidates, and says a permanent appointment will come before the 2027 season opens. The timing is awkward: 2027 brings new chassis rules and a five percent step up in combustion output, so the team changes leadership in the middle of its most consequential design cycle in years.",
+          "sources": [
+            { "label": "RaceFans", "url": "https://racefans.net/2026/12/14/vasseur-resigns-as-ferrari-team-principal" },
+            { "label": "RacingNews365", "url": "https://racingnews365.com/ferrari-announce-departure-of-f1-team-principal-fred-vasseur" }
+          ]
+        },
+        {
+          "headline": "Lamborghini says demand holds but tariffs are eating margin",
+          "summary": "In a Dec 13 interview, CEO Stephan Winkelmann said sales remain strong while tariffs have compressed margins, and laid out a second-half delivery wave covering the Temerario Spyder, Urus Performante and Revuelto Super Veloce. The Temerario Spyder, which debuted in November, is the brand's first retractable hard top, a notable packaging problem on a car built around a flat-plane-crank V8 hybrid. Winkelmann has separately confirmed a fourth model line, a plug-in hybrid 2+2 grand tourer with raised ride height, drawing on the Lanzador concept.",
+          "sources": [
+            { "label": "ABC News", "url": "https://abcnews.com/Business/lamborghini-ceo-company-sales-strong-tariffs-stalled-demand/story?id=138817052" },
+            { "label": "Robb Report", "url": "https://robbreport.com/motors/cars/lamborghinis-ceo-confirms-grand-tourer-model-1238875309/" }
+          ]
+        },
+        {
+          "headline": "Nissan puts $1.4 billion into three US plants, chasing tariff relief",
+          "summary": "Nissan said on Dec 11 it will invest about $1.4 billion across Smyrna and Decherd in Tennessee and Canton, Mississippi, split roughly $700 million to each cluster, to expand Rogue output and build next-generation SUVs, trucks and hybrids, adding around 1,500 jobs. The company ties the move to tariff exposure and an anticipated relief program, which is the pattern across the industry right now: Honda committed $3 billion to a new Ohio assembly plant in November, and Audi $4 billion to a Georgia site in October. Note that outlets differ on the headline figure, with one reporting $1.8 billion.",
+          "sources": [
+            { "label": "CNBC", "url": "https://www.cnbc.com/2026/12/11/nissan-us-manufacturing-investment.html" },
+            { "label": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/stocks/article/nissans-14-billion-bet-on-us-plants-will-fuel-our-momentum-americas-chief-says-182336322.html" }
+          ]
+        },
+        {
+          "headline": "Maserati abandons EV-only, pairing Nettuno combustion with Chinese electronics",
+          "summary": "Stellantis detailed a Maserati reset built around a performance hybrid V6 derived from the Nettuno engine on a Giorgio Evo architecture, plus a new Nettuno-family V8 for a bespoke 2028 model, with fully electric and range-extended versions limited to selected markets. The electric side leans on Chinese partners: JAC for EV development and manufacturing, Yinwang for intelligent vehicle components and Huawei's HIMA alliance for software, with China-market EVs sold under the Maextro badge. Stellantis targets roughly half the planned investment of the old FaSTLAne 2030 plan and about 20 percent lower production costs, against a brand that sold under 8,000 cars in 2025 and lost nearly 200 million euros.",
+          "sources": [
+            { "label": "Stellantis", "url": "https://www.stellantis.com/en/news/press-releases/2026/december/maserati-unveils-bespoke-strategic-plan-to-accelerate-product-renewal-and-global-growth" },
+            { "label": "Automotive World", "url": "https://www.automotiveworld.com/news/maserati-targets-75-luxury-coverage-with-e-segment-return/" }
+          ]
+        }
+      ]
+    }
+  ],
+  "engineersCorner": {
+    "headline": "A 10-minute air taxi hop is a 190 km/h average, including the vertical bits",
+    "body": "Joby's Dubai run covered about 32 km in roughly 10 minutes gate to gate, which works out to an average block speed near 190 km/h, or about 120 mph, with vertical takeoff, transition, cruise, transition and vertical landing all inside that figure. Since the hover phases contribute distance of essentially zero while burning the highest disc loading power of the whole flight, the cruise segment has to run well above that average to pay for them, which is exactly why these aircraft are designed around minimizing time in hover rather than maximizing hover efficiency."
+  },
+  "footnote": "Compiled from public reporting, cross-checked across outlets where sources disagreed. Direct article fetches were blocked by this session's network policy, so items rest on search-result reporting rather than full-text reads."
+}
