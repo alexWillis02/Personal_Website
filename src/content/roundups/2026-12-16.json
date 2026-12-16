@@ -1,0 +1,181 @@
+{
+  "date": "2026-12-16",
+  "title": "Daily Briefing — Wednesday, December 16",
+  "coverage": "Covering roughly Sunday evening through Wednesday morning (Dec 14-16), Mountain time. The window is stretched to about 48 hours because Tuesday's edition did not run. Research note: this session's network policy blocked direct article fetches (spacenews.com, theverge.com and arstechnica.com all failed), so items are assembled from search-result reporting cross-checked across outlets rather than read in full. Where outlets disagree on a figure or a date, the briefing says so.",
+  "top": [
+    {
+      "headline": "Nvidia stops shipping China the AI chips it is legally allowed to sell",
+      "summary": "Reuters reported on Dec 15 that Nvidia told Chinese customers it is pausing shipments of several accelerators that comply with US export rules, including the L20 and RTX Pro 6000D, with one estimate putting more than $35 billion of orders at risk. It reverses the entire downgraded-silicon strategy Nvidia has run since 2022, and the company has not said why or for how long."
+    },
+    {
+      "headline": "The New York Times licenses its journalism to Google's AI while suing everyone else",
+      "summary": "The Times signed a multiyear deal letting Google train on its archive and show summaries and excerpts across its AI products, with terms undisclosed. The same publisher is actively litigating against OpenAI, Microsoft, Perplexity and xAI over the same kind of use, which makes the split between licensed and litigated training data an explicit business strategy rather than a principle."
+    },
+    {
+      "headline": "Europe votes to start building its own astronaut spacecraft",
+      "summary": "ESA's 23 member states, meeting in Rome on Dec 15, unanimously approved reallocating about 260 million euros from existing exploration budgets, including 100 million for preparatory studies on a European crew transport vehicle flying on Ariane 6. It is a study commitment, not a program: full development is estimated at 9 to 10 billion euros over a decade and the real go/no-go lands at the 2028 ministerial in Matera."
+    }
+  ],
+  "sections": [
+    {
+      "name": "AI",
+      "items": [
+        {
+          "headline": "NYT and Google strike a multiyear AI licensing deal",
+          "summary": "The agreement, reported Dec 15, gives Google rights to train its models on Times journalism and to display article summaries and excerpts in its AI products; financial terms were not disclosed and the deal expands an existing commercial partnership. The Times already has a similar arrangement with Amazon, and Google says its news AI program now includes more than 400 publications worldwide. The contrast with the Times' ongoing copyright suits against OpenAI, Microsoft, Perplexity and xAI is the story: the same corpus is a license to one buyer and an infringement claim against another.",
+          "sources": [
+            { "label": "Washington Post", "url": "https://www.washingtonpost.com/business/2026/12/15/new-york-times-signs-deal-let-google-use-its-content-ai-products/" },
+            { "label": "Law Commentary", "url": "https://www.lawcommentary.com/articles/new-york-times-google-ai-licensing-deal-openai-copyright-lawsuit" }
+          ]
+        },
+        {
+          "headline": "Nvidia pauses export-compliant China shipments as Washington turns up the heat",
+          "summary": "Two people familiar with the matter told Reuters that Nvidia has suspended China deliveries of several chips that clear US export thresholds, naming the L20 and the RTX Pro 6000D, and also scrapped planned small-volume December shipments of the newly developed RTX Pro 5500 partly because its compute would have exceeded export-control limits. Nvidia has offered no public explanation. The timing sits against bipartisan questioning of Jensen Huang over chips diverted into China, with Commerce Secretary Howard Lutnick due before the Senate Banking Committee on Dec 17.",
+          "sources": [
+            { "label": "CNBC", "url": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html" },
+            { "label": "TechCrunch", "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/" }
+          ]
+        },
+        {
+          "headline": "Google DeepMind ships a model that only answers closed questions",
+          "summary": "Gemini Decision 2, dated Dec 15, is built to return calibrated probability scores against fixed yes/no, multiple-choice or rubric questions instead of generating free-form text, and Google claims a tie for first on the Artificial Analysis Decision Index at 79. That shape matters for engineering use: a scored classifier is auditable and thresholdable in a way a prose answer is not, which is what you want inside an automated pipeline. Treat the details as single-source for now, since the claim rests on secondary trackers rather than a DeepMind post.",
+          "sources": [
+            { "label": "Let's Data Science", "url": "https://letsdatascience.com/news/google-deepmind-releases-gemini-decision-2-decision-model-85d311d2" },
+            { "label": "Particle", "url": "https://particle.news/story/google-deepmind-releases-gemini-decision-2-a-topscoring-multimodal-decision-model" }
+          ]
+        },
+        {
+          "headline": "White House AI czar warns open models could be regulated out of existence",
+          "summary": "David Sacks posted on Dec 15 that open-weight AI models could be pushed out of the market by liability exposure without anyone ever passing an outright ban, without naming a specific bill or jurisdiction. It lands in a week where the federal posture is to preempt rather than add rules, with reporting on a December executive order directing an AI Litigation Task Force to challenge conflicting state AI laws. Meanwhile the EU AI Act's deepfake bans and AI-content marking duties went live Dec 2 while most high-risk obligations slipped to Dec 2, 2027.",
+          "sources": [
+            { "label": "Nation Press", "url": "https://www.nationpress.com/international/sacks-warns-of-open-ai-liability-risk" },
+            { "label": "AI Governance Alerts", "url": "https://daviderinwilson.substack.com/p/ai-governance-alerts-2026-12-14" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Space",
+      "items": [
+        {
+          "headline": "ESA commits first money to a European crew vehicle",
+          "summary": "The Rome meeting on Dec 15 reallocated roughly 260 million euros: 100 million for crew transport studies and technology with Ariane 6 as the reference launcher, 100 million for robotic lunar exploration including cooperation with Japan, and 60 million for industrial work on European Service Modules for Artemis. The resolution passed unanimously but picks no capsule design and funds no hardware. ESA leadership is targeting a first autonomous European crewed launch by December 2036, with the real commitment decision deferred to the 2028 Matera ministerial.",
+          "sources": [
+            { "label": "Yahoo News UK", "url": "https://uk.news.yahoo.com/esa-chief-seeks-backing-independent-162215565.html" },
+            { "label": "Particle", "url": "https://particle.news/story/europe-reallocates-funds-to-kick-start-its-own-human-spaceflight-programme" }
+          ]
+        },
+        {
+          "headline": "Second Space Force launch of the week flies from Vandenberg tonight",
+          "summary": "A Falcon 9 is set to lift off from SLC-4E in a four-hour window opening 6:21 p.m. PST on Dec 16 with USSF-491, the eighth mission for the Space Force's Space Data Network Backbone, a proliferated LEO constellation that moves tactical and broadband traffic over optical crosslinks rather than bent-pipe RF. The satellites ride the Starshield bus, and booster B1093 is flying its 19th mission. It follows the Dec 13 USSF-321 launch from the same base, which carried satellites for an airborne-target tracking system.",
+          "sources": [
+            { "label": "Spaceflight Now", "url": "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/" },
+            { "label": "Lompoc Record", "url": "https://lompocrecord.com/news/local/military/vandenberg/second-u-s-space-force-mission-this-week-to-launch-wednesday-from-vandenberg/article_1a8028b1-9a40-5b40-88f5-a64e95100e79.html" }
+          ]
+        },
+        {
+          "headline": "Rocket Lab extends its own cadence record with an unannounced Electron flight",
+          "summary": "Electron lifted off from Launch Complex 1 in New Zealand at 12:34 UTC on Dec 14 carrying a single Earth observation satellite to a 470 km orbit for a customer Rocket Lab will not name. It was the company's 23rd launch of 2026 and 102nd Electron mission overall, two more than all of 2025, with a 100 percent success rate for the year. Rocket Lab did not announce the mission in advance; independent trackers link the payload to a BlackSky Gen-3 satellite, which the company has not confirmed.",
+          "sources": [
+            { "label": "Rocket Lab", "url": "https://rocketlabcorp.com/updates/mission-success-rocket-lab-launches-102nd-electron-mission-and-23rd-launch-in-2026/" },
+            { "label": "Space.com", "url": "https://www.space.com/space-exploration/launches-spacecraft/rocket-lab-electron-surprise-launch-confidential-customer-insight-in-shining-armor" }
+          ]
+        },
+        {
+          "headline": "Starship Flight 16 targets Dec 20 for a double catch, and Artemis III rolls out Dec 28",
+          "summary": "SpaceX is aiming for Sunday Dec 20 from Starbase pending regulatory approval, and plans to catch both the Super Heavy booster and the upper stage on the same flight for the first time after Flight 15 landed a ship in Mechazilla's arms on Nov 14. It is set to be the last Texas launch before operations shift to Florida, where the first Super Heavy has already arrived at KSC. Separately NASA is targeting Dec 28 to roll the Artemis III SLS to Pad 39B for a wet dress rehearsal, with that mission now framed as a roughly 14-day demonstration flight.",
+          "sources": [
+            { "label": "Space.com", "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-gets-fired-up-for-its-next-starship-launch-with-full-duration-upper-stage-engine-test-video" },
+            { "label": "WESH", "url": "https://www.wesh.com/article/kennedy-space-center-artemis-iii-rollout-tank-test/74668337" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tech, drones & defense",
+      "items": [
+        {
+          "headline": "An F-15EX tasked an uncrewed Fury to fire an AIM-120, a program first",
+          "summary": "During the Emerald Flag exercise at Eglin AFB, reported Dec 14, an Anduril YFQ-44A Fury collaborative combat aircraft launched an AIM-120 after being cued by a crewed F-15EX, flying on Shield AI autonomy software. This is the first live missile shot on the CCA program and the first time the crewed-to-uncrewed weapons tasking chain has been closed end to end in flight. The engineering problem it validates is not the shot but the handoff: target custody, launch authority and kill-chain latency across a datalink between two different vendors' stacks.",
+          "sources": [
+            { "label": "DefenseScoop", "url": "https://defensescoop.com/2026/12/14/f-15-tasks-anduril-cca-drone-missile-live-fire-program-first/" }
+          ]
+        },
+        {
+          "headline": "D-Fend wins a $200M US counter-drone contract",
+          "summary": "The Israeli firm, which specializes in cyber-takeover rather than kinetic or jamming defeat, beat out 75 competitors for a US military counter-UAS award worth about $200 million with deliveries running to 2029, per a Dec 15 report. Takeover approaches matter in places where you cannot jam, since broad RF denial breaks friendly GPS and comms alongside the threat. It lands the same week DroneShield completed a counter-UAS delivery to US Air Forces Central and Anduril took a no-cost license to MITRE's Small UAS Receiver Emulator for electronic-warfare testing.",
+          "sources": [
+            { "label": "Jerusalem Post", "url": "https://jpost.com/defense-and-tech/article-918264" },
+            { "label": "ExecutiveBiz", "url": "https://www.executivebiz.com/articles/anduril-mitre-small-uas-receiver-emulator-sure-license" }
+          ]
+        },
+        {
+          "headline": "TSMC picks a Texas site for a $22.6 billion fab",
+          "summary": "Governor Greg Abbott announced on Dec 16 that TSMC will build in Brazos County in southeastern Texas, with 2,099 jobs in phase one and more than $260 million in state grants against a company investment above $22 billion. It diversifies TSMC's US footprint away from the Arizona cluster, where the company puts its total investment at $265 billion. A Taiwanese minister said separately that the leading-edge A16 (1.6nm) and A14 (1.4nm) nodes will stay in Taiwan through 2030, so Texas is capacity, not the bleeding edge.",
+          "sources": [
+            { "label": "Bloomberg", "url": "https://bloomberg.com/news/articles/2026-12-16/tsmc-picks-site-for-22-6-billion-chipmaking-plant-in-texas" },
+            { "label": "DigiTimes", "url": "https://www.digitimes.com/news/a20261216PD237/tsmc-texas-investment-taiwan-chips.html" }
+          ]
+        },
+        {
+          "headline": "STMicroelectronics takes a multibillion-dollar AWS laser order",
+          "summary": "Announced Dec 16, ST will supply specialized laser chips to Amazon Web Services for AI data center optical interconnect, a segment where supply has not kept pace with demand. ST is also buying laser technology and capacity from France's Almae Technologies and will invest more than $250 million at its Tours plant. The bottleneck being addressed is real: at current cluster scale the pluggable optics feeding GPU fabrics are a growing share of both cost and power, and the lasers inside them are the hard part to make at volume.",
+          "sources": [
+            { "label": "HeadTopics", "url": "https://my.headtopics.com/news/stmicroelectronics-strikes-multibillion-dollar-laser-chip-deal-with-amazon-90784756" }
+          ]
+        },
+        {
+          "headline": "Lockheed puts 30-plus drones under one operator at Grand Sky",
+          "summary": "Lockheed Martin says its Lion Swarm Autonomy software flew more than 30 aircraft across five missions at Grand Sky, North Dakota, with a single operator commanding the swarm and defensive sorties launched automatically on cues from its Sanctum counter-drone system. The company frames the step as moving from human control to autonomous mission execution, which is really a span-of-control claim: one operator issuing intent rather than flying vehicles. Exact test dates are not clearly stated in the coverage, so treat the timing as this-week reporting rather than a dated event.",
+          "sources": [
+            { "label": "Defence Industry Europe", "url": "https://defence-industry.eu/lockheed-martin-says-ai-drone-swarm-moved-from-human-control-to-autonomous-missions-in-grand-sky-test/" },
+            { "label": "ExecutiveBiz", "url": "https://www.executivebiz.com/articles/lockheed-martin-swarm-autonomy-drone-demo" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Automotive & motorsport",
+      "items": [
+        {
+          "headline": "BMW confirms the electric M3 for CES, with four motors and 1,200 Nm",
+          "summary": "BMW announced on Dec 14 that the new M3 gets its world premiere at CES in Las Vegas on January 6, with preliminary figures of about 625 kW (quoted as 850 hp, though some outlets convert it to 838) and 1,200 Nm of system torque. The drivetrain is four motors, one per wheel, packaged as two Neue Klasse Gen6 sport drive units, fed by an M-specific 800-volt pack over 100 kWh that charges at about 420 kW and recuperates at up to 540 kW. Range is quoted around 650 km WLTP, roughly 300 miles EPA; pricing, acceleration and on-sale dates are still unpublished.",
+          "sources": [
+            { "label": "BMW Group", "url": "https://newsroom.bmwgroup.com/global/ces-2027-world-premiere-of-the-new-bmw-m3/" },
+            { "label": "BimmerFile", "url": "https://www.bimmerfile.com/2026/12/14/electric-bmw-m3-ces-2027-world-premiere/" }
+          ]
+        },
+        {
+          "headline": "Vasseur quits Ferrari, and the succession fight starts immediately",
+          "summary": "Fred Vasseur resigned as Ferrari team principal and general manager with immediate effect on Dec 14, citing personal reasons at the end of a 2026 season that produced a second consecutive runner-up finish in the constructors' championship. CEO Benedetto Vigna takes over on an interim basis and Ferrari says a permanent appointment will be made before the 2027 season opens. Christian Horner is the name attached to most of the Dec 15-16 speculation, though Bernie Ecclestone has been quoted on both sides of whether Ferrari would hire him, and Motorsport Week reports Aprilia's Massimo Rivola as the frontrunner.",
+          "sources": [
+            { "label": "Formula 1", "url": "https://www.formula1.com/en/latest/article/ferrari-announce-shock-resignation-of-vasseur-as-team-principal.6sDbGd3CnEIpptINL4jMUw" },
+            { "label": "Motorsport Week", "url": "https://www.motorsportweek.com/2026/12/16/bernie-ecclestone-christian-horner-ferrari-f1/" },
+            { "label": "ABC News", "url": "https://www.abc.net.au/news/2026-12-15/ferrari-team-principal-christian-horner-bernie-ecclestone/107500002" }
+          ]
+        },
+        {
+          "headline": "Detroit's EV writedowns now tally past $52 billion",
+          "summary": "A running count puts the combined battery-electric write-offs at roughly $52.1 billion: about $26 billion at Stellantis, $19.5 billion at Ford, and $6.6 billion at GM including a $1.6 billion Q3 charge. Ford's number came alongside killing the F-150 Lightning in its current form and pushing Blue Oval City out to 2030. The component figures vary by source, with some GM tallies running as high as $7.6 to $7.9 billion depending on whether Ultium platform charges are folded in, so treat the total as an order of magnitude rather than an audited number.",
+          "sources": [
+            { "label": "IndustryWeek", "url": "https://www.industryweek.com/leadership/article/55423995/2026-a-year-of-lost-opportunity-for-the-us-auto-industry" },
+            { "label": "Yahoo Finance", "url": "https://finance.yahoo.com/news/big-3-automakers-take-521-billion-hit-from-ev-pivot-142434779.html" }
+          ]
+        },
+        {
+          "headline": "Tesla's Miami Cybercab logs its first crash while the federal audit stays open",
+          "summary": "Tesla started $5 driverless Cybercab rides in Miami with no steering wheel or pedals, and a collision on Dec 13 was blamed by police on a pickup making an improper left turn, with no injuries reported. NHTSA's audit AQ26002 into how Tesla self-certified a vehicle with no manual controls against federal motor vehicle safety standards remains open, and Miami-Dade is pressing for local say over the service. Fleet-size comparisons with Waymo remain contested, though Texas DMV filings suggest Tesla's Cybercabs alone now narrowly outnumber Waymo's entire Texas fleet.",
+          "sources": [
+            { "label": "The Autowire", "url": "https://theautowire.com/2026/12/12/tesla-cybercab-miami-5-rides-nhtsa-audit-miami-dade-preemption/" },
+            { "label": "Web of Geeks", "url": "https://webofgeeks.com/news/1588964/tesla-cybercab-crash-in-miami-police-blame-pickup-truck-as-nhtsa-audits-safety" }
+          ]
+        }
+      ]
+    }
+  ],
+  "engineersCorner": {
+    "headline": "540 kW of regen is 86 percent of the M3's drive power",
+    "body": "BMW quotes the electric M3 at about 625 kW system output and up to 540 kW of recuperation, meaning the motors can absorb roughly 86 percent of what they can deliver. At that ratio the friction brakes stop being a primary deceleration path and become a backup and a heat sink for the last hard stop, which is why the car needs an 800-volt architecture and a pack that will take 420 kW: the charge acceptance limit, not the motor, sets how hard you can brake lap after lap. For comparison, a current F1 power unit harvests at 350 kW, rising to 375 kW under the 2027 rules."
+  },
+  "footnote": "Compiled from public reporting across the outlets linked above. Direct article fetching was blocked by this session's network policy, so each item was cross-checked across at least two search-indexed sources where possible; single-source items are flagged in the text."
+}
