@@ -1,0 +1,147 @@
+{
+  "date": "2026-12-17",
+  "title": "Daily Briefing — Thursday, December 17",
+  "coverage": "Covering roughly Wednesday morning through Thursday morning (Dec 16-17), Mountain time. Research note: this session's network policy blocked direct article fetches (nytimes.com, spaceflightnow.com and several aggregators all failed to resolve or were refused), so items are assembled from search-result reporting cross-checked across outlets rather than read in full. The NYT technology section could not be opened directly and NYT search is blocked to this agent, so NYT coverage is represented only where other outlets carry the same story. Two items (the Artemis kick stage, announced Dec 12 but picked up broadly Dec 16, and the 2027 F1 engine rebalance) fall just outside a strict 24-hour window and are flagged as such.",
+  "top": [
+    {
+      "headline": "Reuters says SpaceX is building its own AI chip with Broadcom, and Musk says it is not true",
+      "summary": "Two people briefed on the plans told Reuters that SpaceX is designing an in-house AI accelerator with Broadcom for its ground-based data centers, with TSMC fabricating and production possibly starting mid-2028. Musk called the report \"not true\" on X within hours, which is awkward given SpaceX just signed a lease for as much as $51.3 billion of Nvidia hardware this month."
+    },
+    {
+      "headline": "Samsung raises its Texas chip buildout to as much as $133 billion",
+      "summary": "Samsung will add three more fabs at Taylor, taking the site to five and tripling its prior Texas commitment of roughly $37 billion. The new plants target 2nm-and-below logic plus base dies for high-bandwidth memory, though Samsung disclosed no construction start, production date or capacity for any of the three."
+    },
+    {
+      "headline": "Google ships a frontier cyber model it will not sell to most customers",
+      "summary": "Gemini Titanium finds and exploits vulnerabilities, writes patches and reverse-engineers malware, and Google says it turned up about 140 previously unknown Chromium flaws. It is gated behind a new vetted-partner tier and DeepMind executives say it will not become a mainstream Gemini model."
+    }
+  ],
+  "sections": [
+    {
+      "name": "AI",
+      "items": [
+        {
+          "headline": "Gemini Titanium launches as a gated offensive-security model",
+          "summary": "Google DeepMind released Titanium on Dec 16 to organizations that clear enhanced vetting under a new Fairwind Beacon tier, priced at $6 per million input tokens and $30 per million output. Google reports a 63.5 percent success rate on ExploitBench PLUS, roughly 140 unknown Chromium vulnerabilities found, and five times more verified flaws than comparable models; five researchers given 48 hours with it reported more than 100 zero-days in critical systems. Wiz, now a Google subsidiary, helped train it and says Titanium found new bugs in code where a general-purpose Gemini had found none across 400 hours of agent time, and all of these figures are Google's own and not independently verified.",
+          "sources": [
+            { "label": "CNBC", "url": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html" },
+            { "label": "Wiz", "url": "https://www.wiz.io/blog/gemini-titanium-offensive-security-wiz" }
+          ]
+        },
+        {
+          "headline": "SpaceX reportedly taps Broadcom for an in-house accelerator, and Musk denies it",
+          "summary": "Reuters reported Dec 16 that SpaceX is working with Broadcom on a custom AI chip to cut its dependence on Nvidia, with TSMC rather than the Tesla-SpaceX Terafab plant doing the manufacturing. Sources said silicon could enter production as early as mid-2028 but the design may not be fabrication-ready until 2029, and the parts are destined for terrestrial data centers rather than the planned orbital compute constellation. Musk posted that the report was \"not true\"; none of SpaceX, Broadcom, Nvidia or TSMC commented to Reuters.",
+          "sources": [
+            { "label": "Reuters via MarketScreener", "url": "https://www.marketscreener.com/news/spacex-developing-in-house-ai-chip-with-broadcom-sources-say-ce7850dcdd81f025" },
+            { "label": "The Next Web", "url": "https://thenextweb.com/news/musk-denies-spacex-broadcom-ai-chip-report" },
+            { "label": "TrendForce", "url": "https://www.trendforce.com/news/2026/12/17/news-spacex-reportedly-taps-broadcom-for-ai-chip-eyes-tsmc-production-in-2028-but-design-may-slip-to-2029" }
+          ]
+        },
+        {
+          "headline": "Meta's Muse Video 2 takes the top of the video leaderboards on price as much as quality",
+          "summary": "Meta launched Muse Video 2 and Muse Image 2 on Dec 16, and Artificial Analysis ranks the video model first on five of six of its leaderboards, leading text-to-video with audio by more than 50 Elo points. It generates 4 to 30 second 720p clips with native audio from text, image, video or audio prompts. The pricing is the real story: $0.08 per second, about $4.80 a minute, against $8.45 for PixVerse V7 and $12 for HappyWan, with Muse Image 2 at a cent per image.",
+          "sources": [
+            { "label": "Neowin", "url": "https://www.neowin.net/news/meta-launches-muse-image-2-and-muse-video-2-beating-google-in-ai-video-benchmarks/" },
+            { "label": "The Decoder", "url": "https://the-decoder.com/meta-launches-muse-video-2-and-muse-image-2-ai-models/" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Space",
+      "items": [
+        {
+          "headline": "Falcon 9 flies the eighth Space Data Network Backbone mission from Vandenberg",
+          "summary": "USSF-491 lifted off from SLC-4E at 10:19 p.m. Pacific on Dec 16 after the window slipped from an earlier 8:16 p.m. target. The Space Force has not disclosed the payload, but reporting points to satellites on SpaceX's Starshield bus for a proliferated LEO constellation that moves data over optical inter-satellite links, under a $2.29 billion award from May with a prototype network due to be running by the end of 2027. Booster B1093 flew its 19th mission and was set to land on Of Course I Still Love You.",
+          "sources": [
+            { "label": "Spaceflight Now", "url": "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/" },
+            { "label": "The Defense Post", "url": "https://thedefensepost.com/2026/12/17/spacex-classified-us-space-mission/" }
+          ]
+        },
+        {
+          "headline": "NASA bolts a solid kick stage onto Orion to buy back delta-v",
+          "summary": "NASA and Northrop Grumman are developing a kick stage derived from the CASTOR 30B solid motor that would mount to Orion's European Service Module and push the capsule into low lunar orbit. That shortens the orbit-transfer and rendezvous work the human landing system has to do, and Northrop is expected to build up to ten motors for test, certification and flight by 2028. Administrator Jared Isaacman framed it explicitly as improving the odds of landing Americans before China, which targets a crewed landing around 2030; NASA announced it Dec 12 and it was picked up widely on Dec 16, so it sits just outside a strict 24-hour window.",
+          "sources": [
+            { "label": "NASA", "url": "https://www.nasa.gov/blogs/missions/2026/12/12/nasa-northrop-grumman-work-toward-extra-kick-for-artemis/" },
+            { "label": "The Spokesman-Review", "url": "https://www.spokesman.com/stories/2026/dec/16/nasa-taps-northrop-grumman-to-get-artemis-orion-cl" }
+          ]
+        },
+        {
+          "headline": "Starship Flight 16 holds Dec 20 for the first double catch, with the timeline tightened",
+          "summary": "SpaceX's mission page keeps Sunday Dec 20 at 3:00 p.m. CT pending regulatory approval, with backups on Dec 21 and 22 and a stand-down to Jan 4 if the window closes. It would be the first attempt to catch both the Super Heavy booster and the ship on the same flight; Flight 15 on Nov 13 landed the first ship catch but waved off the booster catch after a low-fuel alert. The published timeline has moved slightly, with the booster landing burn starting at T+6:04 instead of 6:10 and the catch at 6:29 rather than 6:35.",
+          "sources": [
+            { "label": "SpaceX", "url": "https://www.spacex.com/launches/starship-flight-16" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tech, drones & defense",
+      "items": [
+        {
+          "headline": "Samsung commits up to $133 billion to Texas and three more Taylor fabs",
+          "summary": "The increase is roughly $96 billion on top of the approximately $37 billion already committed across Taylor and Austin, with about $75 billion earmarked for the three new plants and the Taylor site growing to five fabs. The new capacity targets 2nm-and-below logic, HBM base dies and advanced packaging support, landing the same week TSMC picked Brazos County for a $22.6 billion campus. The $133 billion is an \"up to\" ceiling and Samsung gave no construction start, production date or capacity for the three new fabs; the first Taylor fab is targeting mass production in 2027 and the second 2030.",
+          "sources": [
+            { "label": "CNBC", "url": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html" },
+            { "label": "Tom's Hardware", "url": "https://www.tomshardware.com/tech-industry/semiconductors/samsung-expands-taylor-texas-site-to-five-fabs-in-up-to-usd133-billion-plan-adds-2nm-and-below-logic-hbm-base-dies-and-packaging-support" }
+          ]
+        },
+        {
+          "headline": "Four winners named in the Pentagon's reusable bomber drone shoot-off",
+          "summary": "The Drone Dominance Program picked Achiever UA, KrateoSky, Swarm Defense and UA Defense Tech out of eight finalists in Gauntlet 2.5, flown at Camp Grayling, Michigan in November, for roughly $30 to $32 million in initial fixed-price prototype orders. The requirement is demanding for a cheap airframe: a 15 to 30 km mission carrying at least 8 kg of multi-strike munitions, surviving jamming and night conditions, then returning to be reused. Two of the four, Achiever UA and UA Defense Tech, are joint ventures built on Ukrainian technology, and Gauntlet III is slated for March 2027.",
+          "sources": [
+            { "label": "Defense Daily", "url": "https://www.defensedaily.com/achiever-krateosky-swarm-defense-and-ua-defense-tech-win-drone-bomber-gauntlet/unmanned-systems/" },
+            { "label": "Defense Innovation Unit", "url": "https://x.com/DIU_x/status/2133205990883389549" }
+          ]
+        },
+        {
+          "headline": "Ukraine claims the first head-on interception of a jet-powered Shahed",
+          "summary": "Ukraine's Ministry of Defense says an AI-guided interceptor from Perennial Autonomy destroyed a jet-powered Shahed variant in a frontal engagement, which it calls a first against that type. A closing geometry against a target doing better than 350 mph leaves a very short terminal window, which is the whole argument for putting the guidance loop on the interceptor instead of a human operator. It is a claim from one ministry rather than independently verified, but it marks where cheap interceptor autonomy is heading.",
+          "sources": [
+            { "label": "Tom's Hardware", "url": "https://www.tomshardware.com/tech-industry/drones/ukrainian-ai-guided-drone-shoots-down-jet-powered-russian-shahed-head-on-in-first-of-its-kind-engagement-ministry-of-defense-says-this-marks-a-frontal-interception-first-against-this-deadly-high-speed-uav" }
+          ]
+        },
+        {
+          "headline": "Drone industry consolidates ahead of Pentagon buying",
+          "summary": "Sarasota-based Global Ordnance Holdings acquired Michigan drone maker AG3 on Dec 16 to add domestic manufacturing capacity ahead of Drone Dominance orders. It fits a pattern of vertical integration as the Pentagon signals it wants procurement timelines measured in weeks rather than years, with roughly $11.7 billion across eight drone lines. Capacity, not design, is becoming the constraint that decides who wins these awards.",
+          "sources": [
+            { "label": "Tampa Bay Business Journal", "url": "https://www.bizjournals.com/tampabay/news/2026/12/16/global-ordnance-holdings-acquisition.html" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Automotive & motorsport",
+      "items": [
+        {
+          "headline": "Horse unveils an engine designed to bolt into an EV platform",
+          "summary": "The Renault-Geely joint venture revealed the F20 hybrid drive unit on Dec 17, engineered to replace the front electric drive unit on a battery-electric architecture so one platform can ship as a BEV, hybrid, plug-in or range-extender. It pairs a 2.0-liter four-cylinder with two motor-generators and 800V power electronics for 185 kW and 400 Nm, offered with a one-speed or four-speed transmission. Developed with Aurobay Technologies, with series assembly planned for 2028 at Skovde in Sweden; outlets disagree on whether the engine is naturally aspirated or can also be turbocharged.",
+          "sources": [
+            { "label": "WardsAuto", "url": "https://www.wardsauto.com/news/horse-powertrain-unveils-hybrid-conversion-for-bevs/778425/" },
+            { "label": "Automotive Manufacturing Solutions", "url": "https://www.automotivemanufacturingsolutions.com/powertrain/horses-f20-turns-electric-platforms-into-hybrid-ones/2784808" }
+          ]
+        },
+        {
+          "headline": "Ferrari names the SF-27 and sets a Feb 17 reveal, with no team principal yet",
+          "summary": "CEO Benedetto Vigna announced the 2027 car's name and launch date at Ferrari's Dec 16 Christmas lunch, with a Maranello unveiling on Feb 17 followed by a Fiorano shakedown with Hamilton and Leclerc, a day before F1's season launch in Milan. Vigna is running the team himself on an interim basis after Fred Vasseur resigned earlier this week, and says a permanent successor will be in place before the season starts. Antonello Coletta and Massimo Rivola are among the names reported, and Vigna's line was that \"we don't need big names, we need leadership.\"",
+          "sources": [
+            { "label": "GrandPrix.com", "url": "https://www.grandprix.com/news/ferrari-sets-february-17-launch-for-its-sf-27.html" },
+            { "label": "The Race", "url": "https://www.the-race.com/formula-1/ferrari-fred-vasseur-exit-year-end-event-benedetto-vigna/" }
+          ]
+        },
+        {
+          "headline": "F1 agrees to rebalance the 2027 power unit away from the battery",
+          "summary": "Team bosses and the FIA agreed in principle to raise nominal internal combustion output by about 50 kW while cutting electrical deployment by a matching amount, keeping total power roughly flat but shifting where it comes from. It is a direct response to a 2026 season in which drivers complained about energy management dictating how they could race, with Lando Norris reduced to \"I hate batteries.\" The agreement predates this 24-hour window by a few days but sets up the 2027 engine year, and F1 CEO Stefano Domenicali has said electrification will step further back when V8s return in 2030.",
+          "sources": [
+            { "label": "theScore", "url": "https://www.thescore.com/formula1/news/3537473/f-1-leaders-agree-to-make-engine-design-change-for-2027" }
+          ]
+        }
+      ]
+    }
+  ],
+  "engineersCorner": {
+    "headline": "A 50 kW swap that changes nothing and everything",
+    "body": "F1's 2027 fix moves roughly 50 kW from the hybrid system to the internal combustion engine and takes the same amount back out of electrical deployment. Peak power barely moves, but the energy budget per lap does: less deployment means less recovery to manage, which is what drivers were actually complaining about. It is a reminder that in a hybrid powertrain the interesting constraint is usually energy over a lap, not power at a point."
+  },
+  "footnote": "Compiled from public reporting, cross-checked across outlets where sources disagreed. Figures attributed to companies are their own claims unless noted."
+}
