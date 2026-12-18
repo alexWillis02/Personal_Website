@@ -1,0 +1,178 @@
+{
+  "date": "2026-12-18",
+  "title": "Daily Briefing — Friday, December 18",
+  "coverage": "Covering roughly Thursday morning through Friday morning (Dec 17-18), Mountain time. Research note: this session's network policy again blocked direct article fetches (spacenews.com would not resolve; arstechnica.com and theverge.com were refused), and nytimes.com, reuters.com, apnews.com, wired.com and ft.com are not reachable by this agent's crawler at all. Items are therefore assembled from search-result reporting cross-checked across outlets rather than read in full, and the required New York Times check could not be performed directly — NYT stories are represented only where other outlets carry the same reporting. The Pentagon drone-portfolio item comes from a Dec 15 industry day that was broadly picked up Dec 16-17 and is flagged as such.",
+  "top": [
+    {
+      "headline": "Micron's record quarter says the AI memory crunch is not easing",
+      "summary": "Micron reported fiscal Q1 2027 revenue of $63.61 billion, up 366 percent year over year, with adjusted EPS of $39.93 and guidance of roughly $68 billion for the current quarter. Management said its high-bandwidth memory is sold out through calendar 2027 with pricing already locked, which makes HBM supply, not GPU supply, the binding constraint on AI buildouts next year."
+    },
+    {
+      "headline": "Commerce Secretary Lutnick grilled over Nvidia chips reaching China, floats kill switches",
+      "summary": "In a combative Senate Banking hearing, Lutnick defended his department's handling of suspected Nvidia chip diversion and said smuggled parts likely moved through integrators like Dell and Supermicro rather than straight from Nvidia. He said Commerce is drafting a rule requiring chipmakers to embed location-tracking that disables a chip if it enters China, expected within about a month."
+    },
+    {
+      "headline": "SpaceX lines up a first-ever double Starship catch while a booster rolls out in Florida",
+      "summary": "Flight 16 is targeted for as early as Sunday, Dec 20 from Starbase, pending regulatory clearance, and would attempt to catch both the Super Heavy booster and the upper stage on the same mission. Separately, the first Starship booster built for a Florida launch was placed on Launch Complex 39A early Thursday ahead of a propellant-loading test."
+    }
+  ],
+  "sections": [
+    {
+      "name": "AI",
+      "items": [
+        {
+          "headline": "Anthropic publishes 270 AI-generated biology leads and $100M to test them",
+          "summary": "Anthropic's molecular biologists ran Claude agents over public genomics data for about two months and published a curated index of 270 candidate research targets it calls Claude Conjectures, spanning gene editing and immunology. It is backing the release with up to $100 million in grants: each accepted project gets $120,000 in cash (including up to $20,000 indirect) plus $100,000 in Claude credits. None of it is peer-reviewed, a technical paper offers only preliminary evidence for four hypotheses, and Anthropic concedes some targets may already be known.",
+          "sources": [
+            { "label": "Axios", "url": "https://www.axios.com/2026/12/17/anthropic-claude-biological-advances-medicine-science" },
+            { "label": "Anthropic", "url": "https://www.anthropic.com/conjectures" }
+          ]
+        },
+        {
+          "headline": "Commerce drafts a rule to let chipmakers brick smuggled GPUs",
+          "summary": "Lutnick told senators that Commerce is writing a rule obliging chipmakers to build in location-tracking software that disables accelerators detected inside China, and that he expects it in roughly a month. He also said Nvidia's internal no-sell list on Megaspeed was \"identical in effect\" to a Commerce entity listing, which is why he says no enforcement was delayed. Senators questioned his fitness for the job and the committee is seeking testimony from Nvidia board members; Nvidia shares still rose nearly 12 percent on the day.",
+          "sources": [
+            { "label": "CNBC", "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html" },
+            { "label": "TechCrunch", "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/" },
+            { "label": "Tom's Hardware", "url": "https://www.tomshardware.com/tech-industry/policy/lutnick-says-smuggled-nvidia-chips-went-from-dell-and-supermicro-to-china-commerce-secretary-tells-senators-that-chips-likely-did-not-go-directly-from-nvidia-to-megaspeed" }
+          ]
+        },
+        {
+          "headline": "Anthropic answers OpenAI's Skydive with voice control and dictation everywhere",
+          "summary": "Claude gained a beta called Quick Write that lets you dictate into almost any app or website on a desktop, and voice mode expanded from 15 to 50 languages, with voice-triggered tasks and email drafting. The release lands days after OpenAI shipped Skydive, its voice-driven computer-use feature, so the two labs are now competing directly on voice as the control surface for agents rather than as a transcription feature.",
+          "sources": [
+            { "label": "TechCrunch", "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/" },
+            { "label": "CNBC", "url": "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html" }
+          ]
+        },
+        {
+          "headline": "Mistral ships two open-weight models aimed at Chinese labs",
+          "summary": "Mistral released Mistral Nano and Mistral Flash 5 as open-weight models, pitching them against the Chinese open-weight families that have dominated that tier through 2026. TechCrunch reports Nano lands roughly at Claude Haiku 5.5 performance, which is the interesting part: small open models are now close enough to hosted small models that the deployment decision turns on latency and data residency rather than capability.",
+          "sources": [
+            { "label": "TechCrunch", "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models" },
+            { "label": "MIT Technology Review", "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Space",
+      "items": [
+        {
+          "headline": "Starship Flight 16 targets Dec 20 with a double tower catch",
+          "summary": "Booster 23 and Ship 43, both Block 3 vehicles, have completed full-duration static fires, and SpaceX is targeting as early as Sunday Dec 20 from Starbase. The booster would return for a tower catch about six and a half minutes after liftoff and the ship about 22 hours 32 minutes in, deploying 24 Starlink V3 satellites first. If it does not fly by Dec 22, SpaceX stands down until Jan 4.",
+          "sources": [
+            { "label": "Teslarati", "url": "https://www.teslarati.com/spacex-confirms-starship-flight-16-launch-date-double-catch-attempt/" },
+            { "label": "Space.com", "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-will-attempt-1st-ever-double-starship-rocket-catch-on-next-test-launch-a-profound-technology-milestone-elon-musk-says" }
+          ]
+        },
+        {
+          "headline": "First Florida Starship booster goes to Launch Complex 39A",
+          "summary": "SpaceX rolled Super Heavy Booster 24 onto LC-39A at Kennedy Space Center early Thursday, the first Starship booster to reach a pad outside Texas. A propellant-loading test was targeted for Friday, with the first Florida Starship launch tentatively in early 2027. Standing up a second Starship launch site is the gating item for any flight rate that supports Artemis lunar landings.",
+          "sources": [
+            { "label": "Spaceflight Now", "url": "https://spaceflightnow.com/2026/12/18/spacex-places-first-starship-booster-on-florida-launch-pad-ahead-of-testing/" },
+            { "label": "Teslarati", "url": "https://www.teslarati.com/spacex-starship-booster-24-florida-39a/" }
+          ]
+        },
+        {
+          "headline": "Ariane 6 scrubs Europe's next-generation polar weather satellite",
+          "summary": "Flight VA272 carrying Metop-SGB1 was called off on the evening of Dec 17 from Kourou, with Arianespace citing a ground systems issue (Space.com reported it as a range problem) and no new date announced immediately. Metop-SG is the backbone of European numerical weather prediction in polar orbit, so each slip pushes back the data continuity plan that the aging first-generation Metop satellites are holding open.",
+          "sources": [
+            { "label": "Spaceflight Now", "url": "https://spaceflightnow.com/2026/12/17/live-coverage-european-ariane-6-rocket-to-launch-polar-orbiting-weather-satellite/" },
+            { "label": "Space.com", "url": "https://www.space.com/space-exploration/launches-spacecraft/arianespace-ariane-6-va272-launch-european-weather-satellite" }
+          ]
+        },
+        {
+          "headline": "Falcon 9 flies USSF-491, the 131st Falcon of the year",
+          "summary": "A Falcon 9 lifted off from Vandenberg on Dec 17 with the classified USSF-491 payload for the Space Force, the booster landing on Of Course I Still Love You about 8.5 minutes after liftoff before the webcast cut. Spaceflight Now ties the mission to the Space Data Network backbone constellation. At 131 Falcon launches in 2026, the fleet is averaging better than one flight every three days.",
+          "sources": [
+            { "label": "Space.com", "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-space-force-classified-ussf-491-mission" },
+            { "label": "Spaceflight Now", "url": "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/" }
+          ]
+        },
+        {
+          "headline": "NASA sets Jan 19 for Starliner's uncrewed return to flight",
+          "summary": "NASA said on Dec 17 that it is targeting Jan 19 for the next Starliner launch, an uncrewed flight, with ULA already starting to stack the Atlas V. The flight has to clear the thruster and helium-leak issues that defined the 2024 crew flight test before Starliner can resume carrying astronauts and give the ISS a second crew provider.",
+          "sources": [
+            { "label": "Space.com", "url": "https://www.space.com/space-exploration/launches-spacecraft/nasa-targeting-jan-19-for-bounceback-launch-of-boeings-starliner-astronaut-taxi" },
+            { "label": "Space.com", "url": "https://www.space.com/space-exploration/launches-spacecraft/ula-starts-preparing-atlas-v-rocket-for-new-starliner-mission-to-the-iss" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tech, drones & defense",
+      "items": [
+        {
+          "headline": "Micron sells out HBM through 2027 and adds a $25B packaging fab",
+          "summary": "Fiscal Q1 2027 revenue hit $63.61 billion, up 366 percent year over year, against a $62.12 billion consensus, with adjusted EPS of $39.93 and a record $20.9 billion from Cloud Memory alone. Micron said HBM is sold out for calendar 2027 with volumes and pricing finalized, signed a first large customer for custom HBM5, and announced a $25 billion advanced packaging fab in Marcy, New York. Shares still fell after hours on worries about 2027 phone and laptop shipments.",
+          "sources": [
+            { "label": "Micron", "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx" },
+            { "label": "CNBC", "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html" }
+          ]
+        },
+        {
+          "headline": "Pentagon's \"Elite 8\" expands Drone Dominance well past one-way attack drones",
+          "summary": "At the Project Agincourt industry day on Dec 15, widely reported Dec 16-17, Hegseth expanded the program into eight product lines in the FY27 request: counter-drone takes the largest share at $4.9 billion, strike splits into long-range at $1.5 billion, short-range at $1 billion and mid-range multi-mission at $700 million, with $1.4 billion for underwater drones, $1.2 billion for drone boats, $660 million for ground robots and $360 million for low-cost ISR. Project Agincourt is the interim step toward a four-star Autonomous Warfare Command targeted for Oct 1, 2027, and none of it is funded until Congress passes a 2027 defense bill.",
+          "sources": [
+            { "label": "Defense News", "url": "https://www.defensenews.com/unmanned/2026/12/16/hegseths-elite-8-to-expand-pentagon-drone-dominance-program/" },
+            { "label": "DefenseScoop", "url": "https://defensescoop.com/2026/12/15/autonomous-warfare-command-hegseth-industry-day/" }
+          ]
+        },
+        {
+          "headline": "South Korea pushes unmanned systems, including counter-drone helicopters",
+          "summary": "Defense News reported Thursday on Seoul's expanding unmanned weapons portfolio in its standoff with the North, including Korea Aerospace Industries studying how to convert helicopters into counter-drone platforms. KAI signed an agreement with US firm IMSAR on Dec 9 to flight-test an NSP-5 synthetic aperture radar on its Miron armed helicopter. A SAR-equipped rotorcraft hunting small drones is an unusual sensor pairing, since SAR is normally a ground-mapping tool rather than an air-target sensor.",
+          "sources": [
+            { "label": "Defense News", "url": "https://www.defensenews.com/global/asia-pacific/2026/12/18/south-korea-bets-big-on-unmanned-weaponry-in-standoff-with-the-north/" }
+          ]
+        },
+        {
+          "headline": "Army field-tests an AI targeting aid for shooting down small drones",
+          "summary": "Army officials said US forces in CENTCOM have tested an AI system that bolts onto existing optical and infrared sensors to help gunners engage small UAS. Adding inference to fielded electro-optical sights rather than buying new effectors is the cheap end of the counter-drone problem, where the cost-per-kill ratio has been badly lopsided against defenders.",
+          "sources": [
+            { "label": "Breaking Defense", "url": "https://breakingdefense.com/2026/12/army-tests-ai-targeting-system-to-down-drones-in-centcom/" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Automotive & motorsport",
+      "items": [
+        {
+          "headline": "Cadillac opens its Formula 1 power unit factory today",
+          "summary": "GM president Mark Reuss and Cadillac F1 CEO Dan Towriss both put the Charlotte, North Carolina engine facility's opening on Dec 18. The team stays a Ferrari customer through 2029 and brings its own power unit online in 2030, having scrapped the planned V6 hybrid and jumped straight to F1's new 2.1-litre V8 formula. Skipping a generation saves a clean-sheet V6 program but means Cadillac's first works engine is also its first engine under rules nobody has raced yet.",
+          "sources": [
+            { "label": "Autosport", "url": "https://www.autosport.com/f1/news/when-cadillac-will-open-f1-engine-factory/10867020/" },
+            { "label": "Motorsport.com", "url": "https://www.motorsport.com/f1/news/cadillac-confirms-gm-will-introduce-its-own-f1-power-unit-a-year-later-than-initially-planned/10875798/" }
+          ]
+        },
+        {
+          "headline": "Audi reaches for the compression-ratio trick Mercedes and Red Bull used in 2026",
+          "summary": "The Race reported Thursday that Audi will raise the compression ratio on its 2026-spec power unit for 2027, following the approach its rivals exploited this season, while a full clean-sheet concept waits for 2028. Technical boss Mattia Binotto said work on that redesign has only recently started at Neuburg. Higher compression buys thermal efficiency but narrows the knock margin, which is exactly why it is a fuel-and-combustion problem as much as a mechanical one.",
+          "sources": [
+            { "label": "The Race", "url": "https://www.the-race.com/formula-1/audi-to-exploit-f1-forgotten-tech-trick-for-2027/" }
+          ]
+        },
+        {
+          "headline": "BYD's Denza Z takes the production-EV Nürburgring record back from Porsche",
+          "summary": "BYD confirmed on Dec 17 a 6:50.964 lap of the Nordschleife, 4.6 seconds clear of the Taycan Turbo GT, though the lap itself was run back on Sept 23. Posting a sub-6:51 in a production EV means the thermal system held up over a 20.8 km flat-out lap, which has historically been the limiter for heavy battery cars rather than peak power.",
+          "sources": [
+            { "label": "Electrek", "url": "https://electrek.co/2026/12/17/byd-denza-z-nurburgring-production-ev-record-porsche/" }
+          ]
+        },
+        {
+          "headline": "Rimac ends Nevera production at 71 cars with no successor",
+          "summary": "Rimac has stopped building the $2.4 million Nevera, finishing at 71 units against a planned 150, and says it is not developing a replacement. The quad-motor hypercar was always more of a technology demonstrator for Rimac Technology's powertrain business than a volume product, and the company's revenue now comes from supplying other manufacturers rather than selling its own cars.",
+          "sources": [
+            { "label": "Electrek", "url": "https://electrek.co/2026/12/18/rimac-nevera-production-ends-71-electric-hypercars-no-successor/" }
+          ]
+        }
+      ]
+    }
+  ],
+  "engineersCorner": {
+    "headline": "One second of ascent burn is the fix for Flight 15",
+    "body": "For Starship Flight 16, SpaceX moved main engine cutoff about one second earlier, to roughly T+2:18, specifically to bank more propellant for the boostback and landing burns. On Flight 15 the booster's boostback burn ended early on low propellant, which tripped an automated abort and sent it to an offshore landing instead of the tower. That is the whole margin story in one number: a first-stage recovery that depends on seconds of burn time, where the cost of being wrong is the difference between a catch and a water landing."
+  },
+  "footnote": "Compiled from public reporting, cross-checked across outlets where sources disagreed. Figures from company releases where available."
+}
