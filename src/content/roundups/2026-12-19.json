@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-19",
+  "title": "Daily Briefing — Friday, December 19",
+  "coverage": "Covering roughly Thursday morning through Friday morning (Dec 18-19), Mountain time. Research note: this session's network policy blocked direct article fetches again — space.com, spacenews.com and techcrunch.com would not resolve, and nytimes.com is not reachable by this agent's crawler. Items are therefore assembled from search-result reporting cross-checked across outlets rather than read in full. The required New York Times check could not be made directly, so the NYT air-traffic-control story below is represented through outlets relaying that reporting. A few items anchored to Dec 15-17 are included where they are the live state of a story moving today, and are dated in the text.",
+  "top": [
+    {
+      "headline": "FAA leadership pushes to let AI direct high-altitude traffic",
+      "summary": "The New York Times reported Friday that FAA Administrator Bryan Bedford is driving an effort to hand some air traffic controller duties to AI, with a deputy air traffic division chief describing the model as \"control by exception\" — software runs the sector and human supervisors step in for emergencies. Transportation Secretary Sean Duffy has publicly vowed never to outsource air traffic control to a computer, so the internal push and the public line are now openly at odds."
+    },
+    {
+      "headline": "Google ships Gemini Helium and undercuts rivals on coding cost",
+      "summary": "Google launched Gemini Helium Friday as a faster, cheaper coding and agentic-workflow model, priced at $1.50 per million input tokens and $7.50 per million output, with batch and flex tiers at half that. The interesting claim is efficiency rather than price: Google says Helium matches its predecessor's top intelligence score at the default reasoning setting while spending more than 40 percent fewer output tokens."
+    },
+    {
+      "headline": "SpaceX cleared for a first-ever double Starship catch on Sunday",
+      "summary": "The FAA issued a revised launch license covering a dual-catch attempt, and SpaceX is targeting a window opening 3 p.m. CT Dec 20 from Starbase, with Dec 21 and 22 as backups. Flight 16 would bring both the Super Heavy V3 booster and the upper stage back to the tower, and the payload was trimmed to 24 Starlink V3 satellites to protect propellant margin for the catches."
+    }
+  ],
+  "sections": [
+    {
+      "name": "AI",
+      "items": [
+        {
+          "headline": "Gemini Helium lands in a price war with OpenAI and Anthropic",
+          "summary": "Google says Helium cuts the cost of certain coding tasks 20 to 30 percent against its own prior model and runs about 25 percent cheaper than comparable OpenAI and Anthropic offerings, based on internal testing. The token-efficiency figure is the number worth watching — a model that reaches the same score with 40 percent fewer output tokens changes the economics of agentic loops, where output tokens dominate the bill. Per-task cost comparisons circulating in coverage vary by outlet, so treat those specific figures as unconfirmed.",
+          "sources": [
+            { "label": "Quartz", "url": "https://qz.com/google-gemini-helium-coding-costs-ai-model-121826" },
+            { "label": "Tech Startups", "url": "https://techstartups.com/2026/12/18/google-launches-gemini-helium-ai-model-that-cuts-coding-costs-by-up-to-30-challenging-openai-and-anthropic/" },
+            { "label": "Seeking Alpha", "url": "https://seekingalpha.com/news/4684425-google-launches-gemini-helium-ai-model-touts-lower-coding-costs" }
+          ]
+        },
+        {
+          "headline": "FAA's \"control by exception\" plan draws a whistleblower complaint",
+          "summary": "Beyond the headline push, the NYT reporting says two senior FAA officials were pushed out after objecting to more modest AI integration, and a whistleblower complaint landed the same day as the story. The agency already fields SMART, an AI system that recommends reroutes around weather and scheduling delays, but recommending reroutes to a controller and separating traffic are very different assurance problems. No implementation date has been set.",
+          "sources": [
+            { "label": "IBTimes", "url": "https://www.ibtimes.com/faa-ai-direct-aircraft-human-oversight-3811098" },
+            { "label": "The Express Tribune", "url": "https://tribune.com.pk/story/2646385/us-mulls-ai-role-in-air-traffic-control-nyt" }
+          ]
+        },
+        {
+          "headline": "Huawei targets 2 million AI chips in 2027 as Nvidia's China share slides",
+          "summary": "Reuters reports Huawei has told suppliers it plans to ship more than 2 million AI chips next year, roughly double this year, while IDC data show Nvidia's share of Chinese AI accelerator shipments fell from 55 percent in 2025 to 34 percent in the first half of 2026 as Huawei's rose to 28 percent. Memory is the binding constraint: Morgan Stanley estimates China's domestic HBM3E supply could feed only about 800,000 AI processors next year, and Huawei has asked some customers to source their own HBM.",
+          "sources": [
+            { "label": "Business Recorder (Reuters)", "url": "https://www.brecorder.com/news/40454285/huawei-targets-over-2-million-ai-chips-in-2027-but-memory-shortage-threatens-goal-sources-say" },
+            { "label": "StockAnalysis", "url": "https://stockanalysis.com/news/huawei-2-million-ai-chips-2027-memory-shortage/" }
+          ]
+        },
+        {
+          "headline": "Nvidia pauses China shipments of chips it is legally allowed to sell",
+          "summary": "Nvidia told Chinese customers it is suspending shipments of several export-compliant parts — reportedly the L20 and RTX Pro 5000 and 6000D — and cancelled planned December RTX Pro 5500 deliveries, without explaining why. It is a notable reversal from a year of maximizing permitted China sales, and it lands alongside reporting that Nvidia is asking specialized AI cloud providers to screen downstream customers and keep verification records. Commerce also added chip and cloud firms to its entity list this week.",
+          "sources": [
+            { "label": "StockAnalysis (Reuters)", "url": "https://stockanalysis.com/news/nvidia-halts-china-shipments-export-compliant-chips/" },
+            { "label": "CloudNews", "url": "https://cloudnews.tech/nvidia-halts-china-shipments-four-export-compliant-ai-chips-rtx-pro-5000/" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Space",
+      "items": [
+        {
+          "headline": "Starship Flight 16 goes for both stages on Sunday",
+          "summary": "The FAA's revised license clears a dual catch, and SpaceX has added heatshield tile retention and held back extra propellant for the attempt. Three of the 24 Starlink V3 satellites carry cameras to photograph the ship's heat shield from orbit, which is how operators will decide whether the upper stage is fit to come home. Reporting suggests the booster catch comes on launch day and the ship's catch roughly a day later.",
+          "sources": [
+            { "label": "Engadget", "url": "https://www.engadget.com/2350963/spacex-will-attempt-a-starship-double-catch-again-this-weekend/" },
+            { "label": "Drive Tesla", "url": "https://driveteslacanada.ca/news/faa-starship-licence-flight-16-double-catch/" }
+          ]
+        },
+        {
+          "headline": "Super Heavy rolls through Kennedy ahead of the first Florida Starship launch",
+          "summary": "The first Super Heavy built for a Florida launch moved through KSC this week toward Launch Complex 39A, where SpaceX is standing up Starship operations on the Space Coast. Reports put the first Florida flight in January 2027 or early next year. Moving Starship east matters because 39A gives SpaceX higher-inclination options and far better logistics than Starbase for an operational cadence.",
+          "sources": [
+            { "label": "CBS News", "url": "https://www.cbsnews.com/news/spacex-gears-up-for-first-florida-launch-of-giant-starship-super-heavy-rocket/" }
+          ]
+        },
+        {
+          "headline": "Falcon 9 lofts 24 more Amazon Leo satellites",
+          "summary": "SpaceX launched the LF-04 mission at 6:18 a.m. Eastern Friday from Cape Canaveral's Launch Complex 40 after weather delays, carrying 24 satellites for Amazon's Starlink competitor, with a droneship booster recovery. The arrangement remains one of the stranger facts of the industry: Amazon's constellation is being deployed in part by its most direct rival's rocket.",
+          "sources": [
+            { "label": "The News", "url": "https://thenews.com.pk/latest/1428308-spacex-launches-24-amazon-leo-satellites-into-orbit-after-weather-delays" }
+          ]
+        },
+        {
+          "headline": "ULA begins stacking the Atlas V for an uncrewed Starliner-1",
+          "summary": "The first-stage booster is at the pad at Cape Canaveral and about a month of stacking has begun, with NASA announcing a test campaign ahead of a launch now described as no earlier than January 2027. Starliner-1 flies uncrewed as a cargo mission to prove out the post-OFT fixes, with up to three crew rotations to follow once the vehicle is certified. No official launch date has been published.",
+          "sources": [
+            { "label": "Space.com via Yahoo", "url": "https://tech.yahoo.com/science/articles/ula-starts-preparing-atlas-v-130000978.html" },
+            { "label": "Bay News 9", "url": "https://baynews9.com/fl/tampa/space/2026/12/17/nasa-announces-tests-for-boeing-s-starliner-ahead-of-its-january-launch" }
+          ]
+        },
+        {
+          "headline": "Rocket Lab closes the Iridium deal and books a $591M Viasat order",
+          "summary": "The FCC approved Rocket Lab's roughly $8 billion Iridium acquisition on Dec 15, rejecting objections from SpaceX, Ligado and Globalstar, and the deal closed Dec 17 — making Rocket Lab a vertically integrated launch, bus and operator business. Separately it won a $591 million contract to build 160 satellite buses for Equatys, the Viasat and Space42 joint venture. Shares still fell more than 11 percent midweek despite the news and a record 23rd Electron flight of the year.",
+          "sources": [
+            { "label": "Via Satellite", "url": "https://www.satellitetoday.com/finance/2026/12/16/rocket-lab-set-to-close-iridium-acquisition-with-fcc-approval/" },
+            { "label": "Data Center Dynamics", "url": "https://www.datacenterdynamics.com/en/news/fcc-approves-rocket-labs-8bn-deal-to-buy-iridium/" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tech, drones & defense",
+      "items": [
+        {
+          "headline": "Army hands DZYNE a $500M counter-drone contract",
+          "summary": "The Department of War announced a potential $500 million indefinite-delivery contract to DZYNE Technologies for commercial counter-UAS systems, running through December 2029 and drawing 76 bids. The first task order is tiny by comparison — about $865,716 for handheld Dronebuster jammers — which tells you this is a ceiling-setting vehicle to buy fast rather than a committed program of record. Reports differ on whether the announcement landed Dec 17 or Dec 18.",
+          "sources": [
+            { "label": "DefenseScoop", "url": "https://defensescoop.com/2026/12/18/army-500m-contract-dzyne-counter-uas-dronebuster/" },
+            { "label": "GovConWire", "url": "https://www.govconwire.com/articles/dzyne-technologies-army-counter-uas-idiq-jiatf-401" }
+          ]
+        },
+        {
+          "headline": "Motorola's D-Fend wins up to $200M from the Pentagon's counter-drone task force",
+          "summary": "JIATF 401 awarded D-Fend Solutions, a Motorola Solutions subsidiary, a three-year contract with a $200 million ceiling through its C-UAS Marketplace. D-Fend's pitch is cyber-takeover rather than jamming or kinetic defeat — taking control of a drone and landing it, which preserves airspace and spectrum around it. Together with the DZYNE award, the Pentagon is clearly buying a layered counter-UAS stack through fast commercial vehicles.",
+          "sources": [
+            { "label": "Inside Unmanned Systems", "url": "https://insideunmannedsystems.com/motorola-solutions-subsidiary-d-fend-wins-up-to-200-million-counter-drone-contract-from-pentagon-task-force/" },
+            { "label": "Business Wire via Yahoo", "url": "https://finance.yahoo.com/technology/articles/motorola-solutions-strengthens-u-military-193100203.html" }
+          ]
+        },
+        {
+          "headline": "Joby and Archer slip US passenger service to 2027, but Dubai is flying",
+          "summary": "Both companies now target 2027 for initial US passenger operations, and the cause is regulatory rather than technical — a condition attached to the FAA's eVTOL Integration Pilot Program tying early operations to test-pilot flying. Joby completed the first piloted flights between two certified purpose-built vertiports in Dubai on Dec 14, and its stock rose about 9 percent Thursday on that plus a Toyota production alliance. Archer separately holds the UAE regulator's first eVTOL Design Organization Approval.",
+          "sources": [
+            { "label": "AVweb", "url": "https://avweb.com/aviation-news/joby-archer-initial-passenger-ops-2027/" },
+            { "label": "24/7 Wall St.", "url": "https://247wallst.com/investing/2026/12/18/cathie-woods-ark-trimmed-its-joby-stake-in-the-third-quarter-now-the-stock-is-rising-7-alongside-archer-though-its-still-down-73-in-2026/" }
+          ]
+        },
+        {
+          "headline": "Foxconn cooperates with a probe into stolen Nvidia accelerators",
+          "summary": "Taiwanese broadcaster TVBS reported Thursday that nearly 100 Nvidia chips were taken from Ingrasys Technology, a Foxconn subsidiary, and shipped to Hong Kong and mainland China. Foxconn says it is cooperating with investigators. It is a small number against global volumes, but it is a concrete physical-security case landing in the same week Commerce is drafting rules to let chipmakers disable accelerators detected inside China.",
+          "sources": [
+            { "label": "Taipei Times", "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/19/2003869712" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Automotive & motorsport",
+      "items": [
+        {
+          "headline": "Congress sends a Chinese vehicle ban to the president's desk",
+          "summary": "The Connected Vehicle Security Act cleared the Senate by unanimous consent Dec 16 and the House agreed to the amended text Dec 17 on a 405-vote margin, barring vehicles tied to China, Russia, Iran and North Korea through at least 2042. The Senate raised the permitted Chinese corporate ownership threshold from 20 to 25 percent through the end of 2029, and Commerce retains exemption authority. Note that the bill text reportedly does not itself name 2042, so the headline date derives from the sales-ban timeline.",
+          "sources": [
+            { "label": "CNBC", "url": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html" },
+            { "label": "CBS News", "url": "https://www.cbsnews.com/news/congress-chinese-car-ban-connected-vehicle-security-act/" }
+          ]
+        },
+        {
+          "headline": "BYD's Denza Z Racing takes the Nürburgring production EV record",
+          "summary": "The Nürburgring confirmed a 6:50.964 Nordschleife lap on Dec 17, beating the Taycan Turbo GT with Weissach package and Manthey kit by about 4.6 seconds. Frank Stippler drove the tri-motor, 1,582 hp car on road-legal GitiSport e.GTR2 Pro tires; the lap itself was run back on Sept 23. Porsche can still claim a category record for electric executive cars, but the outright production-EV mark has moved to Shenzhen.",
+          "sources": [
+            { "label": "CarNewsChina", "url": "https://carnewschina.com/2026/12/17/byds-denza-z-beats-taycan-turbo-gt-to-become-worlds-fastest-production-ev-at-the-nurburgring/" },
+            { "label": "TimesLIVE", "url": "https://www.timeslive.co.za/motoring/2026-12-17-watch-byds-denza-z-sets-nurburgring-electric-car-record/" }
+          ]
+        },
+        {
+          "headline": "Trump threatens to double the Canadian auto tariff to 50 percent",
+          "summary": "Per industry wire coverage Friday, Trump said he will take the existing 25 percent tariff on Canadian automotive exports to 50 percent if no new deal is reached by Jan 1, and the G20 summit in Florida closed without the US-Mexico interim trade deal many expected. For North American assembly that is a genuine planning problem, because engines, transmissions and stampings cross the border several times before a finished vehicle does.",
+          "sources": [
+            { "label": "OICA", "url": "https://oica.net/oica-5-news-friday-december-18-2026/" }
+          ]
+        },
+        {
+          "headline": "Audi adds the Formula Regional European champion to its F1 programme",
+          "summary": "Audi brought 2026 Formula Regional European champion Emanuele Olivieri into its F1 driver development programme, with a step up to FIA Formula 3 with ART Grand Prix in 2027 alongside Freddie Slater in Formula 2. Building a junior pipeline is the cheap part of a works entry; Mattia Binotto's engine side is the expensive one, with compression ratio, turbocharger and combustion changes all in development for 2027.",
+          "sources": [
+            { "label": "Motorsport Week", "url": "https://motorsportweek.com/2026/12/19/audi-adds-junior-superstar-olivieri-to-its-f1-development-programme" },
+            { "label": "RacingNews365", "url": "https://racingnews365.com/audi-boost-f1-driver-programme-with-champion-signing" }
+          ]
+        },
+        {
+          "headline": "Cadillac keeps Bottas and Pérez for 2027 as Herta's options narrow",
+          "summary": "Cadillac confirmed its experienced pairing for a second season rather than rotating in new talent, a sensible call for a team still building its own power unit for 2030 while running Ferrari engines. Colton Herta has no F1 seat and no full-time IndyCar drive for next year, and a Cadillac reserve offer that reportedly expires if not taken up soon. The team ran Felipe Drugovich and Zhou Guanyu, not Herta, in the Abu Dhabi post-season test.",
+          "sources": [
+            { "label": "Sports Illustrated", "url": "https://www.si.com/racing/formula-1/cadillac-confirm-2027-f1-drivers-uncertainty" },
+            { "label": "The Race", "url": "https://www.the-race.com/formula-1/abu-dhabi-f1-test-line-up/" }
+          ]
+        }
+      ]
+    }
+  ],
+  "engineersCorner": {
+    "headline": "Two satellites bought the margin for a double catch",
+    "body": "Starship Flight 16 carries 24 Starlink V3 satellites instead of the 26 flown on each of the two previous missions. Those two spacecraft are not a payload cut for its own sake — they are propellant margin, traded directly for the delta-v needed to bring both the booster and the upper stage back to the tower on the same flight. It is the clearest recent example of the reusability tax: every kilogram of recovery capability is a kilogram that did not reach orbit, and SpaceX is paying roughly 8 percent of this flight's satellite count for it."
+  },
+  "footnote": "Compiled from public reporting, cross-checked across outlets where direct article access was blocked."
+}
