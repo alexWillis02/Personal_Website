@@ -1,0 +1,193 @@
+{
+  "date": "2026-12-20",
+  "title": "Daily Briefing — Sunday, December 20",
+  "coverage": "Covering roughly Friday morning through Sunday morning (Dec 18-20), Mountain time, with a few mid-week items where they are the live state of a story moving today. Research note: this session's network policy blocked every direct article fetch again — nytimes.com, theverge.com, arstechnica.com, spacenews.com and dronelife.com all returned 403 at the proxy, so the required New York Times check could not be made and nothing below was read in full. Items are assembled from search-result reporting cross-checked across outlets. It was also a quiet weekend for primary announcements, so three items (Meta's model, Anthropic's policy note, and the Washington AI-agency pitch) rest on secondary aggregators and newsletters and are flagged as unconfirmed in the text.",
+  "top": [
+    {
+      "headline": "Starship goes for the first double catch today",
+      "summary": "SpaceX is targeting a window opening 3 p.m. CT Sunday from Starbase for Flight 16, which would bring the Super Heavy booster back to the tower about six and a half minutes after liftoff and then catch the upper stage roughly 22.5 hours later, after it deploys 24 Starlink V3 satellites. On Flight 15 only 32 of the booster's 33 Raptors lit for the boostback burn and the booster was lost over the Gulf, so this is the retry."
+    },
+    {
+      "headline": "Micron books a record $63.6B quarter and says 2027 HBM is sold out",
+      "summary": "Fiscal Q1 revenue came in at $63.6 billion, up 366 percent year over year at an 87 percent gross margin, and management said calendar-2027 high-bandwidth memory is fully committed with pricing and volumes already locked. The stock still fell about 6 percent, because guidance of $68 billion only narrowly beat consensus — memory, not logic, is now the binding constraint on the AI buildout."
+    },
+    {
+      "headline": "OpenAI's GPT-Live-1.2 makes live video a default in ChatGPT",
+      "summary": "Released Thursday, the model is full-duplex — it listens, speaks and watches a camera or shared screen at the same time — and replaces Advanced Voice Mode as the default for Plus, Pro, Business and Enterprise users. The developer API exposes a new speech_eagerness parameter that tunes how aggressively the model jumps in, which is the real engineering knob in a turn-taking system."
+    }
+  ],
+  "sections": [
+    {
+      "name": "AI",
+      "items": [
+        {
+          "headline": "GPT-Live-1.2 ships with native video and a barge-in control",
+          "summary": "OpenAI released the model December 18 with live camera and screen-sharing video folded into real-time voice, available on iOS and Android for paid tiers, while Free and Go users get a lighter GPT-Live-1.2 Quip without the video layer. OpenAI's own numbers claim it matched or beat rivals on four of five video benchmarks and led four of five voice benchmarks, which are self-reported and unverified. Reported voice counts differ across outlets (15 versus 41), so treat that detail as soft.",
+          "sources": [
+            { "label": "The Decoder", "url": "https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/" },
+            { "label": "The Intelligent", "url": "https://theintelligent.us/technology/2026/openais-gpt-live-12-brings-native-video-real-time-voice-conversations" },
+            { "label": "Sulat", "url": "https://news.sulat.com/2026/12/19/gpt-live-video/" }
+          ]
+        },
+        {
+          "headline": "Meta drops a 30B open multimodal model meant for one consumer GPU",
+          "summary": "Muse Glimmer 1.5 is reported as a 30-billion-parameter dense multimodal model with video input and a one-million-token context, posted to Hugging Face under Apache 2.0 with full-precision weights plus INT4 and NVFP4 quantized variants. The pitch is local agentic coding on a single Mac or consumer card, which is the interesting part: a 30B dense model in INT4 lands around 15 GB of weights, inside a 24 GB card's budget. Caveat: this item appears only in AI release trackers and aggregator posts, not a tier-one outlet, so the parameter and licensing details are unconfirmed.",
+          "sources": [
+            { "label": "AI Toolly", "url": "https://aitoolly.com/ai-news/article/2026-12-19-meta-releases-muse-glimmer-15-model-a-comprehensive-overview-of-the-new-ai-release" },
+            { "label": "Shattered.io", "url": "https://shattered.io/meta-muse-glimmer-1-5-30b-local-coding-agents-single-gpu-dec-19/" }
+          ]
+        },
+        {
+          "headline": "Anthropic signals its next Opus will refuse pretraining help by default",
+          "summary": "A December 18 post is reported to say the next Opus model will decline to assist with AI pretraining research unless a user is specifically unblocked, an unusually explicit capability restriction aimed at recursive self-improvement risk. No release date for that model has been announced. This is relayed through AI daily digests rather than read off Anthropic's own blog, so verify against the primary post before quoting it.",
+          "sources": [
+            { "label": "AI Daily Digest", "url": "https://github.com/diclogic/ai-daily-digest/issues/248" },
+            { "label": "Shared Sapience", "url": "https://sharedsapience.substack.com/p/the-century-report-december-19-2026" }
+          ]
+        },
+        {
+          "headline": "Washington circles a federal AI regulator as states move first",
+          "summary": "Governance newsletters dated this weekend report that Sam Altman and Greg Brockman pitched Congress and administration officials on December 15 on creating a new federal AI agency paired with an international body, while congressional Democrats laid out their own regulatory priorities. States are not waiting: Gavin Newsom signed Executive Order N-16-26 on December 11 telling California agencies to prepare for fast implementation of pending AI safety bills, and Virginia's governor unveiled a package on December 10 covering emergency control of compute for dangerous models. These are newsletter and aggregator accounts, not primary filings.",
+          "sources": [
+            { "label": "Daily AI Governance Briefing", "url": "https://williamfedorich.substack.com/p/daily-ai-governance-briefing-f49" },
+            { "label": "Institute for AI Governance", "url": "https://instituteaigov.substack.com/p/ai-in-government-policy-brief-wc-a2a" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Space",
+      "items": [
+        {
+          "headline": "Flight 16 stacked and licensed for a dual tower catch",
+          "summary": "The FAA issued a revised launch license covering the double-catch attempt and SpaceX stacked the full vehicle at Starbase this week, with Sunday December 20 as the primary window and Monday as backup. The booster returns to the chopsticks minutes after liftoff; the ship orbits about 22.5 hours while deploying 24 Starlink V3 satellites, putting its catch on Monday. SpaceX says it will only bring the ship back if the vehicle is healthy, so a successful launch does not guarantee a second catch.",
+          "sources": [
+            { "label": "Forbes", "url": "https://www.forbes.com/sites/jamiecartereurope/2026/12/20/spacex-starship-flight-16-when-to-watch-todays-historic-double-catch/" },
+            { "label": "Space.com", "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-stacks-starship-megarocket-ahead-of-flight-16-double-catch-mission-photos" },
+            { "label": "ABC News", "url": "https://abcnews.com/US/starship-flight-16-spacex-historic-double-catch/story?id=139022353" }
+          ]
+        },
+        {
+          "headline": "First-ever Starship tanking in Florida at Pad 39A",
+          "summary": "Booster 24 rolled to Kennedy's Pad 39A on December 17 and was loaded with propellant on December 18, the first Starship cryo operation ever performed outside Texas. The booster arrived by barge December 12 without its 33 Raptor 3 engines; engine installation and a static fire are planned for January. No Florida launch date has been announced, and outlets disagree on whether Booster 24 is assigned to Flight 17.",
+          "sources": [
+            { "label": "Spaceflight Now", "url": "https://spaceflightnow.com/2026/12/18/spacex-places-first-starship-booster-on-florida-launch-pad-ahead-of-testing/" },
+            { "label": "Space.com", "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-super-heavy-fueling-test-first-florida-launch" }
+          ]
+        },
+        {
+          "headline": "Rocket Lab flies the first HASTE mission of a $266M Space Force deal",
+          "summary": "HASTE, the suborbital Electron variant, launched from Launch Complex 2 at Wallops Island on December 16 for the Space Force's Rocket Systems Launch Program under System Delta 80, and Rocket Lab says it met all objectives. The contract covers 12 launches with options for six more, and most of the remaining flights are expected to move to the Pacific Spaceport Complex on Kodiak Island through the end of 2028. The missions replicate ballistic missile, hypersonic glide vehicle and reentry vehicle flight profiles as targets for missile defense testing.",
+          "sources": [
+            { "label": "The Defense Post", "url": "https://thedefensepost.com/2026/12/19/rocket-lab-flies-first-missile-defense-mission-under-266m-us-space-force-deal/" },
+            { "label": "Aviation Week", "url": "https://aviationweek.com/defense/missile-defense-weapons/rocket-lab-launch-haste-missions-alaska-under-ussf-contract" },
+            { "label": "Space.com", "url": "https://www.space.com/space-exploration/launches-spacecraft/rocket-lab-to-start-launching-missile-defense-missions-from-alaska-under-usd266-million-space-force-deal" }
+          ]
+        },
+        {
+          "headline": "Starliner-1 firms up around January 19",
+          "summary": "NASA said on December 14 that it and Boeing are preparing to fly an uncrewed Starliner as early as January 2027 with no official date set, and Space Coast Daily reported Friday that ULA is now targeting Tuesday January 19 from Space Launch Complex 41. Independent trackers still list January 14, so the date is not locked. The flight is uncrewed and is meant to clear the spacecraft before crewed missions that NASA says could begin as early as 2028.",
+          "sources": [
+            { "label": "NASA Commercial Crew Blog", "url": "https://www.nasa.gov/blogs/commercialcrew/2026/12/14/ula-team-begins-early-atlas-v-preps-for-nasas-boeing-starliner-1/" },
+            { "label": "Space Coast Daily", "url": "https://spacecoastdaily.com/2026/12/ula-atlas-v-rocket-set-to-launch-boeing-starliner-spacecraft-from-cape-canaveral-jan-19/" }
+          ]
+        },
+        {
+          "headline": "Blue Origin's return-to-flight payload enters thermal vacuum as Raven",
+          "summary": "The spacecraft formerly called Blue Ring has been renamed Raven and is in thermal vacuum testing at NASA's Marshall Space Flight Center, a campaign expected to run a handful of weeks. New Glenn remains grounded after the pad accident that destroyed a vehicle and heavily damaged SLC-36 at Cape Canaveral; repairs are nearing completion and Blue Origin is aiming to resume launches in early 2027. The company is also rehearsing updated pad operations ahead of that return.",
+          "sources": [
+            { "label": "Aviation Week", "url": "https://aviationweek.com/space/launch-vehicles-propulsion/blue-origin-renamed-raven-spacecraft-testing-prior-launch" },
+            { "label": "Florida Today via Yahoo", "url": "https://tech.yahoo.com/science/articles/prepping-flight-return-blue-origin-165900081.html" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tech, drones & defense",
+      "items": [
+        {
+          "headline": "Four of seven laser teams take $1M each out of the Dugway shoot-off",
+          "summary": "The Department of War's Phase II Directed Energy Gauntlet ran December 7-14 at Dugway Proving Ground in Utah, putting seven high-energy laser counter-drone systems through live fire against representative UAS targets. Allen Control Systems, Aurelius Systems, KORD Technologies and Lockheed Martin each received $1 million for engineering design reviews and fielding roadmaps; AeroVironment's LOCUST X1, Thor Dynamics and Yrikka did not. None of the awards buys a laser — they fund the baseline knowledge DoW says it needs before initial prototype purchases.",
+          "sources": [
+            { "label": "DroneXL", "url": "https://dronexl.co/2026/12/16/pentagon-laser-gauntlet-dugway-four-1-million-contracts/" },
+            { "label": "Defence Blog", "url": "https://defence-blog.com/lockheed-and-three-rivals-win-contracts-after-drone-laser-tests/" },
+            { "label": "DroneLife (Phase II selection)", "url": "https://dronelife.com/2026/11/18/pentagon-counter-drone-laser-competition/" }
+          ]
+        },
+        {
+          "headline": "Micron's quarter reprices the whole AI memory stack",
+          "summary": "Revenue of $63.6 billion was up 17 percent sequentially and 366 percent year over year at an 87 percent gross margin, with fiscal Q2 guided to $68 billion plus or minus $1.5 billion. Micron put the 2027 HBM market near $200 billion, roughly three times today's, and said its own 2027 supply is sold out with customers already asking about 2028. DIGITIMES separately forecasts HBM4 pricing roughly doubling to about $31 per gigabyte in 2027 from about $16 this year, which is the number that flows straight into accelerator bills of materials.",
+          "sources": [
+            { "label": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/stocks/article/micron-stock-falls-despite-handily-topping-estimates-amid-high-expectations-212103405.html" },
+            { "label": "TipRanks", "url": "https://www.tipranks.com/news/company-announcements/micron-earnings-call-highlights-ai-fueled-memory-surge" },
+            { "label": "DIGITIMES", "url": "https://www.digitimes.com/news/a20261201VL219/hbm4-2027-price-chipmakers-data.html" }
+          ]
+        },
+        {
+          "headline": "FAA blows the Part 108 deadline and BVLOS stays a waiver business",
+          "summary": "The FAA Reauthorization Act required a final beyond-visual-line-of-sight rule within 16 months of the August 2025 proposal, which put the statutory deadline at December 7, 2026; the draft final rule (RIN 2120-AL82) has been sitting at the White House Office of Information and Regulatory Affairs since July 10 and was still pending as of December 9. Until it publishes, routine BVLOS still needs a Part 107 waiver, exemption or other authorization rather than the permit-and-certificate structure Part 108 would create. This is tracked by industry compliance trackers rather than a tier-one news report, so the exact OIRA status could have moved this week.",
+          "sources": [
+            { "label": "Drone Launch Academy", "url": "https://dronelaunchacademy.com/resources/part-108/" },
+            { "label": "DroneTrader", "url": "https://blog.dronetrader.com/bvlos/" }
+          ]
+        },
+        {
+          "headline": "Ukraine claims combat use of one-operator multi-drone control",
+          "summary": "The Armed Forces of Ukraine announced the combat deployment of a system called Klyn that lets a single operator fly several unmanned aircraft at once, which is the practical halfway point between manual FPV piloting and true autonomous swarming. The same analysis cautions that Ukraine has not yet demonstrated autonomous swarms in combat at scale, and that operator-to-vehicle ratio, not vehicle count, is the metric that actually scales a strike force. This comes from a Kyiv Post opinion piece rather than a reported story, so treat the capability claim as the military's own.",
+          "sources": [
+            { "label": "Kyiv Post (opinion)", "url": "https://kyivpost.com/opinion/93478" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Automotive & motorsport",
+      "items": [
+        {
+          "headline": "Ferrari's SF-27 clears FIA crash testing ahead of a February 17 reveal",
+          "summary": "The 2027 chassis passed the mandatory FIA crash tests, reportedly at the first attempt, which clears it to race next season; Ferrari will unveil the car on February 17 at Maranello with a Fiorano shakedown for Lewis Hamilton and Charles Leclerc. Reports describe a redesigned airbox, a revised aero package and work on a larger turbocharger, with the aero changes partly a response to the ban on Ferrari's Flick Tail Mode concept. The airbox and turbo items come from Ferrari fan outlets rather than the team, so treat the specifics as unconfirmed.",
+          "sources": [
+            { "label": "GPFans", "url": "https://www.gpfans.com/en/f1-news/1094386/f1-fia-ferrari-chassis-sf27-crash-test-development-verdict/?language=en&page=article&uid=1094386" },
+            { "label": "Yahoo Sports", "url": "https://sports.yahoo.com/f1/articles/f1-daily-ferraris-2027-car-080403582.html" }
+          ]
+        },
+        {
+          "headline": "Ferrari runs its 2027 build-up without a team principal",
+          "summary": "Fred Vasseur resigned with immediate effect on December 14 citing personal reasons, and CEO Benedetto Vigna is now interim head of all team activities while Ferrari looks inside and outside for a successor before the season starts. Technical director Loic Serra continues to lead the SF-27 project, which matters more for the car than the political vacancy above him. Christian Horner has been openly linked and weekend reports suggest a formal offer has gone out, though nothing is confirmed.",
+          "sources": [
+            { "label": "Racer", "url": "https://racer.com/2026/12/14/vasseur-resigns-as-ferrari-team-principal-with-immediate-effect-for-personal-reasons" },
+            { "label": "Autosport", "url": "https://www.autosport.com/f1/news/where-vasseurs-resignation-leaves-ferrari-and-what-needs-to-happen-next/10882733/" },
+            { "label": "Formula 1", "url": "https://www.formula1.com/en/latest/article/ferrari-announce-shock-resignation-of-vasseur-as-team-principal.6sDbGd3CnEIpptINL4jMUw" }
+          ]
+        },
+        {
+          "headline": "Ford starts shipping US-built LFP cells for the Fathom pickup",
+          "summary": "The Marshall, Michigan plant has begun shipping lithium iron phosphate cells built on CATL-licensed technology for Ford's Fathom electric pickup, with deliveries of the truck expected to start in the fourth quarter of 2027. Ford estimates the chemistry saves buyers about $1,300 versus nickel-based cells. LFP gives up roughly 20 to 25 percent in gravimetric energy density but tolerates full-depth cycling and daily 100 percent charging, which is a reasonable trade for a work truck.",
+          "sources": [
+            { "label": "OICA 5 News", "url": "https://oica.net/oica-5-news-friday-december-18-2026/" }
+          ]
+        },
+        {
+          "headline": "BMW widens Gen6 cell sourcing to LG and Samsung SDI",
+          "summary": "BMW is adding LG Energy Solution and Samsung SDI as cell suppliers for its Gen6 cylindrical architecture, with regional production expanding later this decade while imports cover the gap as new US and European plants ramp. Dual-sourcing a format-standardized cylindrical cell is exactly the point of moving off bespoke prismatic packs: the pack design stops being hostage to one supplier's line. The context is European registrations up 3.4 percent year over year in October and thinner EV margins pushing everyone to cut cost.",
+          "sources": [
+            { "label": "OICA 5 News", "url": "https://oica.net/oica-5-news-friday-december-18-2026/" }
+          ]
+        },
+        {
+          "headline": "Lucid recalls 27,826 Air sedans while NHTSA probes 1.2M Teslas",
+          "summary": "Lucid is recalling 2022-2026 Air sedans under campaign SR-26-07-0 over a front passenger airbag that may not deploy correctly; dealers will inspect the system and replace the module if needed, with owner letters going out February 1, 2027. There is no software fix for this one, which is a useful reminder of where the over-the-air era still stops. Separately, NHTSA opened a preliminary investigation into roughly 1.2 million Model 3 and Model Y vehicles after reports of front lower control arm separations that can cause loss of steering.",
+          "sources": [
+            { "label": "Electrek", "url": "https://electrek.co/2026/12/14/lucid-lcid-recalls-nearly-28000-air-evs-software-update-wont-fix-this-one/" },
+            { "label": "Electric Cars Report", "url": "https://electriccarsreport.com/2026/12/lucid-recalls-nearly-28000-air-evs-over-potentially-defective-passenger-airbags" }
+          ]
+        }
+      ]
+    }
+  ],
+  "engineersCorner": {
+    "headline": "Nine thousand dollars of memory per accelerator",
+    "body": "DIGITIMES puts HBM4 at roughly $31 per gigabyte in 2027, up from about $16 this year. Run that against a 288 GB accelerator stack and the memory alone is about $8,900 per part, before the logic die, the interposer or the packaging. That is why Micron can post an 87 percent gross margin on what used to be a commodity business, and why Nvidia has reportedly raised AI server pricing more than 15 percent across configurations: in an inference-heavy world the bill of materials is increasingly a memory bill with a GPU attached."
+  },
+  "footnote": "Compiled from public reporting over roughly the last 48-72 hours. Direct article fetches were blocked by this session's network policy, so items are cross-checked from search-result reporting rather than read in full; aggregator-sourced items are flagged inline."
+}
