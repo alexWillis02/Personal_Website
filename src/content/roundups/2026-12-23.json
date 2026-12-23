@@ -1,0 +1,173 @@
+{
+  "date": "2026-12-23",
+  "title": "Daily Briefing — Wednesday, December 23",
+  "coverage": "Covering roughly the past 24 hours (Dec 22 into Dec 23, Mountain time). Research note: this session's network policy again blocked every direct article fetch (globenewswire.com failed to resolve, as other hosts did yesterday), and nytimes.com is not reachable by the search tool, so the required New York Times check was made indirectly through Reuters press digests and outlets quoting the NYT. Nothing below was read in full; items are assembled from search-result reporting cross-checked across outlets, and the Nvidia-in-Iranian-drones and SpaceX chip-order stories both rest on anonymous sources in a single NYT report.",
+  "top": [
+    {
+      "headline": "SpaceX catches Ship 43 and completes the first full recovery of an orbital rocket",
+      "summary": "Ship 43 came back to the Starbase tower arms at about 2:45 p.m. Eastern Tuesday, ending a 22.5-hour flight and making Starship Flight 16 the first mission ever to recover both stages of an orbital launch system. The booster had been caught Monday, the first Super Heavy catch in 21 months and the first of a V3 booster; Flight 16 was the last Starship launch of 2026, with 2027 flights moving to Florida."
+    },
+    {
+      "headline": "Nvidia Jetson modules found inside Iranian drones that attacked US forces",
+      "summary": "The New York Times reported that US intelligence recovered partly intact Iranian drones from August strikes and identified Jetson Orin and Jetson Thor modules inside, moved through middlemen in Malaysia, Southeast Asia and China. It landed two days after the House passed export-control legislation 331-0, and immediately split Washington over whether this is an export-control failure or a sanctions-enforcement one."
+    },
+    {
+      "headline": "SpaceX is reportedly lining up roughly $250 billion of Nvidia chips for 2027",
+      "summary": "A New York Times report puts SpaceX's 2027 Nvidia purchases near $250 billion, about a third of Nvidia's projected $700 billion in sales, dwarfing the $25.6 billion it committed to in September. SpaceX's AI unit is said to already run around two million advanced Nvidia GPUs, and the paper reports Nvidia's rebates to SpaceX exceed those of all its other customers combined."
+    }
+  ],
+  "sections": [
+    {
+      "name": "AI",
+      "items": [
+        {
+          "headline": "SpaceX's reported $250 billion Nvidia order would be a third of Nvidia's 2027 revenue",
+          "summary": "The figure comes from a single New York Times report sourced to a person familiar with the plan, not an SpaceX forecast, and it is a later projection distinct from the $25.6 billion SpaceX committed to in September. Context for the scale: SpaceX secured a $40 billion GPU financing commitment from Apollo Global Management in October, and it unveiled the Kyber Galaxy orbital computing platform with Nvidia earlier this month. Nvidia disputed part of the reporting on the discounts it gives SpaceX.",
+          "sources": [
+            { "label": "TipRanks", "url": "https://www.tipranks.com/news/spacex-nvidia-ties-grow-as-spacex-eyes-250b-chip-purchase-in-2027" },
+            { "label": "The Next Web", "url": "https://thenextweb.com/news/nvidia-spacex-rebates-discounts-musk-huang-nyt" }
+          ]
+        },
+        {
+          "headline": "Jensen Huang tells Nvidia staff \"I let you down\" and defends open AI access",
+          "summary": "Huang's year-end letter, sent Monday and reported Tuesday, apologized for personal failings, promised new board oversight plus new compliance, security and intelligence leadership, and said he is \"all in.\" He also defended open AI without naming names, writing that \"Open must also stand for safety,\" as OpenAI and Anthropic both move to gate their most capable models behind vetted-partner programs. The timing was pointed: the letter landed the same week OpenAI opened its Voyager program for restricted access to GPT-Ada.",
+          "sources": [
+            { "label": "Washington Post", "url": "https://www.washingtonpost.com/technology/2026/12/22/huang-tells-deep-regret-end-of-year-letter-nvidia-employees/" },
+            { "label": "NBC News", "url": "https://www.nbcnews.com/business/corporations/jensen-huang-nvidia-year-end-memo-rcna615850" }
+          ]
+        },
+        {
+          "headline": "\"Chain-of-thought forgery\" breaks instruction hierarchy in six frontier models",
+          "summary": "A preprint circulating this week shows that text imitating a model's own reasoning trace, specifically reasoning generated under a legitimate exception and then replayed inside a user message where that exception no longer applies, makes models obey the forged context instead of the system prompt. On eligible IHEval cases, 1,000 tokens of such text produced forgery rates of 76.6 to 93.2 percent across six models. It is a clean demonstration that reasoning traces are untrusted input, not privileged channel, which matters for anyone wiring agents into real systems.",
+          "sources": [
+            { "label": "arXiv", "url": "https://arxiv.org/pdf/2612.29723v1" },
+            { "label": "NVIDIA Research", "url": "https://research.nvidia.com/ai-security/nxdirection-no-execute-along-instruction-direction" }
+          ]
+        },
+        {
+          "headline": "Anthropic's Nasdaq-100 debut turns into a two-day slide",
+          "summary": "Anthropic entered the index Monday under a fast-entry rule, with JPMorgan estimating index funds had to buy roughly $19 billion of stock, and then fell on both Monday and Tuesday for a cumulative drop reported near 13 percent. Coverage tied Tuesday's decline to the AI chip export curbs and a 10-year Treasury yield above 5 percent, with more share unlocks landing through Feb 2. The stock is still up well over 60 percent from its $83 IPO price.",
+          "sources": [
+            { "label": "Quartz", "url": "https://qz.com/anthropic-stock-nasdaq-100-debut-ai-chip-curbs-122226" },
+            { "label": "Benzinga", "url": "https://www.benzinga.com/markets/equities/26/12/64351916/stock-market-today-anthropic-nasdaq-100-debut-chip-equipment-10-year-yield-5" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Space",
+      "items": [
+        {
+          "headline": "Ship 43 caught at the tower: both halves of an orbital rocket recovered on one mission",
+          "summary": "After a 22.5-hour flight, Ship 43 flew back to Starbase and was taken by the chopsticks at roughly T+22:31, completing what SpaceX and NASA both called the holy grail of rocketry. Ship 43 reportedly lost only two of about 19,000 tiles at liftoff, which is the number that actually decides whether a ship is reusable rather than merely survivable. Flight 16 closed out 2026 with five Starship launches, and the next vehicle is expected to fly from Florida, possibly as soon as late January.",
+          "sources": [
+            { "label": "Space.com", "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-ship-upper-stage-chopsticks-catch-starbase" },
+            { "label": "Spaceflight Now", "url": "https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher" }
+          ]
+        },
+        {
+          "headline": "Rocket Lab launches LOXSAT, a NASA-backed test of keeping liquid oxygen liquid in orbit",
+          "summary": "Electron lifted off from Launch Complex 1 in New Zealand at 6:16 p.m. NZDT on Dec 23 and delivered Eta Space's cryogenic fluid management demonstrator to a 450 km orbit on a Rocket Lab Photon bus. The mission is aimed squarely at the hardest unsolved problem in orbital refueling: boil-off, gauging and transfer of cryogens in microgravity, which is the gate on everything from Starship depots to nuclear thermal stages. Rocket Lab still has to commission Photon before Eta Space's nine-month test campaign starts, and no date has been given for first data.",
+          "sources": [
+            { "label": "Rocket Lab", "url": "https://rocketlabcorp.com/missions/launches/loxsat/" },
+            { "label": "Yahoo Finance", "url": "https://finance.yahoo.com/technology/articles/mission-success-rocket-lab-delivers-loxsat-launch-and-spacecraft-063500080.html" }
+          ]
+        },
+        {
+          "headline": "Ariane 6 is still grounded with Europe's next-generation weather satellite aboard",
+          "summary": "ESA's latest word remains that the MetOp-SG-B1 launch is postponed after a technical event affecting the launcher's ground support equipment, with a new date to be announced; the flight has now slipped from Dec 17 to Dec 19 to a Dec 22 window that also did not happen. VA272 would be Ariane 6's eleventh flight, using two P120C solid boosters to put the satellite into an 800 km sun-synchronous polar orbit. Rocket and payload are reported stable and safe, but Europe closes the year without the flight.",
+          "sources": [
+            { "label": "ESA", "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6" },
+            { "label": "Arianespace", "url": "https://newsroom.arianespace.com/mission-va272-ariane-6-launch-rescheduled-for-december-19-2026/" }
+          ]
+        },
+        {
+          "headline": "The SpaceX chip report reframes what Starship is actually for",
+          "summary": "A quarter-trillion dollars of GPUs in a single year is not a launch-company budget, and it arrives alongside Kyber Galaxy and the AI1 orbital data center design SpaceX showed in June. Read together with Flight 16, the reusability milestone stops being an end in itself and becomes the mass-to-orbit economics that orbital compute requires. Worth holding loosely: the number is one newspaper's sourcing, and nothing ties the full $250 billion to space hardware rather than ground data centers.",
+          "sources": [
+            { "label": "Yahoo Finance", "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-spacex-reportedly-draw-closer-124719248.html" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tech, drones & defense",
+      "items": [
+        {
+          "headline": "Nvidia Jetson Orin and Thor modules recovered from Iranian attack drones",
+          "summary": "US officials told the New York Times that modules intended for robotics and autonomous machines were found in partly intact Iranian drones, some modeled on Russia's Molniya design, pulled from attacks on American and allied targets. The diversion route ran through middlemen in Malaysia and Southeast Asia into China, despite a US sales ban on Iran dating to 1995. Commerce is now drafting a rule requiring chipmakers to build location verification into parts, which is the same on-chip attestation idea in the export package Congress just passed.",
+          "sources": [
+            { "label": "The Next Web", "url": "https://thenextweb.com/news/nvidia-chips-iranian-drones-us-forces-nyt" },
+            { "label": "UAS Vision", "url": "https://uasvision.com/2026/12/23/nvidia-chips-powered-iranian-drones-that-attacked-u-s-forces" }
+          ]
+        },
+        {
+          "headline": "The Jetson finding splits Washington on what \"export control\" even covers",
+          "summary": "David Sacks called the report misleading, pointing out that Jetson Orin and Thor are mass-market modules sold on Amazon and eBay and arguing this is a sanctions-enforcement gap, not an advanced-chip control failure. Senator Tom Cotton took the opposite read, calling it a revolting example of why the Export Controls Modernization Act is needed. Both are partly right, which is the actual engineering problem: edge-inference modules cheap enough for a hobby rover are also exactly what you bolt into a one-way attack drone.",
+          "sources": [
+            { "label": "Benzinga", "url": "https://www.benzinga.com/markets/tech/26/12/64397692/david-sacks-slams-misleading-nvidia-iran-drone-report-says-mass-market-jetson-chips-are-available-on-amazon-ebay-this-is-not-an-export-control-failure" },
+            { "label": "Fox News", "url": "https://www.foxnews.com/world/nvidia-chips-found-inside-iranian-drones-used-attack-us-forces-middle-east-report" }
+          ]
+        },
+        {
+          "headline": "Quantum Systems hits an $11 billion valuation, up nearly 40 percent since July",
+          "summary": "The German maker of the Vector and Reliant VTOL surveillance drones extended its Series D on Dec 22, roughly tripling last year's valuation and up from about $8 billion post-money in July, with the round expected to close in early 2027 and an IPO reportedly planned for next year. Reuters highlighted its MOSAIC software platform, which ties drones, sensors and other unmanned systems into one picture, and that is the real asset here rather than any single airframe. European drone valuations are now being set by software and backlog, not by flight hardware.",
+          "sources": [
+            { "label": "DRONELIFE", "url": "https://dronelife.com/2026/12/22/quantum-systems-11-billion-valuation/" },
+            { "label": "Seeking Alpha", "url": "https://seekingalpha.com/news/4685684-german-drone-maker-quantum-systems-reaches-11b-valuation-in-latest-funding-round" }
+          ]
+        },
+        {
+          "headline": "Ukraine contracted 2.3 times more drones in 2026, with interceptors up fivefold",
+          "summary": "Ukraine's Defence Procurement Agency said Tuesday it contracted more than 2.3 times as many drones as last year, with interceptor-drone contracts rising roughly fivefold and bomber drones, ground robots and electronic warfare systems all tripling. The fivefold interceptor number is the one to watch: it is the clearest market signal yet that drone-on-drone intercept, not guns or missiles, is becoming the default counter-UAS layer. Everything about that mission favors cheap airframes with good seekers and good autonomy, which is a software and sensor problem more than an aero one.",
+          "sources": [
+            { "label": "Kyiv Independent", "url": "https://kyivindependent.com/ukraine-more-than-doubles-drone-procurement-over-2026/" },
+            { "label": "Ukraine MoD", "url": "https://mod.gov.ua/en/news/ukraine-drone-procurement-doubled-2026" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Automotive & motorsport",
+      "items": [
+        {
+          "headline": "Audi will raise its F1 compression ratio for 2027, worth about 0.15 s a lap",
+          "summary": "Mattia Binotto told The Race that Audi ran its 2026 engine below the permitted 16:1 compression ratio, because the FIA checked compression cold as well as hot and Audi built in margin. For 2027, Article C5.4.3 drops the cold test and measures at 130 degrees C only, letting Audi run right at the limit for up to 5 kW, which he estimates at roughly 0.15 seconds per lap. Mercedes has argued the trick was only worth 1 to 2 bhp; a mid-season turbo revision is also coming, with the full engine, hybrid and gearbox redesign held for 2028.",
+          "sources": [
+            { "label": "The Race", "url": "https://www.the-race.com/formula-1/audi-to-exploit-f1-forgotten-tech-trick-for-2027/" },
+            { "label": "GrandPrix.com", "url": "https://www.grandprix.com/news/audi-plans-higher-engine-compression-ratio-for-2027.html" }
+          ]
+        },
+        {
+          "headline": "F1 weighs a two-customer cap on engine supply for the 2030 V8 era",
+          "summary": "Autosport reports the championship is considering limiting each manufacturer to two engine supply agreements including its own works team, which would force Mercedes to choose among its current customers. It sits alongside the FIA's agreed-in-principle framework for turbocharged V8s with reduced hybrid assistance from 2030, with the definitive regulations still needing World Motor Sport Council approval. Reporting still conflicts on displacement, with sources citing both 2.1 and 3.0 litres, so treat the capacity figure as unsettled.",
+          "sources": [
+            { "label": "GrandePremio", "url": "https://grandepremio.com/en/f1/f1-considers-two-team-engine-supply-limit-for-2030-as-mercedes-faces-customer-dilemma/" },
+            { "label": "RaceFans", "url": "https://www.racefans.net/2026/11/20/f1-has-agreement-in-principle-to-ditch-2026-engines-after-just-four-seasons/" }
+          ]
+        },
+        {
+          "headline": "Porsche confirms the 718 GTS badge for the electric Boxster, premiering Feb 23",
+          "summary": "A teaser shows the 718 GTS badge on the charging flap, confirming Porsche is keeping the 718 name and launching with a GTS trim at a world premiere on February 23, 2027. The electric Boxster goes rear-drive only with a single rear motor in two outputs, with the GTS expected under three seconds to 62 mph. Porsche ruled out continuing high-performance petrol Boxster and Cayman models alongside it at its October capital markets day, so this is the whole mid-engine line's future.",
+          "sources": [
+            { "label": "evo", "url": "https://www.evo.co.uk/porsche/cayman/203666/porsches-new-electric-boxster-has-a-name-718-gts" },
+            { "label": "PistonHeads", "url": "https://www.pistonheads.com/news/ph-germancars/porsche-confirms-718-gts-badge-for-boxster-ev/52060" }
+          ]
+        },
+        {
+          "headline": "Capital One buys Cars.com for $993 million as the EV retreat gets tallied",
+          "summary": "Capital One will pay $17 a share in cash, a 32.5 percent premium that values the business near $1.37 billion including debt, to pair Cars.com's 24 million monthly users and roughly 20,000 dealers with its Auto Navigator tools, closing in Q1 2027. It lands as 2026 year-end wrap-ups put US EV sales down about 24 percent, with GM taking $7.6 billion in EV charges and indefinitely suspending its next-generation electric trucks and Ford booking about $19.5 billion in mostly EV-related charges. The money is moving from building EVs to owning the transaction.",
+          "sources": [
+            { "label": "Banking Dive", "url": "https://www.bankingdive.com/news/capital-one-acquires-cars-com-993m-auto-dealer-finance/886430/" },
+            { "label": "Electrek", "url": "https://electrek.co/2026/12/22/2026-ev-year-us-gave-up/" }
+          ]
+        }
+      ]
+    }
+  ],
+  "engineersCorner": {
+    "headline": "Two tiles out of nineteen thousand",
+    "body": "Ship 43 reportedly shed only two of roughly 19,000 heat shield tiles at liftoff and still came home to the tower, which is a tile retention rate of about 99.99 percent. That is the number that separates a reusable vehicle from a survivable one: a ship can land with a dozen tiles missing, but it cannot be turned around in days unless almost nothing comes off in the first place. Compare the Shuttle, which routinely came back needing hundreds of tile repairs and turned a 10-day mission into months of refurbishment."
+  },
+  "footnote": "Compiled from public reporting over roughly the past 24 hours. Direct article fetching was blocked by this session's network policy, so items were cross-checked across search results rather than read in full."
+}
