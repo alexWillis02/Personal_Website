@@ -1,0 +1,204 @@
+{
+  "date": "2026-12-27",
+  "title": "Daily Briefing — Sunday, December 27",
+  "coverage": "Covering roughly the past 24 hours (Dec 26 into Dec 27, Mountain time), stretched to about 72 hours in the automotive and motorsport section, where the holiday week produced very little original reporting. Research note: this session's network policy again blocked every direct article fetch — reuters.com was refused and blogs.nasa.gov would not resolve, so blogs.nasa.gov and the other outlets below have to be allowed in the session's network settings before anything can be read in full. Nothing here was read as a complete article; items are assembled from search-result reporting cross-checked across outlets, with primary sources linked where they exist. nytimes.com is not reachable either, so the required NYT check was made through outlets relaying its reporting. Stories carried on Dec 25 and 26 — the chip bill's passage, the New York data-center law, the JIATF-401 counter-drone handbook, Starship Flight 16, Toyota's solid-state timeline — are not repeated except where today added a genuinely new fact.",
+  "top": [
+    {
+      "headline": "The second ISS repair spacewalk is underway, and this one has to get the pump off",
+      "summary": "Anil Menon and Joshua Kutryk went out the hatch at 7:14 a.m. EST today to finish removing the failed Loop B ammonia pump module and install the spare if time allows. Christmas Eve's attempt ran six hours and 20 minutes and ended with the old pump still bolted to the truss after a jammed spool positioning device stopped work on the fourth quick-disconnect."
+    },
+    {
+      "headline": "Japan commits a ¥160 trillion public-private plan to chips, AI and robots",
+      "summary": "The cabinet approved its Growth Strategy Execution Plan on Dec 25, with roughly ¥39.4 trillion of the five-year total aimed at semiconductors and a target of starting 2-nanometer mass production in the second half of fiscal 2027. It also sets a goal of 350,000 AI robots in use by 2030 and promises quarterly progress audits, though about ¥20 trillion sits in a special account that still needs legislation."
+    },
+    {
+      "headline": "A Ukrainian interceptor drone killed a jet-powered Geran-5 head-on at 420 km/h",
+      "summary": "F-Drones says its LITAVR interceptor, flown by the 115th Separate Mechanized Brigade, hit a jet Geran-5 travelling about 420 km/h at roughly 2 km altitude and released footage of the engagement. Head-on geometry is the whole trick: it removes the requirement that an interceptor be faster than its target, which is what made cheap propeller interceptors viable against jet drones this year."
+    }
+  ],
+  "sections": [
+    {
+      "name": "AI",
+      "items": [
+        {
+          "headline": "Ant Group open-weights a 560B multimodal MoE under MIT, and it will not fit on your GPU",
+          "summary": "inclusionAI published Ling-3.3-flash to Hugging Face and ModelScope under the MIT license — 560 billion total parameters with 25 billion active per token, a 1,048,576-token context window, and native text, image and video input. The practical catch is the hardware: the weights ship FP8-only at roughly 567 GB with no smaller build, and serving recipes start at eight 141 GB-class GPUs. The claimed Artificial Analysis Intelligence Index score of 41, up from 30 for Ling-3.2-flash, is self-reported and not yet independently listed.",
+          "sources": [
+            { "label": "Emergent", "url": "https://emergent.sh/news/inclusionai-releases-ling-3-3-flash-moe-model" },
+            { "label": "AlphaSignal", "url": "https://alphasignal.ai/model/ant-group-s-ling-3-3-flash-packs-560b-parameters-into-a-1m-token-open-model" },
+            { "label": "AI Weekly", "url": "https://aiweekly.co/alerts/inclusionais-ling-33-flash-560b-moe-25b-active-1m-context" }
+          ]
+        },
+        {
+          "headline": "Five days to the chip bill deadline and still no signature",
+          "summary": "The Export Controls Modernization Act, which passed the House 331-0 after a unanimous Senate vote, reached the President's desk with a sign-or-veto deadline of January 1. He told NBC News on Dec 24 he intends to sign it, but as of today nothing has been signed, so the location-verification mandate on advanced AI chips and the ban on Blackwell-class sales to China remain prospective. Reuters reports Beijing is weighing broader rare-earth export curbs, possibly an outright ban, in response.",
+          "sources": [
+            { "label": "Forbes", "url": "https://www.forbes.com/sites/siladityaray/2026/12/23/china-reportedly-weighs-rare-earth-export-ban-as-trump-expresses-doubts-about-ai-chip-bill/" },
+            { "label": "Fox News", "url": "https://www.foxnews.com/politics/china-turn-us-chip-crackdown-against-americas-military-cutting-rare-earths" },
+            { "label": "CNBC", "url": "https://www.cnbc.com/2026/12/23/briefing-room-nvidia-credit-trump-chip-bill.html" }
+          ]
+        },
+        {
+          "headline": "The power answer for data centers is turning out to be squeezing old reactors harder",
+          "summary": "EIA data says US nuclear operators plan to add more than 1 GW of capacity through uprates by 2034, driven by data-center demand — against 2,740 MW added by uprates across the whole 2008-2025 period. The largest single project reported in PJM is Vistra's Perry plant in Ohio, going up 213 MW, or 16 percent, by July 2031. Vistra's own filings tie 2,609 MW of Meta power purchase agreements to PJM nuclear plants, including the Perry uprate plus 80 MW at Davis-Besse and 140 MW at Beaver Valley.",
+          "sources": [
+            { "label": "Data Center Dynamics", "url": "https://www.datacenterdynamics.com/en/news/eia-data-center-demand-drives-planned-1gw-expansion-of-us-nuclear-capacity-through-uprates/" },
+            { "label": "Daily Caller", "url": "https://dailycaller.com/2026/12/26/nuclear-uprates-data-centers-eia-vistra-perry-meta-constellation/" },
+            { "label": "Vistra 10-Q (SEC)", "url": "https://www.sec.gov/Archives/edgar/data/0001692819/000169281926000025/vistra-20260930.htm" }
+          ]
+        },
+        {
+          "headline": "A per-kilowatt-hour tax on AI data centers is now a live proposal",
+          "summary": "The Tax AI Data Centers Act, introduced Dec 15 by Senators Warren and Blunt Rochester with Representative Schneider, would levy 10 cents per kWh on facilities with 20-500 MW peak demand and 20 cents above 500 MW, indexed to inflation, with utilities reporting peak and total consumption to Treasury. The Yale Budget Lab puts the ten-year take above $440 billion. It is a proposal rather than law, and Virginia's existing 1.1-cent-per-kWh data-center tax is roughly a tenth the proposed federal floor.",
+          "sources": [
+            { "label": "Bisnow", "url": "https://www.bisnow.com/news/national/data-center/democrats-propose-new-tax-on-data-center-energy-use" },
+            { "label": "TechRadar Pro", "url": "https://www.techradar.com/pro/progress-cannot-come-without-guardrails-and-expectations-the-ai-industry-carries-their-weight-democrats-want-to-tax-the-electricity-used-by-ai-data-centers-to-try-and-raise-more-than-usd440-billion-to-help-workers-and-communities" },
+            { "label": "CBS News", "url": "https://www.cbsnews.com/news/democrats-ai-data-center-tax-utility-bills/" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Space",
+      "items": [
+        {
+          "headline": "US Spacewalk 103: out the hatch at 7:14 a.m. EST to finish the pump swap",
+          "summary": "Menon and Kutryk are outside now to pull the failed Loop B pump module and install the spare if the timeline holds. The Christmas Eve EVA got two of four ammonia quick-disconnects and three of five electrical connectors free before a stuck spool positioning device halted the fourth line, so the old unit is still attached. NASA says the seven-person crew is safe and Loop A is operating normally, and it is holding US Spacewalk 104 in reserve if a third outing is needed.",
+          "sources": [
+            { "label": "NASA Space Station Blog", "url": "https://www.nasa.gov/blogs/spacestation/2026/12/24/spacewalkers-exit-station-to-replace-faulty-pump-with-spare/" },
+            { "label": "Phys.org", "url": "https://phys.org/news/2026-12-astronauts-spacewalk-iss-cooling.html" },
+            { "label": "Free Malaysia Today", "url": "https://www.freemalaysiatoday.com/category/world/2026/12/27/iss-astronauts-undertake-second-spacewalk-to-replace-cooling-pump" }
+          ]
+        },
+        {
+          "headline": "Falcon 9 ends a 57-day dedicated Starlink gap with a tenth flight for B1095",
+          "summary": "A Falcon 9 lifted off from Vandenberg's SLC-4E at 2:28 p.m. Pacific on Dec 26 with 27 Starlink V2 Mini Optimized satellites, deploying them a little over an hour later. The flight came three days after an aircraft strayed into the launch area and forced a countdown stop on Dec 23, and it was the first dedicated Starlink mission since Oct 30. Booster B1095 flew for the tenth time and landed on Of Course I Still Love You; note that Spaceflight Now labels the mission Starlink 15-27 while most outlets call it Group 15-21.",
+          "sources": [
+            { "label": "Spaceflight Now", "url": "https://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays/" },
+            { "label": "Tesla North", "url": "https://teslanorth.com/2026/12/26/spacex-falcon-9-starlink-launch-resumes-december-26/" },
+            { "label": "KeepTrack", "url": "https://keeptrack.space/x-report/spacex-brief-2026-12-27" }
+          ]
+        },
+        {
+          "headline": "New Glenn's return to flight slips to January, and concrete is the constraint",
+          "summary": "Blue Origin had targeted a return before the end of 2026 after the May 28 pad explosion, but reporting now points to January 2027, with one tracker giving a Jan 16-31 window. The binding constraint is the LC-36 rebuild rather than regulatory clearance — the FAA's May action covered the earlier NG-3 second-stage mishap and authorized return to flight subject to licensing. Root cause is still muddy in public reporting: one account points to a BE-4 main oxygen valve fault, another to the first stage's aft section.",
+          "sources": [
+            { "label": "FOX 35 Orlando", "url": "https://www.fox35orlando.com/news/blue-origin-targets-return-flight-years-end-after-new-glenn-launch-pad-explosion" },
+            { "label": "KeepTrack", "url": "https://keeptrack.space/deep-dive/new-glenn-lc36-recovery" },
+            { "label": "Wikipedia: 2026 New Glenn rocket explosion", "url": "https://en.wikipedia.org/wiki/2026_New_Glenn_rocket_explosion" }
+          ]
+        },
+        {
+          "headline": "Nvidia's space-rated rack is the number to watch in the orbital compute story",
+          "summary": "Behind the unconfirmed New York Times report that SpaceX ordered roughly $250 billion of Nvidia chips for 2027 delivery sits a concrete piece of hardware: Kyber Galaxy, a space-qualified Vera Rubin NVL72 built with SpaceX, carrying 72 Rubin GPUs and 36 Vera CPUs per rack. The FCC has authorized the Starmind constellation at up to 1 million satellites with the first required in orbit by 2033. Independent cost work is less flattering — aerospace engineer Andrew McCalip put a 1 GW orbital data center over five years at $51.1 billion against $15.9 billion on the ground, before chips.",
+          "sources": [
+            { "label": "The Inference", "url": "https://theinference.org/article/spacex-reportedly-ordered-250-billion-of-nvidia-chips-for-2027-about-a-third-of-nvidia-s-sales" },
+            { "label": "Washington Times", "url": "https://www.washingtontimes.com/news/2026/dec/2/spacex-eyes-nvidia-advanced-ai-chips-orbital-data-centers/" },
+            { "label": "The Motley Fool", "url": "https://www.fool.com/investing/2026/12/02/what-we-now-know-about-spacex-s-space-data-centers/" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tech, drones & defense",
+      "items": [
+        {
+          "headline": "Japan's ¥160 trillion plan puts ¥39.4 trillion behind chips and a 2nm date on the calendar",
+          "summary": "The cabinet's Growth Strategy Execution Plan, approved Dec 25, allocates ¥39.4 trillion over five years to semiconductors with at least ¥3.9 trillion from the state, targeting 2-nanometer mass production in the second half of fiscal 2027. Physical AI gets a ¥4.6 trillion five-year estimate and the robot goal is 350,000 AI robots deployed by 2030. Figures beyond the chip allocation vary a lot between outlets, and roughly ¥20 trillion of the state money sits in a special account that still requires legislation.",
+          "sources": [
+            { "label": "Unite.AI", "url": "https://www.unite.ai/japans-cabinet-approves-five-year-ai-and-chip-investment-plan/" },
+            { "label": "VLSI Korea", "url": "https://www.vlsi.kr/en/japan-semiconductor-39-4-trillion-yen-growth-plan-en/" }
+          ]
+        },
+        {
+          "headline": "LITAVR takes a jet Geran-5 head-on, and the cost curve keeps bending Ukraine's way",
+          "summary": "F-Drones reports its LITAVR interceptor downed a jet-powered Geran-5 flying about 420 km/h at roughly 2 km altitude, flown by the Prybultsi unit of the 115th Separate Mechanized Brigade, with footage released. It follows a Dec 8 Defense Ministry claim of a head-on kill by a Perennial Autonomy AI-guided interceptor, where the ministry explicitly noted head-on geometry removes the need for the interceptor to be much faster than its target. Separately, Russia fired ballistic missiles and 73 drones at 10 regions within an hour of the Christmas ceasefire expiring; Ukraine's air force says it downed 56 of the 73.",
+          "sources": [
+            { "label": "The Defense Post", "url": "https://thedefensepost.com/2026/12/27/ukrainian-litavr-interceptor-downs-jet-powered-geran-5-flying-at-420-km-per-hour/" },
+            { "label": "Kyiv Independent", "url": "https://kyivindependent.com/ukraine-war-latest-ukraine-says-ai-guided-interceptor-drone-downed-russian-jet-powered-geran-5-in-head-on-strike/" },
+            { "label": "Forbes", "url": "https://www.forbes.com/sites/davidhambling/2026/12/23/how-ukraine-blunted-russias-jet-drone-attacks-in-2026/" }
+          ]
+        },
+        {
+          "headline": "Part 108 cleared review but still is not a rule, three weeks past its statutory deadline",
+          "summary": "The FAA's BVLOS final rule, RIN 2120-AL82, has been at OIRA since July 10 and blew through its statutory December 7 deadline. One account says OIRA cleared it on Dec 22, but as of Dec 25 nothing had been published or placed on public inspection in the Federal Register and no effective date exists. Until it takes effect, every beyond-visual-line-of-sight operation still runs on a Part 107 waiver, exemption or other authorization — which is the practical constraint on anyone trying to scale a UAV program past one observer per aircraft.",
+          "sources": [
+            { "label": "Babbar Ops", "url": "https://www.babbarops.com/faa-part-108-bvlos-public-safety" },
+            { "label": "Sky.Trade", "url": "https://sky.trade/articles/part-108-bvlos-final-rule-stuck" },
+            { "label": "UAShield", "url": "https://uashield.com/guides/part-108-bvlos-status" }
+          ]
+        },
+        {
+          "headline": "Memory spot prices are falling while contract prices go the other way",
+          "summary": "DDR5 16Gb spot prices dropped 16 percent between Oct 28 and Dec 18 even as Samsung and SK hynix stretched maximum contract terms from five years to seven and Samsung locked roughly 70 percent of capacity out to 2030. The divergence is the thing to watch: Q1 2027 contract prices will show whether the long-term deals have decoupled from the spot market entirely. On the foundry side TSMC is reported to be raising 2nm, 3nm and 5nm prices 5-10 percent from Q1 2027 at about 97 percent utilization, with Samsung's SF4 and SF5 up as much as 15 percent and 8nm up nearly 10.",
+          "sources": [
+            { "label": "VLSI Korea", "url": "https://www.vlsi.kr/en/weekly-silicon-2026-12-27-en/" },
+            { "label": "Chip Dispatch", "url": "https://chipdispatch.com/articles/tsmc-plans-5-to-10-advanced-node-price-hike-from-q1" },
+            { "label": "Digital Today", "url": "https://www.digitaltoday.co.kr/en/view/144086/landmark-memory-boom-keeps-supply-tight-into-next-year" }
+          ]
+        },
+        {
+          "headline": "Humanoid silicon gets a supplier deal, and Figure gets a dare",
+          "summary": "Renesas and Atom signed a humanoid robot chip agreement on Dec 24, starting with evaluation of an existing 2024-generation processor rather than new silicon, with no date given for purpose-built parts or mass production. Meanwhile Figure's Brett Adcock said on Dec 24 that the company's fleet runs fully autonomously on its Helix model, and agreed to an eight-hour autonomous livestream after a public challenge from robotics veteran Scott Walter. No date has been set for that demonstration, and no success or error rates have been published.",
+          "sources": [
+            { "label": "Tech Times", "url": "https://techtimes.com/articles/333009/20261225/renesas-atom-sign-humanoid-robot-chips-deal-starting-2024-processor.htm" },
+            { "label": "Startup Fortune", "url": "https://startupfortune.com/figure-has-400-humanoid-robots-loading-dishwashers-and-learning-as-a-fleet" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Automotive & motorsport",
+      "items": [
+        {
+          "headline": "GAC can build 60Ah solid-state cells and still will not put them in a car",
+          "summary": "GAC said on Dec 25 it has achieved continuous production of all-solid-state pouch cells above 60Ah, with pilot-line areal capacity above 7.7 mAh/cm² using a dry cathode process — then dropped its target of small-batch vehicle trials by late 2026 with no replacement date. The stated reason is the honest one: cycle life and cell consistency remain below automotive-grade mass-production requirements. It is a useful counterweight to Toyota's 2027-2028 launch talk, because capacity per cell was never the hard part.",
+          "sources": [
+            { "label": "CarNewsChina", "url": "https://carnewschina.com/2026/12/25/gac-solid-state-battery-drops-2026-target/" },
+            { "label": "Interesting Engineering", "url": "https://interestingengineering.com/energy/china-gac-60-ah-solid-state-battery-ev" }
+          ]
+        },
+        {
+          "headline": "Xiaomi passes half a million SU7 deliveries",
+          "summary": "Xiaomi confirmed today that cumulative deliveries of its SU7 electric sedan have crossed 500,000 units, a notable number for a company that delivered its first car in 2024. It lands in the middle of a Chinese price war that regulators have been trying to cool, having summoned BYD, Geely and Xiaomi executives to Beijing over aggressive discounting. The industry association has called the latest round of cuts a price-war panic that is compressing margins further.",
+          "sources": [
+            { "label": "MENAFN", "url": "https://menafn.com/1112168316/Xiaomi-Exceeds-500000-Units-Delivered-As-Its-EV-Sales-Climb" },
+            { "label": "NextFin", "url": "https://www.nextfin.ai/en/articles/127165" }
+          ]
+        },
+        {
+          "headline": "Five days to a 50 percent Canadian auto tariff, and still no executive order",
+          "summary": "The threatened increase from 25 to 50 percent on Canadian cars, trucks and parts is dated January 1, but no executive order has been issued and the whole thing still rests on an August social media post. Ambassador Pete Hoekstra said on Dec 17 the deadline could slip if talks progress, and Trade Representative Jamieson Greer declined to confirm January 1 as firm. Carney's price for a deal is lifting the separate Section 338 duties already in place under Proclamation 11048; USMCA-qualifying vehicles currently pay 25 percent only on non-US content.",
+          "sources": [
+            { "label": "Autoblog", "url": "https://www.autoblog.com/news/trumps-50-auto-tariff-threat-puts-2027-car-prices-at-risk" },
+            { "label": "CNBC", "url": "https://www.cnbc.com/2026/08/24/trump-canada-auto-tariffs-trade-war.html" },
+            { "label": "Hashtag Investing", "url": "https://www.hashtaginvesting.com/blog/canada-faces-potential-50-auto-tariffs-on-january-1-as-ottawa-pursues-an-interim-trade-agreement" }
+          ]
+        },
+        {
+          "headline": "The 2027 F1 launch calendar firms up, and Ferrari's SF-27 passes crash tests first time",
+          "summary": "Williams opens with the FW50 on February 8 in London for its 50th anniversary, Ferrari presents the SF-27 on February 17 in Maranello with an immediate Fiorano shakedown for Hamilton and Leclerc, Alpine's A527 shares that date in Milan, and a joint Milan presentation follows on February 18. Pre-season testing is four days in Bahrain, February 24-27, with the opener on March 14. Ferrari's SF-27, under technical director Loic Serra, is reported to have passed its FIA crash tests at the first attempt — a meaningful result in the first year of a new chassis and power unit formula, though launch-day cars are often not final specification.",
+          "sources": [
+            { "label": "PlanetF1", "url": "https://www.planetf1.com/news/f1-2027-car-launch-milan-event-pre-season-testing-bahrain" },
+            { "label": "F1inGenerale", "url": "https://f1ingenerale.com/en/formula-1-news/ferrari-sf-27-passes-key-fia-crash-tests-2027/" },
+            { "label": "GrandePremio", "url": "https://grandepremio.com/en/f1/f1-2027-car-launch-dates-when-will-ferrari-alpine-williams-and-every-team-reveal-their-new-cars/" }
+          ]
+        },
+        {
+          "headline": "Dakar starts in Portugal in 13 days, and Formula E's Gen4 debut moves to Mexico City",
+          "summary": "The 49th Dakar runs January 9-23, relocated out of Saudi Arabia, opening with a 129 km prologue at Loulé in the Algarve before 11 Moroccan stages and a Marrakech finish, totalling 4,341 km of special stages across 12 stages with a rest day in Agadir. Aston Martin Racing enters three Prodrive-built Dreadnoughts for Fernando Alonso with co-driver Marc Coma, Sébastien Loeb and Lucas Moraes. Formula E, meanwhile, postponed its Jeddah double-header to April 16-17 over regional conflict, handing the Gen4 car's competitive debut to Mexico City on January 16.",
+          "sources": [
+            { "label": "Aston Martin", "url": "https://www.astonmartin.com/en/our-world/news/2026/11/17/aston-martin-racing-embarks-on-pioneering-debut-at-dakar-2027" },
+            { "label": "Motorsport.com", "url": "https://www.motorsport.com/dakar/news/dakar-rally-moves-2027-event-out-of-saudi-arabia-new-location-to-be-announced/10868272/" },
+            { "label": "RacingNews365", "url": "https://racingnews365.com/dakar-rally-confirms-new-2027-host-after-move-away-from-saudi-arabia" }
+          ]
+        }
+      ]
+    }
+  ],
+  "engineersCorner": {
+    "headline": "Head-on interception deletes the thrust-to-weight problem",
+    "body": "The LITAVR kill today was on a Geran-5 doing about 420 km/h. A tail-chase interceptor has to exceed that, which means a jet or a very expensive propeller aircraft, and the cost-per-kill goes the wrong way immediately. Head-on, closing velocity is the sum of both airspeeds, so a 150 km/h interceptor meeting a 420 km/h target closes at 570 km/h and needs only enough control authority to put itself in the right cubic metre of sky at the right instant. The engineering burden moves off the airframe and onto detection, cueing and terminal guidance — which is exactly where cheap compute and AI seekers are improving fastest, and why Ukraine's interceptors got cheaper this year while Russia's targets got faster."
+  },
+  "footnote": "Compiled from public reporting on December 27, 2026. Direct article fetches were blocked by this session's network policy, so items are based on search-result reporting cross-checked across outlets rather than full-text reads; figures attributed to single sources are flagged as such."
+}
