@@ -1,0 +1,274 @@
+{
+  "date": "2026-12-28",
+  "title": "Daily Briefing — Monday, December 28",
+  "coverage": "Covering roughly the past 24 to 48 hours (Dec 26 into Dec 28, Mountain time), stretched toward 72 hours in the automotive and motorsport section, where the holiday week produced almost no original reporting. Research note: as on recent days, this session's network policy blocked every direct article fetch — spacenews.com and space.com would not resolve, and nytimes.com is refused to our user agent outright — so nothing below was read as a full article. Items are assembled from search-result reporting cross-checked across outlets, with primary sources (nasa.gov, spacex.com, formula1.com) linked where they exist. The required NYT check could not be made directly; it was attempted through outlets relaying NYT reporting and returned nothing new inside the window. To read full articles in future runs, spacenews.com, space.com, nasaspaceflight.com and reuters.com need to be allowed in the session's network settings.",
+  "top": [
+    {
+      "headline": "The AI chip export law takes effect Jan 1 — without a presidential signature",
+      "summary": "Trump said on Dec 27 that he will not sign the Export Controls Modernization Act of 2026, calling it \"hostile and insulting\" to China, but will let it become law anyway on January 1. The bill passed the House 331-0 after a weekend Senate vote and creates two licensing tiers that would deny export requests for Nvidia's Blackwell-class parts to countries of concern."
+    },
+    {
+      "headline": "Artemis III hardware reaches the pad for the first time",
+      "summary": "NASA began rolling the Artemis III \"short stack\" — core stage plus twin solid rocket boosters, no upper stage — out to Launch Pad 39B on Dec 28, a roughly four-mile crawl ahead of a cryogenic tanking test whose coverage is set for Jan 6. The mission's no-earlier-than target remains June 2027."
+    },
+    {
+      "headline": "Google locks Gemini out of code-breaking, completing the frontier-lab sweep",
+      "summary": "Google DeepMind said on Dec 27 it has begun rolling out safeguards on its newest Gemini models to block their use for breaking widely used cryptography, following Anthropic and OpenAI. Cryptographers immediately noted the obvious problem: a filter cannot reliably tell an attacker from a defender doing the same math."
+    }
+  ],
+  "sections": [
+    {
+      "name": "AI",
+      "items": [
+        {
+          "headline": "Google blocks Gemini from breaking \"widely used cryptography\"",
+          "summary": "Google DeepMind said on Dec 27 that safeguards are rolling out on its newest Gemini models, Carbon and Neon, to refuse code-breaking work; Gemini will still write ordinary software. A more explicit ban is slated for the Generative AI Prohibited Use Policy update drafted for Jan 5, 2027. The context is sharper than the policy language suggests: Anthropic and OpenAI have said unreleased models found weaknesses in some of the cryptography securing the internet, and the NSA reportedly asked all three labs to pause cryptography research and plans to require security clearances for researchers in the area.",
+          "sources": [
+            {
+              "label": "24/7 Wall St.",
+              "url": "https://247wallst.com/investing/2026/12/28/after-openai-and-anthropic-google-locks-gemini-out-of-code-breaking/"
+            },
+            {
+              "label": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/technology/article/google-follows-anthropic-in-blocking-ai-from-breaking-widely-used-cryptography-141222884.html"
+            }
+          ]
+        },
+        {
+          "headline": "Export Controls Modernization Act becomes law by default on January 1",
+          "summary": "Trump said on Dec 27 he will let the bill become law without signing it, the constitutional path when a president neither signs nor vetoes. The package folds in the Overwatch Act, Remote Access Security Act, Chip Security Act, Match Act and Blade Act, and splits AI chip exports into \"restricted\" categories that deny advanced processors like Blackwell and \"covered\" categories that exempt weaker parts. Note that earlier reporting on Dec 25 said he would sign it, so the sources conflict; China has promised to \"resolutely\" protect its companies either way.",
+          "sources": [
+            {
+              "label": "NBC News",
+              "url": "https://www.nbcnews.com/business/economy/house-passes-ai-chip-export-limits-trump-nvidia-rcna615847"
+            },
+            {
+              "label": "ABC News (AU)",
+              "url": "https://www.abc.net.au/news/2026-12-22/china-nvidia-us-ai-chips-house-senate-laws/107526340"
+            },
+            {
+              "label": "Energy News Beat",
+              "url": "https://energynewsbeat.co/ai/trump-will-not-sign-the-china-chip-bill-but-it-becomes-law-on-january-1-and-nvidia-already-counts-no-china-compute/"
+            }
+          ]
+        },
+        {
+          "headline": "S&P cuts Nvidia to AA- over internal-control weaknesses",
+          "summary": "A downgrade of the most valuable company in the AI buildout is not about demand — it is about governance, and S&P cited internal-control weaknesses rather than cash flow. Chip stocks also slid premarket as the export bill neared law, with Nvidia off about 2.5 percent. For anyone modeling the AI capex cycle, the signal is that the constraint is shifting from silicon supply toward policy and process risk.",
+          "sources": [
+            {
+              "label": "Distill Intelligence",
+              "url": "https://www.distillintelligence.com/briefings/semiconductors-ai-chips-2026-12-25"
+            },
+            {
+              "label": "StockAnalysis",
+              "url": "https://stockanalysis.com/news/chip-stocks-fall-premarket-chip-bill-law"
+            }
+          ]
+        },
+        {
+          "headline": "Embodied AI quietly picks a side: world models over vision-language-action",
+          "summary": "A paper circulating this week compares world action models against vision-language-action models under matched conditions and reports the world action model winning 62 of 114 tasks across the LIBERO, RoboTwin and RoboCasa benchmark suites, with 20 ties. If it holds up, it argues that learning a predictive model of the environment beats bolting action heads onto a language model. Treat it as provisional: this reached us through a daily digest rather than a read of the paper, and the arXiv ID could not be confirmed.",
+          "sources": [
+            {
+              "label": "AI Daily Digest",
+              "url": "https://github.com/diclogic/ai-daily-digest/issues/255"
+            },
+            {
+              "label": "SiliconANGLE (HERA benchmark context)",
+              "url": "https://siliconangle.com/2026/12/16/metacognition-puts-robotic-ai-to-the-test-with-a-new-multitasking-benchmark/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Space",
+      "items": [
+        {
+          "headline": "Artemis III short stack rolls to Pad 39B at one mile per hour",
+          "summary": "First motion was targeted for no earlier than 6 a.m. EST on Dec 28, with the crawler-transporter carrying the core stage and two five-segment boosters about four miles from the Vehicle Assembly Building in a trip that can take up to 12 hours. The point of the pad visit is a propellant tanking test exercising redesigned quick-disconnect hardware — the same class of component that plagued Artemis I's wet dress rehearsals — with NASA coverage set for Jan 6. Launch remains no earlier than June 2027.",
+          "sources": [
+            {
+              "label": "NASA",
+              "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/"
+            },
+            {
+              "label": "Space.com",
+              "url": "https://www.space.com/space-exploration/artemis/short-stack-of-giant-sls-rocket-rolls-out-space-photo-of-the-day-for-dec-28-2026"
+            },
+            {
+              "label": "NASASpaceflight",
+              "url": "https://www.nasaspaceflight.com/2026/10/artemis-iii-teams-prepare-short-stack-tanking-test/"
+            }
+          ]
+        },
+        {
+          "headline": "Rocket Lab closes a record 2026 with its 105th Electron",
+          "summary": "Electron flew from Mahia, New Zealand on Dec 27 for a confidential customer, capping the company's 26th mission of the year and its 105th overall, with Rocket Lab claiming 100 percent mission success across 2026. A small-lift vehicle sustaining a launch roughly every other week is the more interesting engineering story than any single flight — cadence, not payload mass, is what Electron sells.",
+          "sources": [
+            {
+              "label": "Rocket Lab (GlobeNewswire)",
+              "url": "https://www.globenewswire.com/news-release/2026/12/27/3427544/0/en/mission-success-rocket-lab-closes-out-record-breaking-2026-with-105th-electron-launch.html"
+            },
+            {
+              "label": "SpaceNews",
+              "url": "https://spacenews.com/rocket-lab-wraps-up-2026-with-electron-launch-for-confidential-customer/"
+            }
+          ]
+        },
+        {
+          "headline": "USSF-494 goes up Monday evening Pacific on a 16th-flight booster",
+          "summary": "SpaceX is targeting Dec 29 from SLC-4E at Vandenberg, with a four-hour window opening at 5:20 p.m. PT and a backup on Dec 30 at 5:06 p.m. PT — the same instant some schedules list as Dec 30, 01:20 UTC. The payload is classified; the reusability number is not, with this first stage flying for the 16th time and landing on Of Course I Still Love You in the Pacific.",
+          "sources": [
+            {
+              "label": "SpaceX",
+              "url": "https://www.spacex.com/launches/ussf494"
+            },
+            {
+              "label": "Spaceflight Now",
+              "url": "https://spaceflightnow.com/launch-schedule/"
+            }
+          ]
+        },
+        {
+          "headline": "The next NASA crew vehicle milestone is Starliner-1 on Jan 19",
+          "summary": "Launch schedules put Starliner-1 on an Atlas V N22 from Florida on Jan 19, 2027 at 19:35 UTC, which would be Boeing's first operational crew rotation flight after a long and difficult certification road. Nothing new was announced in this window, but it is the date to have on the calendar as Artemis III hardware testing runs in parallel.",
+          "sources": [
+            {
+              "label": "Spaceflight Now",
+              "url": "https://spaceflightnow.com/launch-schedule/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tech, drones & defense",
+      "items": [
+        {
+          "headline": "Part 108 is still not a rule, three weeks past its statutory deadline",
+          "summary": "The White House regulatory office closed review on Dec 22 and recorded the outcome as \"consistent with change\" — meaning the text was altered, with no public record of how. As of the latest reporting the rule has not appeared in the Federal Register, the Dec 7 statutory deadline is long gone, and the Pentagon's objections earlier this month may push finalization into 2027. Until publication, BVLOS operators are still flying under waivers and existing Part 107 rules.",
+          "sources": [
+            {
+              "label": "DroneLife",
+              "url": "https://dronelife.com/2026/12/24/faa-part-108-bvlos-white-house-review/"
+            },
+            {
+              "label": "DroneXL",
+              "url": "https://dronexl.co/2026/12/24/part-108-clears-white-house-review-with-changes/"
+            },
+            {
+              "label": "DroneXL (Pentagon objections)",
+              "url": "https://dronexl.co/2026/12/14/pentagon-objects-part-108-bvlos-rule/"
+            }
+          ]
+        },
+        {
+          "headline": "229 drones overnight, and the jet-powered Geran is now the baseline threat",
+          "summary": "Ukraine's Air Force said a Dec 27 overnight attack involved 229 drones, of which 192 were shot down or suppressed; one got through to a five-story apartment block in Kyiv's Dniprovskyi district, killing one. Officials now put jet engines on roughly two thirds or more of Russia's attacking drones, which puts them above the reach of mobile machine-gun teams and the slower propeller interceptors that handle older Shaheds. The counter is cheap autonomy at scale — few-thousand-dollar interceptors produced in volume — plus F-16s, of which at least three have been lost on counter-drone sorties.",
+          "sources": [
+            {
+              "label": "Forbes",
+              "url": "https://www.forbes.com/sites/davidhambling/2026/12/23/how-ukraine-blunted-russias-jet-drone-attacks-in-2026/"
+            },
+            {
+              "label": "Kyiv Post",
+              "url": "https://www.kyivpost.com/post/94066"
+            },
+            {
+              "label": "CBS News",
+              "url": "https://www.cbsnews.com/news/ukraine-relying-f-16-pilots-counter-russia-jet-powered-drones/"
+            }
+          ]
+        },
+        {
+          "headline": "TSMC is reportedly being asked to build memory — and keeps saying no",
+          "summary": "Reports say Nvidia has pressed TSMC to move into advanced memory, including 3D DRAM, which would put the world's leading logic foundry into HBM's supply chain. TSMC has publicly rejected the reports and reaffirmed a logic-only focus, and separately broke ground on a fifth Arizona fab. The underlying squeeze is real: memory, not logic, is the bottleneck on AI accelerator output right now.",
+          "sources": [
+            {
+              "label": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/technology/articles/taiwan-semiconductor-wants-enter-advanced-memory-production"
+            },
+            {
+              "label": "StreetInsider / Reuters",
+              "url": "https://www.streetinsider.com/Reuters/TSMC+considers+making+advanced+memory+chips,+The+Information+reports/27305693.html"
+            }
+          ]
+        },
+        {
+          "headline": "One company's AI chips may consume 9 percent of world EUV capacity",
+          "summary": "A new report projects Nvidia's AI chips accounting for up to 9 percent of all global EUV lithography capacity by Q2 2027, with more than half of that dedicated to memory rather than logic — a direct consequence of HBM4 stacks moving to EUV-patterned DRAM. EUV capacity is the hardest constraint in the industry to expand, since it depends on ASML tool deliveries measured in dozens per year. That single number explains most of the memory pricing turbulence of the past month.",
+          "sources": [
+            {
+              "label": "Tom's Hardware",
+              "url": "https://www.tomshardware.com/tech-industry/semiconductors/nvidia-ai-chips-set-to-account-for-up-to-9-percent-of-all-total-euv-capacity-by-q2-2027-with-more-than-half-dedicated-to-memory-production-report-claims-hbm-production-comes-into-focus-as-ai-demand-continues-to-swell"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Automotive & motorsport",
+      "items": [
+        {
+          "headline": "Four days to a 50 percent Canadian auto tariff, and still no proclamation",
+          "summary": "The threatened rate on Canadian cars, trucks, parts and steel is supposed to hit January 1, but no implementing order has been published and the Trade Representative declined to confirm the date is firm. The legal mechanics matter: the administration is relying on Section 338 of the Tariff Act of 1930, whose duties cannot take effect until 30 days after a proclamation, so even an order signed today would not bite until roughly January 26. A challenge is set for argument in the Court of International Trade on January 20, and current rates remain 25 percent on vehicles and parts.",
+          "sources": [
+            {
+              "label": "Corp-Intl analysis",
+              "url": "https://corp-intl.com/news/trump-canada-auto-tariffs-deadline-section-232-338"
+            },
+            {
+              "label": "CNBC",
+              "url": "https://www.cnbc.com/2026/08/24/trump-canada-auto-tariffs-trade-war.html"
+            }
+          ]
+        },
+        {
+          "headline": "Nio hands over its 50,000th ES9, and the cadence is accelerating",
+          "summary": "The flagship SUV crossed 50,000 cumulative deliveries in Hefei on Dec 27, with the most recent 10,000 units taking 46 days — three days fewer than the 10,000 before them. That is a single-model cumulative figure rather than a monthly sales number, so read it as a ramp-rate indicator, not market share. Context from early December is less rosy: Morgan Stanley tracked Chinese EV orders cooling about 10 percent week-on-week.",
+          "sources": [
+            {
+              "label": "Gasgoo",
+              "url": "https://autonews.gasgoo.com/articles/news/nio-es9-reaches-50000-unit-cumulative-deliveries-within-seven-months-2137464447828234240"
+            },
+            {
+              "label": "Futunn / Morgan Stanley note",
+              "url": "https://news.futunn.com/en/post/1006859086/major-banks-morgan-stanley-china-ev-orders-drop-10-week"
+            }
+          ]
+        },
+        {
+          "headline": "Global EV sales hit 19.9 million through November, up only 5 percent",
+          "summary": "Year-end tallies put global plug-in sales (BEV plus PHEV) at 19.9 million for January through November, a 5 percent year-on-year gain according to Benchmark Mineral Intelligence — a sharp deceleration from the double-digit growth of recent years. The US is the obvious drag since federal tax credits lapsed. The same roundup credits BYD's second-generation Blade Battery and FLASH charging with a 10 to 97 percent charge in nine minutes, though that claim rests on one source and should be checked against BYD directly.",
+          "sources": [
+            {
+              "label": "PakWheels year-end roundup",
+              "url": "https://www.pakwheels.com/blog/global-automotive-wrapped-2026/"
+            }
+          ]
+        },
+        {
+          "headline": "Alonso's Dakar entry is 12 days out, and the engineering is Prodrive's",
+          "summary": "The 2027 Dakar runs January 9 to 23 in Morocco, with a prologue and opening stage in Portugal after the move away from Saudi Arabia, and Fernando Alonso will contest it in the Aston Martin Dreadnought developed by Prodrive alongside Sébastien Loeb and Lucas Moraes. The scheduling is the interesting part: the rally finishes barely a month before F1 pre-season testing on February 24 to 27, which is an unusual load for a race driver to carry into a championship season. Alonso had flatly ruled out the double as recently as October.",
+          "sources": [
+            {
+              "label": "Formula 1",
+              "url": "https://www.formula1.com/en/latest/article/alonso-to-make-dakar-rally-return-with-aston-martin-dreadnought-in-2027.6qKZRHvlJP4ECq2Bri772q"
+            },
+            {
+              "label": "RacingNews365",
+              "url": "https://racingnews365.com/dakar-rally-confirms-new-2027-host-after-move-away-from-saudi-arabia"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "engineersCorner": {
+    "headline": "A 244 m/s closing rate is the new counter-UAS design point",
+    "body": "Ukraine's Merops interceptor flies at about 280 km/h and is now expected to take Geran-5 jet drones head-on at roughly 600 km/h. Head-on, those add: a closing speed near 880 km/h, or about 244 m/s. If your terminal guidance only becomes reliable inside a 50 m box, that is roughly 0.2 seconds of useful engagement window — which is why these intercepts are an autonomy and seeker-latency problem long before they are an airframe problem, and why throwing a cheap, expendable airframe at it beats building something fast enough to chase."
+  },
+  "footnote": "Compiled from public reporting, cross-checked across outlets where direct article access was blocked. Figures attributed to officials or single sources are flagged as such."
+}
