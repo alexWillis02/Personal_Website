@@ -1,0 +1,304 @@
+{
+  "date": "2026-12-29",
+  "title": "Daily Briefing — Tuesday, December 29",
+  "coverage": "Covering roughly the past 24 to 48 hours (Dec 28 into Dec 29, Mountain time), with a couple of items reaching back to Dec 21-24 where the holiday week produced no newer reporting and the story is still live. Research note: as on recent days this session's network policy blocked nearly every direct article fetch — militarytimes.com, spacenews.com and space.com would not resolve, and nytimes.com refuses our user agent — so almost nothing below was read as a full article. Items are assembled from search-result reporting cross-checked across outlets, with primary sources linked where they exist. The required NYT check was made indirectly through an RSS digest and surfaced one technology item, noted below. To read full articles in future runs, reuters.com, spacenews.com, space.com, defensenews.com and nytimes.com need to be allowed in the session's network settings.",
+  "top": [
+    {
+      "headline": "China closes 2026 with a record 99 orbital launch attempts and targets 100-plus for 2027",
+      "summary": "State media said Tuesday that China flew 99 orbital missions in 2026, two-thirds of them commercial, and that CNSA expects to pass 100 next year. The commercial share — 66 launches — is the real signal, along with LandSpace recovering a Zhuque-3 first stage in August."
+    },
+    {
+      "headline": "DIU puts up $300,000 prizes for interceptors that can kill jet-powered attack drones",
+      "summary": "The Defense Innovation Unit opened its Drone Dominance High Speed Intercept Prize Challenge on Dec 28, scoring entries primarily on cost per kill at a production rate of 100 interceptors a month. A live-fire Gauntlet 1 demonstration is set for April 2027, with follow-on prototype awards of up to 2,500 units."
+    },
+    {
+      "headline": "A wall of state AI law takes effect January 1, with no federal preemption in place",
+      "summary": "Trackers count 44 to 48 new state AI statutes landing on Jan 1 across 13 to 14 states, with California responsible for roughly half of them, including AB 853's provenance and watermarking mandate. The December federal executive order aimed at preempting state AI rules carries no force of law on its own, so compliance obligations start on schedule."
+    }
+  ],
+  "sections": [
+    {
+      "name": "AI",
+      "items": [
+        {
+          "headline": "January 1 is the real AI compliance cliff: dozens of state laws switch on at once",
+          "summary": "Counts differ by tracker — one puts it at 48 laws across 14 states, another at 44 laws across 13 — but the substance is consistent: California leads with roughly 24, followed by New York with four and Colorado with three. The two that matter most to builders are California's AB 853 AI Transparency Act, which pushes generative-AI developers toward C2PA-style provenance and watermarking, and New York's RAISE Act for frontier models, with DFS as the incident-reporting supervisor. Separately, California's automated-decision-making employment rules carry a Jan 1 compliance date with a transition window to Jan 29.",
+          "sources": [
+            {
+              "label": "diginomica",
+              "url": "https://diginomica.com/year-review-year-ai-policy-debate"
+            },
+            {
+              "label": "AI Laws by State",
+              "url": "https://www.ailawsbystate.com/new-ai-laws/2027"
+            }
+          ]
+        },
+        {
+          "headline": "Court filings put OpenAI and Anthropic safety staff on the record against their employers",
+          "summary": "Seven current and former researchers at the two labs submitted sworn statements, in response to state attorney general demands, alleging that safety standards were weakened to get products out the door; four of them name a senior OpenAI alignment executive as the person pushing back. The underlying suit was filed this month by Rhode Island, Kentucky, New Hampshire and New Mexico, with separate Florida and Arizona actions over ChatGPT harms. This is the first time internal safety-process disputes at both frontier labs have been documented in litigation rather than in resignation letters.",
+          "sources": [
+            {
+              "label": "PYMNTS",
+              "url": "https://www.pymnts.com/news/artificial-intelligence/2026/court-filings-expose-internal-clashes-over-ai-safety-at-openai-and-anthropic/"
+            }
+          ]
+        },
+        {
+          "headline": "OpenAI's compute bill is now the story: roughly $600 billion committed against about $50 billion annualized revenue",
+          "summary": "Monday analysis put OpenAI's compute commitments through 2030 near $600 billion, with Nvidia guaranteeing up to $105 billion of an affiliate's Ohio data-center leases, while the FT reports the company is struggling to close a round of up to $20 billion at a $1.25 trillion valuation. Reports also have it behind internal Q4 sales targets after burning $13.5 billion in cash last quarter. Treat the specific figures as secondary reporting, but the shape — lease guarantees substituting for equity — is the thing to watch.",
+          "sources": [
+            {
+              "label": "The Motley Fool",
+              "url": "https://www.fool.com/investing/2026/12/28/who-s-going-to-pay-openai-s-bills/"
+            },
+            {
+              "label": "Nasdaq",
+              "url": "https://www.nasdaq.com/articles/openais-750-billion-bill-could-become-105-billion-problem-nvidia"
+            }
+          ]
+        },
+        {
+          "headline": "DeepMind's security oversight agent checks actions, not prompts, and lets 99 percent through",
+          "summary": "Google DeepMind published an early assessment of a runtime oversight layer that inspects an agent's proposed actions before execution, with most decisions made in deterministic code and the model called only for targeted checks. In Gray Swan AI evaluations of a Gemini 3.8 Flash agent, adding it to existing safeguards cut successful prompt injections by nearly 3x, and against an open-source attack framework it logged roughly 4x fewer successes than a purely model-based monitor. Across Google's live internal workflows it passed nearly 99 percent of actions uninterrupted, which is the number that decides whether anyone actually leaves it on.",
+          "sources": [
+            {
+              "label": "Google DeepMind",
+              "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+            },
+            {
+              "label": "Google blog",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/"
+            }
+          ]
+        },
+        {
+          "headline": "The NYT technology check: one item, and it is an argument about photography",
+          "summary": "The only Times technology item in the Dec 28 window is an essay arguing that AI-generated images have dismantled photography as a social institution — the claim being that the shift in visual culture is the largest in 200 years, even though most of the output is trite. Paywalled and unreadable from this session, so this is summarized from the RSS excerpt. Worth noting alongside California AB 853's provenance requirements, which are the regulatory response to exactly this problem.",
+          "sources": [
+            {
+              "label": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/28/arts/design/death-of-photograph-ai-images.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Space",
+      "items": [
+        {
+          "headline": "China: 99 orbital launch attempts in 2026, 66 of them commercial",
+          "summary": "CNSA head Shan Zhongde told state television that both the overall count and the commercial count are national records, and that more than 100 launches are planned for 2027 including reflights of reusable vehicles and progress on heavy-lift. The year included Shenzhou-23 and Shenzhou-24 crew rotations to Tiangong and LandSpace's August recovery of a Zhuque-3 first stage, which made it one of very few private operators anywhere to land an orbital-class booster. Two-thirds commercial is the structural change here: China's cadence is no longer driven mainly by state programs.",
+          "sources": [
+            {
+              "label": "SpaceNews",
+              "url": "https://spacenews.com/china-closes-out-2026-with-record-99-orbital-launch-attempts"
+            },
+            {
+              "label": "CGTN",
+              "url": "https://news.cgtn.com/news/2026-12-29/China-outlines-2027-plan-for-commercial-space-development-1TgLvr9fPXO/p.html"
+            }
+          ]
+        },
+        {
+          "headline": "USSF-494 flies tonight from Vandenberg on a 16th-flight booster",
+          "summary": "SpaceX has a four-hour window from 5:20 to 9:20 p.m. PST Tuesday at SLC-4E, with a backup window Wednesday opening at 5:06 p.m.; most trackers list it as Dec 30 at 01:20 UTC, which is the same moment. The booster is on its 16th flight and will land on Of Course I Still Love You. The payload is classified, though it is widely suspected to be a batch for the Space Data Network military communications constellation — neither SpaceX nor the Space Force has confirmed that.",
+          "sources": [
+            {
+              "label": "KEYT",
+              "url": "https://keyt.com/vandenberg-space-base/2026/12/28/ussf-494-mission-set-to-launch-from-vandenberg-space-force-base-tuesday-night/"
+            },
+            {
+              "label": "Spaceflight Now",
+              "url": "https://spaceflightnow.com/launch-schedule/"
+            }
+          ]
+        },
+        {
+          "headline": "Artemis III short stack is on Pad 39B, and NASA briefs results Thursday",
+          "summary": "The 212-foot partial stack completed a roughly 10-hour crawl to Launch Complex 39B on Monday ahead of a tanking test now slated for early 2027, with a NASA news conference set for Thursday. The test exists mainly to validate reworked hydrogen feed lines after the leaks that plagued Artemis I and II — liquid hydrogen's tiny molecule and 20 K boiling point make quick-disconnect sealing the single hardest plumbing problem on the vehicle. Artemis III is targeting summer 2027 and would spend 14 days in LEO rehearsing docking with commercial landers rather than going to the Moon.",
+          "sources": [
+            {
+              "label": "The Spokesman-Review",
+              "url": "https://www.spokesman.com/stories/2026/dec/28/nasas-big-rocket-begins-to-roll-artemis-iii-pushes/"
+            },
+            {
+              "label": "Space.com",
+              "url": "https://www.space.com/space-exploration/artemis/short-stack-of-giant-sls-rocket-rolls-out-space-photo-of-the-day-for-dec-28-2026"
+            }
+          ]
+        },
+        {
+          "headline": "Blue Origin's rebuilt LC-36 is near complete, with New Glenn flights targeted for early 2027",
+          "summary": "The Cape Canaveral pad destroyed by the May 28 explosion is reported close to finished after a rebuild that pulled in hundreds of welders and dozens of cranes. That matters for Artemis III specifically: the planned sequence has New Glenn launching a Blue Moon lander first, then SLS, then Starship, so New Glenn's return to flight is on the mission's critical path. Reporting that the $4.4 billion Artemis III lander contract has been reopened is circulating but I could not date or confirm it, so treat it as unverified.",
+          "sources": [
+            {
+              "label": "Florida Today via Yahoo",
+              "url": "https://tech.yahoo.com/science/articles/nasa-artemis-iii-2027-high-194148409.html"
+            },
+            {
+              "label": "NewsNation",
+              "url": "https://www.newsnationnow.com/space/upcoming-artemis-mission-future-moon-landings/amp/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tech, drones & defense",
+      "items": [
+        {
+          "headline": "DIU's interceptor challenge is scored on dollars per kill, not performance",
+          "summary": "The Drone Dominance High Speed Intercept Prize Challenge, opened Dec 28, wants TRL 7-plus end-to-end surface-to-air kinetic systems with automated terminal guidance, able to engage low-signature Group 3 targets (56 to 1,320 pounds) above 500 to 600 km/h and up to 30,000 feet. Applications close Jan 22, selections come in early February, live fire in April, prototype awards in May. The scoring rubric assumes production of 100 interceptors per month and ranks by cost per kill — an explicit admission that the Shahed-class problem is an economics problem, not a sensing one, and firms from Ukraine and allied nations may enter.",
+          "sources": [
+            {
+              "label": "Defense News",
+              "url": "https://www.defensenews.com/industry/techwatch/2026/12/28/pentagon-offers-300k-prize-for-interceptors-to-destroy-jet-powered-drones/"
+            },
+            {
+              "label": "ExecutiveGov",
+              "url": "https://www.executivegov.com/articles/diu-high-speed-intercept-prize-challenge-drone-interceptors"
+            }
+          ]
+        },
+        {
+          "headline": "Part 108 cleared the White House on Dec 22 marked \"consistent with change\" — and still is not published",
+          "summary": "OIRA concluded its review of the FAA's BVLOS rule after 165 days, with the record flagging that the text was modified during review and no public indication of what changed. As of a Dec 28 check the final rule had not appeared in the Federal Register, so nothing about how anyone flies has changed and BVLOS still runs on Part 107 waivers and exemptions. The statutory publication deadline was Dec 7; the reported sticking point remains the provision granting Part 108 aircraft presumptive right of way over manned traffic that is not electronically broadcasting position.",
+          "sources": [
+            {
+              "label": "DroneLife",
+              "url": "https://dronelife.com/2026/12/24/faa-part-108-bvlos-white-house-review/"
+            },
+            {
+              "label": "DroneXL",
+              "url": "https://dronexl.co/2026/12/24/part-108-clears-white-house-review-with-changes/"
+            }
+          ]
+        },
+        {
+          "headline": "Israel stands up an autonomous warfare directorate with a one-million-drone target",
+          "summary": "The IDF announced a new directorate for autonomous forces with stated 2028 goals of one million attack drones, 10,000 autonomous ground vehicles and 1,000 autonomous naval units. Numbers at that scale are a manufacturing and logistics claim more than a capability claim — a million airframes implies consumable-munition economics and a supply chain for motors, airframes and seekers rather than an aircraft program. Elsewhere in the same window, Poland is buying 2,000 K-Crusher interceptor drones at roughly $5,000 each, which is the same cost-per-kill logic DIU is chasing.",
+          "sources": [
+            {
+              "label": "The Jerusalem Post",
+              "url": "https://www.jpost.com/defense-and-tech/article-919602"
+            },
+            {
+              "label": "Defense Update",
+              "url": "https://defense-update.com/20261228_weekly_news_summary.html"
+            }
+          ]
+        },
+        {
+          "headline": "Counterpoint: HBM demand for custom AI ASICs grows about 35x from 2024 to 2028",
+          "summary": "Published Tuesday, the forecast measures bit volume, not revenue, and says average HBM content per custom chip rises roughly fivefold over the same period. The mix in 2028 is projected at HBM3E 56.3 percent, HBM4 22.1 percent and HBM4E 15.6 percent, which is a notable bet that the older generation stays dominant as inference workloads favor capacity over bandwidth. Separately, Samsung is reported to have pulled 48GB HBM4E mass production forward to March 2027.",
+          "sources": [
+            {
+              "label": "Seoul Economic Daily",
+              "url": "https://en.sedaily.com/business/2026/12/29/ai-chip-memory-demand-to-surge-35-fold-shifting-hbm-race-to"
+            },
+            {
+              "label": "Aju Press",
+              "url": "https://www.ajupress.com/view/20261229105918075"
+            }
+          ]
+        },
+        {
+          "headline": "Chinese EV makers keep buying their way into the autonomy silicon stack",
+          "summary": "XPeng's chip arm XENITH announced Tuesday that it is co-developing high-performance compute and Level 4 autonomy for heavy-duty vehicles with SENIOR AUTO and JOYNEXT, extending its Turing silicon from passenger cars into trucking. On Dec 28 Horizon Robotics disclosed a five-year strategic agreement with BYD covering intelligent driving, cabin systems and automotive chips, alongside a BYD share subscription. Heavy trucks are an interesting target for L4 because highway operation is geometrically simpler than urban driving while the labor economics are far better.",
+          "sources": [
+            {
+              "label": "Business Upturn",
+              "url": "https://businessupturn.com/usa/money/us-markets/xpeng-expands-turing-ai-chip-business-into-heavy-duty-trucks-through-new-ai-partnership/"
+            },
+            {
+              "label": "ad-hoc-news",
+              "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/byd-company-stock-deepens-horizon-robotics-partnership/70708678"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Automotive & motorsport",
+      "items": [
+        {
+          "headline": "EU and UK defer the 10 percent EV and battery tariff to the end of 2028",
+          "summary": "The stricter post-Brexit rules of origin that would have bitten on Jan 1 are suspended for two years, keeping qualifying EVs and battery packs crossing tariff-free on supplier declarations made in 2026. Exporters can also allocate qualifying batteries to exports on a notional bookkeeping basis rather than proving cell origin vehicle by vehicle, which is the provision that actually saves the paperwork. ACEA had put the exposure near EUR 3 billion by end-2028; sources disagree on whether buses and heavy trucks are covered, and the cliff edge simply moves to 2029.",
+          "sources": [
+            {
+              "label": "Automotive World",
+              "url": "https://www.automotiveworld.com/news/eu-and-uk-delay-ev-rules-of-origin-at-last-minute/"
+            },
+            {
+              "label": "electrive",
+              "url": "https://www.electrive.com/2026/12/22/uk-eu-to-pause-new-ev-export-tariffs/"
+            }
+          ]
+        },
+        {
+          "headline": "US auto tariff duties hit $40.4 billion through October as EV stocks slide into delivery week",
+          "summary": "Industry tariff costs are approaching $103 billion all-in, per Monday's tally, and BMW and Mercedes each reportedly paid over $1 billion in US duties last year while holding their newest electric SUVs out of the market entirely. Shares in XPeng, Rivian, Nio and Lucid fell 4 to 6 percent Monday ahead of Q4 numbers due in the first week of January. Guidance sets up a split screen: Nio has guided 101,000 to 104,000 units, down 17 to 19 percent year over year, against XPeng's 169,000 to 174,000, up 45 to 50 percent.",
+          "sources": [
+            {
+              "label": "CBT News",
+              "url": "https://cbtnews.com/cbt-automotive-newscast-december-28-2026"
+            },
+            {
+              "label": "24/7 Wall St.",
+              "url": "https://247wallst.com/investing/2026/12/28/rivian-and-nio-fall-5-as-ev-stocks-retreat-days-before-fourth-quarter-delivery-reports-and-chip-curbs-weigh-on-tech/"
+            }
+          ]
+        },
+        {
+          "headline": "F1's 2027 reset shifts power back to combustion and shortens the races",
+          "summary": "The ratified package moves the ICE-to-electric split from about 53:47 to 58:42, with combustion output rising toward 420 kW, and cuts standard race distance from 305 km to 290 km for one season only (Monaco stays at 260 km). Sprint weekends go from six to ten and preseason testing collapses to a single four-day Bahrain test. The sharpest engineering detail: Audi intends to raise its compression ratio for 2027 because the mandatory cold test has been deleted from the rules, removing the constraint that previously capped it.",
+          "sources": [
+            {
+              "label": "The Race",
+              "url": "https://www.the-race.com/formula-1/audi-to-exploit-f1-forgotten-tech-trick-for-2027/"
+            },
+            {
+              "label": "AutoRacing1",
+              "url": "https://www.autoracing1.com/pl/513842/formula-1-news-2027-rule-changes-rebalance-f1-engines-shorten-races-and-revise-aerodynamics/"
+            }
+          ]
+        },
+        {
+          "headline": "BMW brings a quad-motor electric M3 to CES, and Porsche dates the electric Boxster",
+          "summary": "BMW is expected to unveil its first electric M3 with one motor per wheel at CES in Las Vegas starting Jan 6 — four independent motors give true torque vectoring without any mechanical differential, at the cost of substantial unsprung and packaging penalties. Porsche has set Feb 23 for the reveal of the all-electric 718 Boxster, built at Stuttgart-Zuffenhausen. Both land as US EV sales close out 2026 just under one million units, down about 25 percent, while European battery-electric share hit a record 36.5 percent in November across twelve major markets.",
+          "sources": [
+            {
+              "label": "CarScoops",
+              "url": "https://carscoops.com/2357752/porsche-boxster-electric-launch"
+            },
+            {
+              "label": "Porsche Newsroom",
+              "url": "https://newsroom.porsche.com/en/2026/company/porsche-year-in-review-2026-44041.html"
+            }
+          ]
+        },
+        {
+          "headline": "Team principals rank Verstappen the best driver of 2026 for a sixth straight year",
+          "summary": "The annual anonymous poll of F1 team bosses put Max Verstappen ahead of newly crowned champion Kimi Antonelli, with Liam Lawson fifth after his strongest season at Racing Bulls and George Russell slipping two places to sixth. Ferrari's team principal decision remains on hold, while Red Bull has extended Pierre Wache and Ben Hodgkinson. Dakar 2027 also opens Jan 1 in Saudi Arabia, with Toyota running a fuel-cell GR Hilux in the experimental Mission 1000 class.",
+          "sources": [
+            {
+              "label": "Crash.net",
+              "url": "https://www.crash.net/f1/news/1112458/1/f1-team-bosses-top-10-drivers-2026-vote-revealed"
+            },
+            {
+              "label": "Toyota Gazoo Racing",
+              "url": "https://toyotagazooracing.com/dakar/release/2026/1021-01/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "engineersCorner": {
+    "headline": "35x total, 5x per chip — so roughly 7x the ASICs",
+    "body": "Counterpoint's forecast says HBM bit demand for custom AI accelerators grows about 35-fold from 2024 to 2028 while average HBM content per chip grows about fivefold. Divide one by the other and the implied unit volume of custom AI ASICs rises only about sevenfold. Most of the memory growth is therefore coming from stacking more capacity onto each die, not from shipping vastly more dies — which is exactly why Counterpoint expects the competitive axis to swing from bandwidth to capacity, and why HBM3E is still projected at 56.3 percent of 2028 demand."
+  },
+  "footnote": "Compiled from public reporting, cross-checked across outlets where direct article access was blocked. Figures attributed to single secondary sources are flagged as such."
+}
