@@ -1,0 +1,252 @@
+{
+  "date": "2026-12-30",
+  "title": "Daily Briefing — Wednesday, December 30",
+  "coverage": "Covering roughly Dec 29 into the morning of Dec 30 (Mountain time), with a few items reaching back to Dec 22-28 where the holiday week produced no newer reporting and the story is still live. Research note: this session's network policy again blocked nearly every direct article fetch — spaceflightnow.com would not resolve, and nytimes.com, reuters.com, spacenews.com and defensenews.com remain unreachable — so almost nothing below was read as a full article. Items are assembled from search-result reporting cross-checked across outlets, with primary sources linked where they exist. The NYT check was made indirectly through press digests and a citation index: the Dec 29 technology desk ran a piece on Elizabeth Holmes seeking to vacate her fraud conviction on withheld-evidence grounds, and a Brian X. Chen business column on 2026's unfinished tech problems; neither fits this briefing's beats, so neither is carried below. To read full articles in future runs, nytimes.com, reuters.com, spaceflightnow.com, spacenews.com and defensenews.com need to be allowed in the session's network settings.",
+  "top": [
+    {
+      "headline": "The Export Controls Modernization Act will become law without Trump's signature",
+      "summary": "After saying days earlier that he would sign it, Trump posted on Dec 27 that he will neither sign nor veto the bill, which means it takes effect automatically once the ten-day window closes — reporting points to Jan 1. It codifies the Blackwell-class export ban on China, hands Congress oversight of advanced-chip export licenses, and raises civil penalties from 2x to 4x the transaction basis."
+    },
+    {
+      "headline": "Japan's cabinet approves a five-year, ¥160 trillion public-private push on chips, AI and robotics",
+      "summary": "The plan spans 17 strategic fields and 62 key products, with ¥39.4 trillion earmarked for semiconductors and a smaller ¥4.6 trillion line specifically for physical AI. Most of the headline number is private capital, but the government's own direct spend from FY2027 through FY2031 is still on the order of ¥27-38 trillion."
+    },
+    {
+      "headline": "Artemis III hardware reaches Pad 39B for the first time, as a headless 'short stack'",
+      "summary": "NASA rolled the 212-foot core stage plus two solid boosters — no upper stage, no Orion — to Launch Pad 39B on an Apollo-era crawler over roughly 12 hours starting Dec 28. The wet dress rehearsal in early January will load liquid hydrogen and oxygen and run the count to about T-30 seconds, specifically to prove out the upgraded propellant connections after the hydrogen leaks that scrubbed Artemis II's rehearsal in February."
+    }
+  ],
+  "sections": [
+    {
+      "name": "AI",
+      "items": [
+        {
+          "headline": "Chip export controls get codified, and the White House steps out of the way",
+          "summary": "The Export Controls Modernization Act of 2026 passed the Senate by unanimous consent on Dec 20 and the House 331-0 on Dec 21, consolidating the AI OVERWATCH Act, Chip Security Act, MATCH Act, Remote Access Security Act and BLADE Act into one vehicle. Trump's Dec 27 statement that it \"does serious damage to our relationship with China\" but that he will let it stand is the unusual part: a unanimous Congress effectively overrode the administration's China chip policy without a veto fight. Watch the location-verification requirement on exported accelerators and the 150-day clock for allies to align their semiconductor-equipment controls.",
+          "sources": [
+            {
+              "label": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
+            },
+            {
+              "label": "Nikkei Asia",
+              "url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/trump-says-he-ll-let-export-control-bill-become-law-without-his-signature"
+            },
+            {
+              "label": "Hogan Lovells",
+              "url": "https://www.hlc.com/en/publications/us-congress-passes-the-export-controls-modernization-act-of-2026"
+            }
+          ]
+        },
+        {
+          "headline": "Japan commits to a ¥160 trillion industrial program with physical AI called out by name",
+          "summary": "The cabinet approved the five-year framework around Dec 25-26, to take effect in April 2027, alongside a record ¥151.7 trillion general budget draft heading to parliament. The semiconductor allocation of ¥39.4 trillion is tied to 2-nanometer mass production in the second half of FY2027, and METI's own slice for the fiscal year starting in April is about ¥1.23 trillion. The structural signal is that Japan is now budgeting robotics and embodied AI as a named category rather than folding it into generic digital spending.",
+          "sources": [
+            {
+              "label": "Unite.AI",
+              "url": "https://www.unite.ai/japans-cabinet-approves-five-year-ai-and-chip-investment-plan/"
+            },
+            {
+              "label": "Verdict",
+              "url": "https://finance.yahoo.com/news/japan-allocates-7-9bn-advanced-133953281.html"
+            }
+          ]
+        },
+        {
+          "headline": "TechCrunch maps Nvidia's startup portfolio, and the circularity question with it",
+          "summary": "A Dec 29 review walks Nvidia's biggest venture bets since 2023, including its participation in Figure AI's round and in Neura Robotics alongside Amazon and Qualcomm. It lands against the same week's disclosure that Nvidia carries a potential $105 billion lease liability on SB Energy's Ohio data centers if OpenAI fails to perform. The pattern worth tracking is Nvidia supplying capital and credit support to the buyers of its own silicon, which flatters demand signals in both directions.",
+          "sources": [
+            {
+              "label": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments"
+            },
+            {
+              "label": "StockTitan",
+              "url": "https://www.stocktitan.net/articles/openai-suppliers-nvidia-amd-broadcom-contracts-december-2026"
+            }
+          ]
+        },
+        {
+          "headline": "China's answer to Nvidia is cluster architecture, not a better die",
+          "summary": "A Dec 29 DIGITIMES year-review concludes that Chinese AI chipmakers still cannot match Nvidia part-for-part, so Huawei and others are competing with large clustered \"supernode\" systems that aggregate many weaker accelerators behind high-bandwidth interconnect. The binding constraint identified is memory supply rather than logic: without enough HBM, the supernode strategy stalls. That is a useful framing for anyone reading Chinese AI benchmark claims, since system-level throughput and per-chip capability are now diverging sharply.",
+          "sources": [
+            {
+              "label": "DIGITIMES",
+              "url": "https://digitimes.com/news/a20261222VL223/huawei-nvidia-chips-2026-chipmakers.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Space",
+      "items": [
+        {
+          "headline": "Artemis III's short stack rolls to Pad 39B for a headless wet dress rehearsal",
+          "summary": "The configuration is deliberately minimal — core stage and two five-segment solids, no interim cryogenic propulsion stage and no Orion — so NASA can pressure-test the cryogenic plumbing without risking flight hardware it cannot easily replace. The rehearsal in early January loads LH2 and LOX and takes the count to roughly T-30 seconds. Artemis II's February 2026 rehearsal scrubbed on hydrogen leaks, and the quick-disconnect redesign being validated here is the reason Artemis III is still nominally mid-2027.",
+          "sources": [
+            {
+              "label": "Space.com via Yahoo",
+              "url": "https://tech.yahoo.com/science/articles/artemis-iii-short-stack-head-224458870.html"
+            },
+            {
+              "label": "Space Launch Schedule",
+              "url": "https://www.spacelaunchschedule.com/space-events/artemis-iii-sls-wet-dress-rehearsal-rollout/"
+            }
+          ]
+        },
+        {
+          "headline": "SpaceX closes 2026 at 133 Falcon 9 flights, down from 2025's 165 — on purpose",
+          "summary": "Weather scrubbed the USSF-494 Falcon 9 from SLC-4E on Dec 29, leaving the Starlink 15-21 mission of Dec 26 as the effective bookend to the year. The 133 Falcon 9 launches and 139 total orbital flights are well under last year's record, and Spaceflight Now attributes the gap largely to a deliberate throttling of Falcon operations as engineering attention shifts to Starship. A declining Falcon cadence is the clearest public signal yet of how SpaceX is internally pricing Starship's 2027 readiness.",
+          "sources": [
+            {
+              "label": "Spaceflight Now",
+              "url": "https://spaceflightnow.com/2026/12/29/live-coverage-spacex-falcon-9-to-launch-data-satellite-for-u-s-space-force/"
+            }
+          ]
+        },
+        {
+          "headline": "Rocket Lab ends the year at 26 Electron missions and moves Neutron to engine installation",
+          "summary": "The 26-launch total beats 2025's 21 and makes Electron comfortably the second-busiest orbital vehicle in the West. More consequential is the Dec 23 Neutron update: functional checks plus high-pressure and low-temperature testing on the thrust module at Wallops Island are complete, and Archimedes engine installation and static fire come next. Neutron's debut slipped out of 2026 back in October, so the static fire campaign is the gate that decides whether 2027 holds.",
+          "sources": [
+            {
+              "label": "TheStreet",
+              "url": "https://thestreet.com/investing/stocks/rklb-rocket-lab-corporation-completes-record-26-launches-in-2026-targets-neutron-debut-in-2027"
+            },
+            {
+              "label": "New Space Economy",
+              "url": "https://newspaceeconomy.ca/2026/12/25/rocket-lab-neutron-thrust-module-tests-wallops-archimedes/"
+            }
+          ]
+        },
+        {
+          "headline": "Blue Origin finishes 2026 with one orbital attempt and no return-to-flight date in hand",
+          "summary": "New Glenn has been grounded since the May 28 pad explosion that destroyed both the vehicle and the launch mount, and the December target that once appeared on FAA planning slides has slipped again — current aviation notices put the next flight no earlier than February and the one after it in March. That sits awkwardly against Amazon's early-December booking of 120 New Glenn launches for the Leo constellation. Rebuilding LC-36 is the pacing item, not the rocket.",
+          "sources": [
+            {
+              "label": "The Space Road",
+              "url": "https://thespaceroad.com/articles/blue-origin-2026-year-in-review/"
+            },
+            {
+              "label": "Space.com",
+              "url": "https://www.space.com/space-exploration/launches-spacecraft/rocket-megadeal-amazon-buys-120-launches-on-blue-origins-powerful-new-glenn"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tech, drones & defense",
+      "items": [
+        {
+          "headline": "The Pentagon wants swarms of X-ray-equipped drones to sniff out nuclear devices",
+          "summary": "Defense News reported Dec 29 that DoD is soliciting small UAS carrying X-ray scanners to image suspicious packages and containers and identify weapons of mass destruction at standoff distance. The engineering problem is brutal: useful backscatter or transmission imaging needs a source and detector with real mass and power, which is exactly what a hand-launched airframe does not have. Expect the interesting work to be in distributing the source and detector across multiple cooperating aircraft rather than shrinking the scanner.",
+          "sources": [
+            {
+              "label": "Defense News",
+              "url": "https://defensenews.com/industry/techwatch/2026/12/29/dod-wants-swarms-of-x-ray-drones-to-detect-nuclear-bombs"
+            }
+          ]
+        },
+        {
+          "headline": "Two new air-defense programs open, plus a builder search for M-SHORAD Increment 4",
+          "summary": "The department launched a pair of projects aimed squarely at the cheap end of the threat spectrum — one-way attack drones and low-cost cruise missiles — and began seeking a contractor for the Army's next Maneuver Short-Range Air Defense increment. This is the same cost-per-kill logic behind the DIU high-speed intercept prize that opened on Dec 28. The unsolved problem is still magazine depth and interceptor unit cost, not sensing or fire control.",
+          "sources": [
+            {
+              "label": "Defence Industry Europe",
+              "url": "https://defence-industry.eu/pentagon-launches-two-air-defense-projects-to-counter-drones-and-low-cost-cruise-missiles"
+            }
+          ]
+        },
+        {
+          "headline": "SK hynix starts the world's first HBM4E mass production, and it's the 8-high stack",
+          "summary": "Announced Dec 27, the first HBM4E product is a 32GB 8-high stack rather than the 48GB 12-high part sampled in June, built on 1c DRAM with a 12nm base die, running above 16 Gbps per pin with more than 20 percent better power efficiency than HBM4. SK hynix pulled the schedule forward from Q1 2027 because customer demand shifted toward 8-high, reportedly in coordination with Nvidia and TSMC around Rubin Ultra. Samsung is targeting March 2027, so the lead is real but narrow — and early production means qualification units, not volume shipments.",
+          "sources": [
+            {
+              "label": "SK hynix",
+              "url": "https://news.skhynix.com/en/mass-production-hbm4e/"
+            },
+            {
+              "label": "SiliconANGLE",
+              "url": "https://siliconangle.com/2026/12/27/sk-hynixs-next-gen-eight-layer-hbm4e-memory-chip-enters-mass-production/"
+            }
+          ]
+        },
+        {
+          "headline": "Figure puts 400 humanoids in one building and retrains the whole fleet every five minutes",
+          "summary": "\"The Loop\" runs 400 Figure 03 units at identical sink-and-dishwasher stations around the clock on an autonomous Helix policy; every five minutes the fleet's successes and failures are uploaded, used to fine-tune the largest models, and pushed back over the air. Because the stations are identical, Figure can split the fleet into cohorts and run genuinely controlled A/B comparisons of learning algorithms and reward shaping — something almost nobody else in robotics can do. The open question is whether a policy tuned on 400 identical rigs transfers to 400 different kitchens.",
+          "sources": [
+            {
+              "label": "Humanoids Daily",
+              "url": "https://www.humanoidsdaily.com/news/figure-the-loop-400-robots-real-world-reinforcement-learning"
+            },
+            {
+              "label": "Modern Robotics",
+              "url": "https://modernrobotics.co.uk/articles/figure-the-loop-400-humanoid-robots-fleet-reinforcement-learning"
+            }
+          ]
+        },
+        {
+          "headline": "Russia fired 299 drones at Ukraine in a day, roughly three-quarters of them jet-powered",
+          "summary": "ISW's Dec 29 assessment logs 299 drones launched overnight Dec 28-29 and through the day, with about 77 percent jet-powered — a composition shift that matters because jet Shahed variants fly faster and higher, compressing engagement timelines for gun and interceptor-drone defenses. Ukraine's drone forces commander separately said the count of Ukrainian intermediate-range strike drones has fallen, tied to financing gaps. That asymmetry, scaling jet propulsion on one side against a funding-limited inventory on the other, is the thing to watch into January.",
+          "sources": [
+            {
+              "label": "ISW",
+              "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-29-2026"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Automotive & motorsport",
+      "items": [
+        {
+          "headline": "Autosport's 2026 technical post-mortem: active aero was the easy part",
+          "summary": "The Dec 29 retrospective argues the hardest part of this year's reset was not the movable aero but the energy management it forced, with the power split landing near 53-47 between combustion and electric and drivers having to drive to a deployment map rather than a line. The standout hardware detail is Ferrari's activated rear wing element, which rotated a full 180 degrees in testing to turn the wing upside down and shed still more drag, driven by rotary actuators buried in the endplate. Worth reading if you want to understand why 2027's rules pull electric power back down.",
+          "sources": [
+            {
+              "label": "Autosport",
+              "url": "https://www.autosport.com/f1/news/how-f1-2026-set-a-fresh-set-of-complex-challenges/10884283/"
+            }
+          ]
+        },
+        {
+          "headline": "FIA closes the 2027 engine file: 420 kW combustion, 300 kW standard electric, no new help for Red Bull Ford",
+          "summary": "The final ADUO review left catch-up allowances unchanged — one extra homologation for Mercedes, two apiece for Audi, Ferrari and Honda, and nothing for Red Bull Ford Powertrains. Five manufacturers supply the grid in 2027 with no team switching: Ferrari covers its works team plus Haas and Cadillac, Red Bull Ford covers Red Bull and Racing Bulls, Audi and Honda supply only Audi and Aston Martin. Cadillac stays on Ferrari power until the end of 2029 before GM's own unit arrives.",
+          "sources": [
+            {
+              "label": "Speedcafe",
+              "url": "https://speedcafe.com/f1-news-2026-fia-engine-aduo-update-latest-assessment-2027-fastest-powerful-findings-best/"
+            }
+          ]
+        },
+        {
+          "headline": "Porsche sets a February debut for the electric 718, with a GTS at the top of the range",
+          "summary": "Reporting on Dec 30 puts the electric Boxster's reveal in February and confirms GTS as the sportiest trim name, though power, battery capacity, range and pricing are all still unannounced. The interesting engineering question is mass distribution: a mid-engined car's defining trait is polar moment, and a floor-mounted pack is the hardest possible packaging brief to preserve it. Porsche has hinted at a non-skateboard layout for exactly this reason, so the pack architecture is the thing to look for at reveal.",
+          "sources": [
+            {
+              "label": "Autoblog via Yahoo",
+              "url": "https://autos.yahoo.com/ev-and-future-tech/articles/electric-porsche-718-debut-date-075221146.html"
+            }
+          ]
+        },
+        {
+          "headline": "XPeng starts selling its Turing AI chip outside cars, beginning with heavy trucks",
+          "summary": "XPeng's chip unit Xenith signed a framework agreement with Senior Auto and Joynext to push the Turing chip into heavy-duty trucking and industrial autonomy, with Xenith supplying silicon and compute platforms, Joynext handling product engineering and manufacturing, and Senior Auto on autonomy software and integration. No volumes, prices or launch dates were disclosed. Volkswagen remains the first external adopter of Turing and XPeng's VLA 2.0 model, already in jointly developed vehicles since April — so this is an automaker credibly becoming a merchant compute vendor.",
+          "sources": [
+            {
+              "label": "CleanTechnica",
+              "url": "https://cleantechnica.com/2026/12/29/xpengs-xenith-forms-strategic-partnership-with-senior-auto-and-joynext-to-accelerate-the-commercial-adoption-of-xpengs-turing-ai-chip/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "engineersCorner": {
+    "headline": "F1's 2027 reset moves 50 kW from the battery back to the engine",
+    "body": "The 1.6-litre V6's output rises to roughly 420 kW while standard electric deployment drops from 350 kW to 300 kW, shifting the split from about 53-47 toward 58-42. That is not a performance change so much as a drivability fix: 350 kW of deploy on a 2026 car meant the energy budget, not the tyre, set the lap time, and drivers spent the year managing a deployment map instead of attacking a corner. Pulling 50 kW out of the electrical side widens the window where the car is actually traction-limited again — which is also why Ferrari was willing to spend mass and complexity on rotary actuators that flip a rear wing element through a full 180 degrees just to claw back drag."
+  },
+  "footnote": "Compiled from public reporting; see the coverage note above for which sources could not be fetched directly."
+}
