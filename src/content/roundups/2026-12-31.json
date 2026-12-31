@@ -1,0 +1,272 @@
+{
+  "date": "2026-12-31",
+  "title": "Daily Briefing — Thursday, December 31",
+  "coverage": "Covering roughly Dec 29 through the morning of Dec 31 (Mountain time), with a few items reaching back to Dec 27 where the holiday week produced no newer reporting. Research note: this session's network policy blocked every direct article fetch again — arstechnica.com and theverge.com were refused, spacenews.com would not resolve, and nytimes.com is blocked to the search agent entirely — so nothing below was read as a full article. Items are assembled from search-result reporting cross-checked across outlets, with primary sources linked where they exist. The NYT check was made indirectly through aggregators and a citation index: the Dec 30 technology desk ran an investigation into how the firm Megaspeed became a conduit for Nvidia chips into China, which is carried below. To read full articles in future runs, nytimes.com, reuters.com, arstechnica.com, theverge.com, spacenews.com and defensenews.com need to be allowed in the session's network settings.",
+  "top": [
+    {
+      "headline": "Google's 2027 TPU output is set to draw level with Nvidia's",
+      "summary": "Reuters reported Dec 29 that Google expects its TPU volume from contract manufacturers such as TSMC in 2027 to roughly match Nvidia's AI chip production, the first time a captive accelerator program has credibly approached the merchant leader. JPMorgan's numbers put the gap at about 800,000 units: 9.5 million TPUs against 10.3 million Nvidia GPUs, up from 4.6 million and 8.9 million this year."
+    },
+    {
+      "headline": "US EV sales close 2026 down 24 percent, to under a million cars",
+      "summary": "Cox Automotive's year-end forecast has new EV sales falling to roughly 971,000 units, the first full year without the $7,500 federal credit that expired in September 2025. The overall market held up far better at 16.1 million, down only 1.6 percent, so the collapse is specific to electrification rather than to demand for cars."
+    },
+    {
+      "headline": "China ends the year at about 99 orbital launch attempts, a national record",
+      "summary": "Tracking data puts China at 99 attempts for 2026, past its own 92 in 2025 and 68 in 2024, finishing with an 11th sea launch of the year from Haiyang on Dec 27. Worldwide the count is near 311 attempts, of which SpaceX alone flew 141."
+    }
+  ],
+  "sections": [
+    {
+      "name": "AI",
+      "items": [
+        {
+          "headline": "Google's TPU volume is forecast to pull even with Nvidia's in 2027",
+          "summary": "Reuters reported on Dec 29, citing two people familiar with the plans, that Google expects 2027 TPU production at TSMC and other foundries to roughly match Nvidia's AI chip output; Reuters gave no unit figure of its own. JPMorgan supplies the numbers analysts are quoting — 9.5 million TPUs versus 10.3 million Nvidia GPUs — while UBS, counting packaging rather than shipments, has Google slightly ahead at about 9 million to 8.8 million. The two metrics are not interchangeable, which is worth remembering before anyone declares a crossover: packaged die and shipped boards diverge by months and by yield.",
+          "sources": [
+            {
+              "label": "TrendForce",
+              "url": "https://www.trendforce.com/news/2026/12/30/news-google-closes-in-on-nvidia-with-2027-tpu-production-reportedly-to-match-the-chip-giants-ai-gpu-volumes"
+            },
+            {
+              "label": "ShiftDelete",
+              "url": "https://shiftdelete.net/en/google-tpu-production-match-nvidia-2027-reuters"
+            }
+          ]
+        },
+        {
+          "headline": "Moore Threads answers Nvidia with a 256-GPU super-node, days before new export rules bite",
+          "summary": "At its Dec 29 developer conference the US-sanctioned Chinese GPU maker unveiled the MTT S6000 training processor — a dual-chip module it claims is five times faster than its predecessor on large-model training — plus an MTT T1000 inference part and an architecture meant to scale to 100,000 GPUs. The headline claim is the MTT C256 super-node beating Nvidia's Blackwell NVL72 by about 6 percent on a Kimi K3.1 Pro training workload, which is a system-level, vendor-supplied figure rather than a per-die one. CEO Zhang Jianzhong simultaneously conceded a roughly seven-to-one US-China compute gap, and the company has not said who fabricates the chip or disclosed any sales.",
+          "sources": [
+            {
+              "label": "Fortune",
+              "url": "https://fortune.com/2026/12/30/one-of-chinas-budding-nvidia-challengers-debuts-a-new-ai-training-chip-just-days-before-new-export-controls-take-effect"
+            },
+            {
+              "label": "SCMP",
+              "url": "https://scmp.com/tech/tech-war/article/3379696/moore-threads-targets-us-china-computing-gap-new-256-chip-ai-system"
+            },
+            {
+              "label": "TechNode",
+              "url": "https://technode.com/2026/12/29/moore-threads-unveils-new-ai-training-and-inference-chips-alongside-100000-gpu-cluster/"
+            }
+          ]
+        },
+        {
+          "headline": "The chip-smuggling story acquires a named conduit and a bribery claim",
+          "summary": "The New York Times technology desk published an investigation on Dec 30 into Megaspeed, which internal documents describe as the channel that moved restricted Nvidia accelerators into China and which became Nvidia's largest Southeast Asian customer, with its Malaysian unit taking more than $1.1 billion of shipments by September 2024. A separate lawsuit reported by CBS alleges smugglers paid off an Nvidia inspector to let roughly $2.5 billion of chips through. Those are allegations, not findings — but they land as the Export Controls Modernization Act's location-verification requirements take effect, which is precisely the failure mode those provisions are meant to close.",
+          "sources": [
+            {
+              "label": "CBS News",
+              "url": "https://cbsnews.com/news/smugglers-nvidia-scheme-china-chips-lawsuit"
+            },
+            {
+              "label": "Chip Briefing",
+              "url": "https://chipbriefing.substack.com/p/final-2026-weekly-the-chip-smuggling"
+            }
+          ]
+        },
+        {
+          "headline": "Roughly 17 states' AI laws switch on at midnight tonight",
+          "summary": "New AI statutes in about 17 states, New York, Illinois, Utah and Georgia among them, take effect Jan 1, covering frontier-lab safety reporting, chatbot disclosure and automated decisions in health care. Colorado's attorney general filed final rules on Dec 9 implementing both SB 26-189 and the Chatbot Safety Act, HB 26-1263. There is still no federal statute preempting any of it: the December 2025 executive order directs agencies to pressure and litigate against state rules but cannot void them, and no court has struck one down.",
+          "sources": [
+            {
+              "label": "Broadband Breakfast",
+              "url": "https://broadbandbreakfast.com/new-year-new-ai-rules-states-target-lab-safety-chatbots-and-automated-health-decisions/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Space",
+      "items": [
+        {
+          "headline": "China finishes 2026 with about 99 orbital launch attempts",
+          "summary": "Tracking data has China at 99 attempts for the year, beating its own records of 92 in 2025 and 68 in 2024, though Beijing has not published official figures. The year closed with the Oriental Spaceport at Haiyang flying its 11th and final sea launch on Dec 27, a Smart Dragon-3 carrying 12 Geely constellation satellites. Note the count is attempts rather than successes, and that a quarter of the national total now comes from commercial solid-propellant vehicles and sea platforms rather than Long March cores.",
+          "sources": [
+            {
+              "label": "Flight Atlas",
+              "url": "https://www.flightatlas.org/trackers/china"
+            },
+            {
+              "label": "APP",
+              "url": "https://www.app.com.pk/foreign-correspondent/china-approaches-100-orbital-launches-in-2026-setting-new-annual-record-tracking-data/"
+            }
+          ]
+        },
+        {
+          "headline": "GAO denies Rocket Lab's protest of the $700 million Mars telecom award",
+          "summary": "The Government Accountability Office upheld NASA's decision to give the Mars Telecommunications Network to Blue Origin, closing out the protest Rocket Lab filed on Sept 11 and had called the underlying review 'punitive.' Rocket Lab's remaining route is the Court of Federal Claims, which is slower and rarely more successful. The program matters beyond the contract value: it is the relay backbone future Mars surface missions are being sized against, so the orbiter's bus and comms architecture effectively set the link budget everyone else designs to.",
+          "sources": [
+            {
+              "label": "Aviation Week",
+              "url": "https://aviationweek.com/space/launch-vehicles-propulsion/gao-denies-rocket-lab-protest-nasas-mars-telecom-project"
+            },
+            {
+              "label": "Forbes",
+              "url": "https://www.forbes.com/sites/kevinholdenplatt/2026/12/30/rocket-lab-loses-protest-on-nasas-mars-orbiter-award-to-blue-origin/"
+            }
+          ]
+        },
+        {
+          "headline": "Weather scrubs USSF-494 at Vandenberg; the Space Force payload now waits until Jan 3",
+          "summary": "SpaceX stood down from the national-security Falcon 9 launch at Vandenberg after weather closed the window, and is now targeting a four-hour window opening 4:11 p.m. PST on Sunday, Jan 3. It is the second Vandenberg stand-down in a week, after an aircraft strayed into the range with about 30 seconds left on a Starlink countdown on Dec 23. Range violations and marginal upper-level winds, not vehicle problems, have driven most of the West Coast delays this month.",
+          "sources": [
+            {
+              "label": "Spaceflight Now",
+              "url": "https://spaceflightnow.com/launch-schedule/"
+            },
+            {
+              "label": "KeepTrack",
+              "url": "https://keeptrack.space/x-report/spacex-brief-2026-12-30"
+            }
+          ]
+        },
+        {
+          "headline": "Starliner's return flight is lining up as an uncrewed engineering mission in January",
+          "summary": "NASA and Boeing are preparing Starliner's next flight as an uncrewed engineering mission, with launch schedules listing an Atlas V N22 from Florida as early as mid-January. Flying it without crew is the consequence of the 2024 thruster problems: the service module's doghouse heating behaviour has to be demonstrated on orbit before anyone rides it again. A successful flight would also start burning down the remaining Atlas V inventory that Starliner is tied to.",
+          "sources": [
+            {
+              "label": "Spaceflight Now",
+              "url": "https://spaceflightnow.com/launch-schedule/"
+            },
+            {
+              "label": "NASA",
+              "url": "https://www.nasa.gov/2026-news-releases/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tech, drones & defense",
+      "items": [
+        {
+          "headline": "DIU opens a $300,000 prize challenge for interceptors that can kill jet-powered drones",
+          "summary": "The Defense Innovation Unit's High Speed Intercept challenge targets Group 3 aircraft — the Shahed class, now increasingly turbojet-powered — with submissions closing Jan 22 and a live-fire demonstration set for April 2027. The required engagement envelope is the interesting part: targets at 500 to 600 km/h anywhere from 600 to 30,000 feet, which is well past what the propeller-driven FPV interceptors fielded in Ukraine can chase down. Top performers can win prototype agreements covering up to 2,500 complete interceptor rounds, so this is a production on-ramp rather than a science project.",
+          "sources": [
+            {
+              "label": "ExecutiveGov",
+              "url": "https://executivegov.com/articles/diu-high-speed-intercept-prize-challenge-drone-interceptors"
+            },
+            {
+              "label": "Euromaidan Press",
+              "url": "https://euromaidanpress.com/2026/12/29/pentagon-opens-jet-drone-interceptor-contest-to-ukrainian-makers-with-prizes-of-up-to-300000-per-solution/"
+            }
+          ]
+        },
+        {
+          "headline": "Neros gets its Bandit interceptor to SOCOM, the Marine Corps and Ukraine",
+          "summary": "Neros says it has begun delivering Bandit, an FPV interceptor that flies above 300 km/h with a 15 km range and thermal imaging, and that it went from blank sheet to fielded users in under nine months. The airframe reuses hardware from the company's Archer AI strike drone, so an autonomous terminal mode is at least architecturally available, though Neros has not said whether delivered units fly manually or on their own. Cost exchange is the whole argument: a Shahed runs $30,000 to $50,000, and comparable interceptors are being quoted around $15,000.",
+          "sources": [
+            {
+              "label": "Defense News",
+              "url": "https://defensenews.com/industry/techwatch/2026/12/30/socom-marines-get-autonomous-drone-killer-that-can-take-out-shaheds"
+            },
+            {
+              "label": "The Defense Post",
+              "url": "https://thedefensepost.com/2026/12/27/neros-ships-bandit-interceptor-drones-to-ukraine-us-special-operations-marines/"
+            }
+          ]
+        },
+        {
+          "headline": "Samsung orders tools for its Xi'an NAND fab with the US license clock running out",
+          "summary": "Samsung has ordered semiconductor test equipment for its Xi'an NAND flash plant days before the annual US export licenses covering its and SK hynix's China fabs are due to expire. The order is a bet that the licenses get renewed, because test and metrology tools are useless if the lithography and deposition approvals lapse. It is also the clearest signal yet of how the Export Controls Modernization Act will be felt in practice: not as a sales ban, but as annual, revocable permission to keep existing Chinese fabs alive.",
+          "sources": [
+            {
+              "label": "DigiTimes",
+              "url": "https://digitimes.com/news/a20261229VL213/samsung-plant-equipment-sk-hynix-2025.html"
+            }
+          ]
+        },
+        {
+          "headline": "Poland starts fielding FlyEye to the recon platoons of its K2 tank battalions",
+          "summary": "The Polish Armament Agency announced on Dec 30 that the first FlyEye systems have reached the reconnaissance platoons of its K2 Black Panther battalions, under a May 2026 contract with WB Group for 190 systems, six of them earmarked for armored forces. FlyEye is a hand-launched, modular, day-night electro-optical UAV that breaks into backpack sections, which is what lets a tank battalion operate organic ISR without a runway or a launcher vehicle. Putting the sensor inside the maneuver unit rather than at brigade is the doctrinal change worth noting.",
+          "sources": [
+            {
+              "label": "Army Recognition",
+              "url": "https://www.armyrecognition.com/news/army-news/2026/poland-begins-equipping-k2-black-panther-battalions-with-flyeye-drones-for-day-and-night-reconnaissance"
+            }
+          ]
+        },
+        {
+          "headline": "Florida moves to map air-taxi corridors along its highways",
+          "summary": "Florida House Bill 83 would direct the state to lay out a statewide network of low-altitude air-taxi corridors following existing highway rights of way. The appeal is regulatory rather than aerodynamic: highway corridors already have cleared overflight, noise tolerance and emergency access, which is most of what a certificated eVTOL route needs. The bill sets no deadline and no budget, and it arrives in a year when neither Joby nor Archer carried a paying passenger and no eVTOL has FAA type certification.",
+          "sources": [
+            {
+              "label": "DroneXL",
+              "url": "https://dronexl.co/2026/12/30/florida-hb-83-aerial-highway-network-air-taxi"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Automotive & motorsport",
+      "items": [
+        {
+          "headline": "Cox Automotive closes the books on a 24 percent drop in US EV sales",
+          "summary": "New EV sales land at roughly 971,000 for 2026, back under a million, against a total market of 16.1 million that fell only 1.6 percent. The first full year without the $7,500 federal credit did the damage, with Q4 share recovering slightly to 6.2 percent from 5.8 percent a year earlier. Used EVs went the other way, up about 26 percent to 473,000, which is what happens when three model years of lease returns meet buyers who never qualified for the credit anyway.",
+          "sources": [
+            {
+              "label": "Cox Automotive",
+              "url": "https://www.coxautoinc.com/wp-content/uploads/2026/12/Q4-2026-Forecast-and-2027-Outlook-Full-Presentation-Transcript.FINAL_.pdf"
+            },
+            {
+              "label": "Latest EV News",
+              "url": "https://www.latestevnews.com/articles/us-ev-market-2026-new-car-sales-plunge-24percent"
+            }
+          ]
+        },
+        {
+          "headline": "Tesla goes into its delivery report on the edge of a record year it lost at home",
+          "summary": "Analyst consensus is about 1.805 million deliveries for 2026, a hair under the 1.8086 million record set in 2023 and up roughly 10 percent on 2025, with European buyers trading into EVs on fuel prices offsetting China. The US tells the opposite story: Cox has Tesla down 10.2 percent to 529,077 cars and 3.3 percent of the total market. It still took more than 54 percent of US EV sales through November, up from about 45 percent — share gained by shrinking less than everyone else.",
+          "sources": [
+            {
+              "label": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/technology/article/tesla-is-on-the-cusp-of-record-annual-sales-after-2-years-of-declines-120000552.html"
+            },
+            {
+              "label": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-us-sales-set-fall-180954119.html"
+            }
+          ]
+        },
+        {
+          "headline": "Honda and Ferrari both have 2027 power units running, with less bench time to tune them",
+          "summary": "Honda has frozen its Bahrain-spec 2027 power unit and is running a prototype in an Aston Martin chassis on a full-vehicle rig at Sakura, claiming gains in combustion power, thermal efficiency and reliability without publishing numbers. Ferrari's engine chief Enrico Gualtieri says Maranello is iterating its 2026 architecture rather than starting over, with turbo and compression-ratio changes for the SF-27. The constraint both face is the same: the standard dyno allocation drops from 860 to 785 hours per manufacturer for 2027, so every hour spent chasing a combustion gain is an hour not spent on reliability.",
+          "sources": [
+            {
+              "label": "Asian Motorsport",
+              "url": "https://asianmotorsport.com/honda-2027-f1-engine-spec-fixed-fukao-sakura/"
+            },
+            {
+              "label": "Paddock News",
+              "url": "https://www.paddocknews24.com/en/news-f1/ferraris-2027-f1-engine-gualtieri-explains-why-maranello-wont-start-from-scratch/"
+            }
+          ]
+        },
+        {
+          "headline": "Dakar 2027 opens in Saudi Arabia on Jan 9 with 120 riders from 31 countries",
+          "summary": "The ASO entry list for the two-wheel categories, RallyGP and Rally2, closed at 120 names from 31 nations, with the prologue on Jan 9 and the first full stage running Nador to Bouarfa on Jan 11. The supplementary regulations again make Marlink's IRITRACK the mandatory tracking and safety system, without which a vehicle does not clear scrutineering. For an engineering audience it is the most instructive event of the calendar: a fortnight at 100 percent duty cycle over terrain no durability rig reproduces.",
+          "sources": [
+            {
+              "label": "SpeedWeek",
+              "url": "https://www.speedweek.com/en/a/rallye-raid/dakar-2027-120-competitors-german-speaking"
+            },
+            {
+              "label": "FIM",
+              "url": "https://www.fim-moto.com/fileadmin/2027_Dakar__KSA__-_Supplementary_Regulations_FIM_Approved.pdf?t=1796737251"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "engineersCorner": {
+    "headline": "500 to 600 km/h, from 600 to 30,000 feet",
+    "body": "That is the engagement envelope DIU published for its new interceptor prize challenge, and the numbers explain why cheap quadcopter-derived interceptors do not stretch to cover it: a roughly 150 m/s closing problem across a nearly 30,000-foot altitude band needs a propulsor that still makes useful thrust in thin air, which small rotors do not. The economics are just as blunt. Against a target reported at $30,000 to $50,000, comparable interceptors are being quoted near $15,000 — on the order of a 2-to-1 cost exchange, in a mission where ground-based air defense has historically run closer to 100-to-1 the wrong way."
+  },
+  "footnote": "Compiled from public reporting on Dec 31, 2026. Direct article fetches were blocked by this session's network policy, so items were cross-checked across search results rather than read in full; figures attributed to analysts are forecasts, not reported results."
+}
