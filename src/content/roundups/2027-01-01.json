@@ -1,0 +1,290 @@
+{
+  "date": "2027-01-01",
+  "title": "Daily Briefing — Friday, January 1",
+  "coverage": "Covering roughly Dec 30 through the morning of Jan 1 (Mountain time), widened past 24 hours because New Year's Eve and New Year's Day produced very little fresh reporting; a few status items reach back to Dec 27-29 where nothing newer exists. Research note: this session's network policy again blocked every direct article fetch — reuters.com, rocketlabcorp.com and nasaspaceflight.com were all refused or failed to resolve — and nytimes.com is blocked to the search agent outright, so nothing below was read as a full article. Items are assembled from search-result reporting cross-checked across outlets, with primary sources linked where they exist. The NYT check was made indirectly through aggregators and secondary coverage: the Dec 30 technology desk published an investigation into SpaceX engineers' use of Anthropic's Claude to help train Grok, which leads the briefing below. To read full articles in future runs, nytimes.com, reuters.com, arstechnica.com, theverge.com, spacenews.com and defensenews.com need to be allowed in the session's network settings.",
+  "top": [
+    {
+      "headline": "NYT says SpaceX engineers used Claude to help train Grok; Musk disputes the framing",
+      "summary": "The New York Times reported on Dec 30 that SpaceX engineers drew on Anthropic's Claude for more than a year to improve Grok, working around successive account blocks. Musk did not deny the use but called the volume negligible against roughly 130 trillion training tokens, and called the report half-truths."
+    },
+    {
+      "headline": "Four people shipped a 2.66-trillion-parameter open-weight model for about $7.5M",
+      "summary": "River AI, founded by xAI co-founder Igor Babuschkin, released River-1-Base on Dec 31 under a permissive commercial license. The claim that a four-person team pretrained it in about 60 days on 2,304 GB300s resets expectations for what frontier-scale pretraining costs."
+    },
+    {
+      "headline": "SpaceX closed 2026 with 136 Falcon missions and the first full Starship double catch",
+      "summary": "The company flew 133 Falcon 9s, 3 Falcon Heavies and 5 Starships, down from 165 Falcon flights in 2025 as it deliberately throttles Falcon in favor of Starship. The year's final Starship flight caught both the Super Heavy booster and the ship, the first full recovery of an orbital launch system."
+    }
+  ],
+  "sections": [
+    {
+      "name": "AI",
+      "items": [
+        {
+          "headline": "River AI releases River-1-Base, a 2.66T open-weight MoE",
+          "summary": "The model is a mixture-of-experts with 2.66 trillion total parameters but only 52.8 billion active per token, a native 1M-token context, and 15.42T training tokens. River says four people built it in about 60 days on 2,304 Nvidia GB300s for roughly $7.5 million in pretraining compute, and shipped weights on Hugging Face under a license allowing commercial use, fine-tuning, distillation and redistribution, provided derivatives keep River in the name. It is a raw base checkpoint with no instruction tuning or RL, and the benchmark claims beating DeepSeek V4 Pro on coding and math are self-reported; it reportedly trails DeepSeek on SimpleQA and TriviaQA.",
+          "sources": [
+            {
+              "label": "Implicator",
+              "url": "https://www.implicator.ai/river-ai-river-1-base-open-weight-model-license/"
+            },
+            {
+              "label": "OfficeChai",
+              "url": "https://officechai.com/ai/former-xai-cofounder-igor-babuschkins-river-ai-releases-2-66-trillion-parameter-open-model-built-by-4-people-in-60-days-says-it-beats-deepseek-v4-pro-base/"
+            }
+          ]
+        },
+        {
+          "headline": "Grok 5 opens a limited beta and lands fourth on the Intelligence Index",
+          "summary": "xAI opened Grok 5 to select users on Dec 31 with a reported 50 percent API discount during the beta. Artificial Analysis scores it 60 on its Intelligence Index v5.1.1, a large jump from 34 for Grok 4.7, but that places it fourth behind Claude Opus 5.6 at 65, Claude Fable 5.2 at 62 and GPT-6.3 Astra at 61. Musk's claim that it beats all public frontier models rests on internal Tesla and SpaceX engineering benchmarks rather than the public index.",
+          "sources": [
+            {
+              "label": "Artificial Analysis",
+              "url": "https://artificialanalysis.ai/models/grok-5"
+            },
+            {
+              "label": "BigGo Finance",
+              "url": "https://finance.biggo.com/news/cc2b9bb5-51f2-4f07-9137-051a8d42ba94"
+            }
+          ]
+        },
+        {
+          "headline": "The Times investigation into SpaceX's Claude use, and Musk's reply",
+          "summary": "Citing current and former employees, the NYT reported SpaceX used Anthropic's models for over a year to improve Grok, with staff allegedly shifting to personal accounts after a January cutoff and then to third-party wrappers. Musk responded that Claude coding examples were a microscopic share of roughly 130 trillion tokens and noted Tesla signed a long-term Anthropic agreement; Anthropic declined to comment. Per the Times, the engineers who train Grok still do not have Claude access, a point Musk did not address.",
+          "sources": [
+            {
+              "label": "The Next Web",
+              "url": "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation"
+            },
+            {
+              "label": "Gizmodo",
+              "url": "https://gizmodo.com/elon-musks-spacex-secretly-used-claude-to-train-grok-report-2000859014"
+            },
+            {
+              "label": "TheWrap",
+              "url": "https://www.thewrap.com/industry-news/tech/ny-times-responds-to-musk-calling-paper-worst-rag-over-spacex-tesla-ai-report/"
+            }
+          ]
+        },
+        {
+          "headline": "Nvidia ends 2026 lower as the chip-diversion story keeps biting",
+          "summary": "Nvidia closed the final session of 2026 at $134.85, down 1.33 percent, with coverage tying the slide to Singapore's chip-diversion probe, reported order cancellations and the Fed's December minutes. It caps a quarter in which Reuters reported Nvidia suspended China shipments of several chips that actually comply with US export rules, and the Senate passed broader export-control legislation. For anyone sizing compute budgets, the supply picture into 2027 is now as much a policy variable as an engineering one.",
+          "sources": [
+            {
+              "label": "Motley Fool",
+              "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-nvidia-ends-2026-down-amid-ai-chip-probe-fallout/"
+            },
+            {
+              "label": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Space",
+      "items": [
+        {
+          "headline": "SpaceX's 2026 ledger: 136 Falcon missions, 5 Starships, a 37-flight booster",
+          "summary": "The official year-end tally is 133 Falcon 9 and 3 Falcon Heavy flights plus 5 Starship missions, against 165 Falcon launches in 2025. The drop is deliberate: SpaceX is ramping Falcon down as Starship takes over, and two Starship flights carried a combined 50 Starlink V3 satellites during a 57-day gap in Falcon Starlink missions. One first stage flew and landed for the 37th time, a new reuse record.",
+          "sources": [
+            {
+              "label": "Starlust",
+              "url": "https://starlust.org/spacex-ended-2026-with-136-falcon-launches-5-starship-flights-heres-how-that-compares-to-2025/"
+            },
+            {
+              "label": "Drive Tesla",
+              "url": "https://driveteslacanada.ca/news/spacex-2026-launches/"
+            }
+          ]
+        },
+        {
+          "headline": "Rocket Lab closes the year on 26 Electron launches, a company record",
+          "summary": "The Dec 27 mission from Mahia was Electron's 105th flight overall and set a new annual record of 26, after a Dec 23 LOXSAT flight for Eta Space and NASA. Neutron's debut has slipped into 2027 while the company works through fixes to a first-stage tank issue found earlier in the year. Electron's cadence is now the closest thing the small-launch market has to a metronome.",
+          "sources": [
+            {
+              "label": "Via Satellite",
+              "url": "https://satellitetoday.com/launch/2026/12/30/rocket-lab-ends-2026-with-new-record-of-26-electron-launches"
+            }
+          ]
+        },
+        {
+          "headline": "January's manifest: Starliner-1 cargo and a New Glenn return to flight",
+          "summary": "Launch guides list Starliner-1, an uncrewed cargo run to the ISS on an Atlas V, targeting Jan 19 at 2:35 p.m. EST, though trackers still flag it as to-be-confirmed. Blue Origin is separately targeting January for New Glenn's return to flight after the on-pad explosion in May 2026. Both dates have moved before, so treat them as intent rather than schedule.",
+          "sources": [
+            {
+              "label": "WESH",
+              "url": "https://www.wesh.com/article/starship-new-glenn-expected-to-take-flight-in-2027/74656996"
+            },
+            {
+              "label": "Launch Photography",
+              "url": "https://www.launchphotography.com/Launch_Viewing_Guide.html"
+            }
+          ]
+        },
+        {
+          "headline": "A reusable methane Long March was on the pad for New Year's Eve",
+          "summary": "Trackers listed Long March 12A Flight 2, the second test of the reusable methane-fueled variant, from Jiuquan at 00:00 UTC on Dec 31 after a 31-day slip, with a Long March 10A demo flight from Wenchang also penciled in for the same date. Neither outcome is confirmed in available reporting, and Chinese launches are often only announced after the fact. The 12A is China's most visible attempt at a Falcon-class reusable first stage.",
+          "sources": [
+            {
+              "label": "Space Launch Live",
+              "url": "https://spacelaunchlive.com/launches/long-march-12a-flight-2/"
+            },
+            {
+              "label": "Spaceflight Now",
+              "url": "https://spaceflightnow.com/2026/12/29/live-coverage-spacex-falcon-9-to-launch-data-satellite-for-u-s-space-force/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tech, drones & defense",
+      "items": [
+        {
+          "headline": "Ukraine confirms a first combat intercept by a domestic active protection system",
+          "summary": "Ukraine's defense ministry said on Dec 30 that a locally developed APS knocked down Russian FPV drones in its first combat test, built with Brave1 funding and designed for cheap, rapid mass production. Name, manufacturer and specs are undisclosed. It lands in a year where the economics drove everything: interceptors are targeted at $20,000-25,000 a shot against jet-powered Shaheds estimated at $100,000-150,000 each.",
+          "sources": [
+            {
+              "label": "United24 Media",
+              "url": "https://united24media.com/war-in-ukraine/ukraines-new-active-protection-system-intercepts-russian-drones-in-first-combat-test-25696"
+            },
+            {
+              "label": "Defense News",
+              "url": "https://www.defensenews.com/global/europe/2026/09/09/ukrainian-industry-scrambles-to-field-interceptors-against-russian-jet-drones/"
+            }
+          ]
+        },
+        {
+          "headline": "Part 108 enters 2027 still unpublished, past its statutory deadline",
+          "summary": "The FAA's BVLOS rule missed the Dec 7 deadline Congress set in 49 U.S.C. 44811, and as of late December the final text had not hit the Federal Register, so BVLOS still runs on Part 107 waivers. One report says the White House finished its review on Dec 22 and cleared the rule with changes. The reported sticking point is a provision requiring manned aircraft not broadcasting ADS-B Out to yield to a Part 108 drone, which is the crux of how uncrewed traffic gets real airspace rights.",
+          "sources": [
+            {
+              "label": "Sky.Trade",
+              "url": "https://sky.trade/articles/part-108-bvlos-final-rule-stuck"
+            },
+            {
+              "label": "Drone Pilot Ground School",
+              "url": "https://www.dronepilotgroundschool.com/part-108/"
+            }
+          ]
+        },
+        {
+          "headline": "eVTOL turns the corner into 2027 with no type certificate issued",
+          "summary": "No eVTOL holds FAA type certification entering 2027, so none can carry paying US passengers yet. Joby says it is in the fifth and final certification stage with TIA flight testing expected early in 2027, and flew piloted missions between Dubai International and Dubai Marina on Dec 14; Archer's Midnight is in its final phase and flying in Los Angeles, having closed its acquisition of Boeing's Wisk, Insitu and SkyGrid on Dec 1. Dubai is still aiming at commercial service in 2027.",
+          "sources": [
+            {
+              "label": "Holstein Aviation",
+              "url": "https://holsteinaviation.com/2026/12/29/what-is-an-evtol-where-certification-and-deliveries-stand-heading-into-2027/"
+            },
+            {
+              "label": "The Drone U",
+              "url": "https://www.thedroneu.com/blog/air-taxi-passenger-flights-slide-toward-2027-as-joby-waits-on-faa-tia-testing-and-archer-heads-to-los-angeles/"
+            }
+          ]
+        },
+        {
+          "headline": "CES opens Jan 6 with robotics on 50,000 square feet and Nova Lake on deck",
+          "summary": "Previews point to Intel's Nova Lake as the headline CPU reveal, AMD showing Zen 6 mobile with Olympic Ridge desktop pushed to Computex, and at least 50,000 square feet given over to robotics. Qualcomm's CEO takes the inaugural CES Foundry keynote on Jan 6, with its Dragonwing IQ10 robotics reference design quoted at an 18-core Oryon and up to 700 TOPS. Samsung is rumored to debut a humanoid and Agility plans a physical Digit 5 prototype; analysts frame the show as the year AI pivots from training scale to cheap inference.",
+          "sources": [
+            {
+              "label": "TrendForce",
+              "url": "https://www.trendforce.com/news/2026/12/28/news-ces-2027-preview-nvidia-may-outline-server-rental-plans-amd-intel-cpu-updates-samsung-humanoid-debut/"
+            },
+            {
+              "label": "Micro Center",
+              "url": "https://www.microcenter.com/site/mc-news/article/ces-2027-preview-what-to-expect.aspx"
+            }
+          ]
+        },
+        {
+          "headline": "DIU's fleet-orchestration award goes to Anduril, Palantir and SpaceX",
+          "summary": "The Department of War and DIU picked all three for the Autonomous Vehicle Orchestrator challenge, software meant to let a single operator command mixed air, sea and land uncrewed fleets, out of more than 200 submissions. Individual values were not disclosed. One-to-many control is the autonomy bottleneck that actually decides force structure, so this is the contract worth watching in 2027.",
+          "sources": [
+            {
+              "label": "Naval News",
+              "url": "https://www.navalnews.com/naval-news/2026/12/us-diu-autonomous-vehicle-orchestrator-winners/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Automotive & motorsport",
+      "items": [
+        {
+          "headline": "Tesla's Q4 number lands tomorrow, right on the edge of an all-time record",
+          "summary": "Tesla reports Q4 2026 deliveries on Jan 2 and needs roughly 483,901 to beat its 2023 annual record of 1,808,581. Company-compiled consensus is about 481,871, Bloomberg's survey about 481,711 and Reuters via Visible Alpha about 479,000, so the record comes down to a rounding error on a quarter. Europe has carried the growth while China domestic sales lagged most of the year and US sales fell.",
+          "sources": [
+            {
+              "label": "Not a Tesla App",
+              "url": "https://www.notateslaapp.com/news/5280/tesla-q4-2026-deliveries-what-to-expect-on-jan-2"
+            },
+            {
+              "label": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/technology/article/tesla-is-on-the-cusp-of-record-annual-sales-after-2-years-of-declines-120000552.html"
+            }
+          ]
+        },
+        {
+          "headline": "BYD goes into the quarter on a fourth straight monthly BEV record",
+          "summary": "BYD posted 322,520 fully electric sales in November, its fourth consecutive monthly record, with October and November combining for 628,263. If December merely matched November, the quarter would land near 950,000 BEVs, roughly double Tesla's expected figure. That projection is a hypothetical rather than a reported result, but the direction of travel is not in doubt.",
+          "sources": [
+            {
+              "label": "KuCoin",
+              "url": "https://www.kucoin.com/news/flash/byd-expected-to-outsell-tesla-2-to-1-in-q4-2026"
+            }
+          ]
+        },
+        {
+          "headline": "State EV rules flip over at midnight, and the federal credit is still gone",
+          "summary": "With no federal replacement after the $7,500 clean vehicle credit expired for vehicles acquired after Sept 30, 2025, the action is all at state level. Colorado's credit rises from $750 to $2,000 on Jan 1 but its MSRP ceiling drops from $80,000 to $50,000, which disqualifies a chunk of the market. Utah's annual EV fee goes from $180 to $280, New Mexico adds $70 for EVs and $35 for plug-in hybrids, and Vermont switches to 1.4 cents per mile capped at $178.",
+          "sources": [
+            {
+              "label": "Electron Motion",
+              "url": "https://electronmotion.com/2026/12/31/ev-registration-fees-2027/"
+            },
+            {
+              "label": "Tax Title License Calculator",
+              "url": "https://taxtitlelicensecalculator.com/guides/car-registration-fee-increases-2027/"
+            }
+          ]
+        },
+        {
+          "headline": "Formula E's Gen4 car starts its debut season with permanent all-wheel drive",
+          "summary": "Season 13 is the Gen4 car's first, and the package is a genuine step: 600 kW peak in qualifying and Attack Mode, about 450 kW in normal race running, and up to 700 kW of regenerative braking capability. It is the only single-seater racing car with permanent all-wheel drive, and runs two distinct aero configurations, high downforce for qualifying and low drag for the race. The São Paulo round, listed for Mar 13, closes the opening Americas leg.",
+          "sources": [
+            {
+              "label": "Racer",
+              "url": "https://racer.com/2025/11/05/formula-e-reveals-gen-4-car"
+            },
+            {
+              "label": "FIA Formula E",
+              "url": "https://www.fiaformulae.com/en/formula-e-gen4-unleashed"
+            }
+          ]
+        },
+        {
+          "headline": "F1's 2027 grid is locked, with Haas the only line-up change",
+          "summary": "All 22 seats across 11 teams are settled heading into the season, with Rafael Câmara stepping into Haas alongside Oliver Bearman in place of Esteban Ocon. Ferrari keeps Hamilton and Leclerc, Red Bull runs Verstappen and Hadjar, Mercedes retains Russell and Antonelli. The quiet driver market matters because 2027 is the year teams are meant to be chasing the revised power-unit balance rather than rebuilding line-ups.",
+          "sources": [
+            {
+              "label": "Formula1.com",
+              "url": "https://www.formula1.com/en/latest/article/2027-f1-line-ups-confirmed-in-full-who-is-on-the-grid-for-next-season.4CSw0BzYUotJ459iJ8jEGX"
+            },
+            {
+              "label": "RacingNews365",
+              "url": "https://racingnews365.com/complete-f1-2027-confirmed-driver-line-ups"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "engineersCorner": {
+    "headline": "A 2 percent activation ratio is the whole trick",
+    "body": "River-1-Base holds 2.66 trillion parameters but fires only 52.8 billion of them per token — an activation ratio of about 1.98 percent. That is why a model with nearly three trillion weights can be pretrained for roughly $7.5 million on 2,304 GB300s: you pay memory for the full parameter count but FLOPs for only a fiftieth of it. The catch shows up in serving, where one packed layout still needs on the order of 1.88 TB resident on GPU, so the sparsity buys you compute, not footprint."
+  },
+  "footnote": "Compiled from public reporting, cross-checked across outlets where sources disagreed. Direct article fetching was blocked in this run, so items are based on search-result reporting rather than full article text; figures attributed to single aggregator sources are flagged as such in the text."
+}
