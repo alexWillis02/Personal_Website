@@ -1,0 +1,300 @@
+{
+  "date": "2027-01-02",
+  "title": "Daily Briefing — Saturday, January 2",
+  "coverage": "Covering roughly Dec 31 through midday Jan 2 (Mountain time), with a few items reaching back to Dec 28-29 where the New Year holiday produced no newer reporting. Research note: this session's network policy again blocked every direct article fetch (tesla.com and racefans.net both failed to resolve), so nothing below was read as full article text. Items are assembled from search-result reporting cross-checked across outlets, with primary sources linked where they exist. The NYT check was made indirectly through aggregators: the Dec 31 technology desk ran Cade Metz on AI generating genuinely new mathematics, which appears in the AI section, and a Jan 1 piece on new U.S. laws taking effect. Where only a single secondary outlet carries a figure, the text says so. To read full articles in future runs, nytimes.com, reuters.com, arstechnica.com, theverge.com, spacenews.com, twz.com and tesla.com need to be allowed in the session's network settings.",
+  "top": [
+    {
+      "headline": "Incoming House Speaker Jeffries calls for a pause on advanced AI",
+      "summary": "Hakeem Jeffries told the Financial Times on Jan 1 that frontier AI development should slow and pause until public safety is protected, days before Democrats take control of Congress on Jan 3. He set no duration, no definition of \"advanced,\" and no enforcement mechanism, and any pause would need a law signed by a president who has rejected AI regulation outright."
+    },
+    {
+      "headline": "Tesla closes 2026 with a record quarter: 511,037 deliveries and 20.7 GWh of storage",
+      "summary": "Q4 deliveries came in at 511,037 against a consensus near 480,000, lifting full-year 2026 to 1,835,718 vehicles, up 12.2 percent and an all-time record. Energy storage deployed 20.7 GWh in the quarter and 56.7 GWh for the year, up 21.4 percent, which is now the fastest-growing line in the business."
+    },
+    {
+      "headline": "The U.S. chip export law took effect Jan 1 without the president's signature",
+      "summary": "The Export Controls Modernization Act, passed 331-0 in the House on Dec 21, became law on Jan 1 after Trump declined to sign it, barring Blackwell-class accelerators from China. H200 and earlier parts escape an outright ban but now require Commerce to notify Congress 15 days before approving an export."
+    }
+  ],
+  "sections": [
+    {
+      "name": "AI",
+      "items": [
+        {
+          "headline": "Jeffries calls for an advanced-AI pause, and Sanders backs it within hours",
+          "summary": "The incoming Speaker told the FT he wants frontier development slowed or paused until public safety is protected, alongside mandatory independent safety testing and a ban on AI-driven surveillance pricing. He and Rep. Greg Casar introduced the Ban Artificial Superintelligence Act in September, which would pause the most advanced work. The practical path is narrow: a statutory pause needs both chambers plus a signature, and most frontier-lab executives, Dario Amodei included, back pacing rules but oppose a halt.",
+          "sources": [
+            {
+              "label": "U.S. News (Reuters)",
+              "url": "https://www.usnews.com/news/politics/articles/2027-01-01/incoming-us-house-speaker-jeffries-urges-ai-pause-ft-reports"
+            },
+            {
+              "label": "Investing.com (FT)",
+              "url": "https://uk.investing.com/news/technology-news/incoming-us-house-speaker-jeffries-calls-for-pause-in-ai-development--ft-5057144"
+            }
+          ]
+        },
+        {
+          "headline": "Arcee open-sources a 426B model that runs its middle layers three times",
+          "summary": "Neo-Flash-Base is a 426-billion-parameter sparse MoE with only 7.04B parameters active per pass and a 512K context, trained on 18 trillion tokens in about 19 days on 2,016 GB300 GPUs. The architectural trick is recurrent depth: the middle 24 layers are looped three times for an effective 96-layer stack, buying reasoning depth without the parameter count or the memory traffic of 96 distinct layers. The companion Neo-Lite-Base is 206B with 4.07B active and a claimed 65-trillion-token budget, the largest publicly reported for an open-weight model; both are base checkpoints under OpenMDW-1.1, with post-trained versions still to come.",
+          "sources": [
+            {
+              "label": "AlphaSignal",
+              "url": "https://alphasignal.ai/news/arcee-releases-neo-flash-a-426b-sparse-model-that-loops-layers-3-times"
+            },
+            {
+              "label": "Dealroom",
+              "url": "https://dealroom.co/news/186181-arcee-open-sources-426b-and-206b-base-models-after-withholding-them/"
+            }
+          ]
+        },
+        {
+          "headline": "Illinois' frontier AI disclosure rule went live Jan 1, alongside dozens of state AI laws",
+          "summary": "Illinois SB 315, the Artificial Intelligence Safety Measures Act, now requires large developers (reported threshold: over $500 million in annual revenue) to keep a current statement on file with the state and pay a fee before running frontier models there, with whistleblower protections attached. The heavier audit framework is deferred to Jan 1, 2028, and New York's amended RAISE Act took effect on the same date. Counts of what landed on Jan 1 vary by tracker, from 44 AI laws to 55 compliance milestones, so treat the totals as approximate.",
+          "sources": [
+            {
+              "label": "Latham & Watkins",
+              "url": "https://www.lw.com/en/insights/illinois-joins-growing-state-level-effort-to-regulate-frontier-ai-with-new-safety-measures-act"
+            },
+            {
+              "label": "Yahoo News",
+              "url": "https://www.yahoo.com/news/politics/articles/list-major-ai-laws-going-180559132.html"
+            }
+          ]
+        },
+        {
+          "headline": "NYT: longtime skeptics now say AI is producing genuinely new mathematics",
+          "summary": "Cade Metz reported on Dec 31 that OpenAI researchers turned agents loose on open problems in math and computer science this fall, and that the agents developed a framework now being called \"tensor geometry,\" starting from a question about logic circuits in chips. Twelve manuscripts dated Dec 11 were posted to the openai/math GitHub repository; none are peer reviewed, and mathematician James Maynard called the output \"totally strange to me.\" Two researchers, David Bryant and Paul Tupper, argue the new objects map onto \"diversities,\" an existing framework, which is the interesting tension: novel presentation may not mean novel mathematics.",
+          "sources": [
+            {
+              "label": "Crypto Briefing",
+              "url": "https://cryptobriefing.com/openai-ai-agents-tensor-geometry-math/"
+            },
+            {
+              "label": "Gadget Review",
+              "url": "https://www.gadgetreview.com/ai-is-discovering-new-math-so-strange-that-even-experts-are-struggling-to-explain-it"
+            }
+          ]
+        },
+        {
+          "headline": "OpenAI's 2027 compute bill is reported at $90B-plus as it seeks $20B more",
+          "summary": "The Information puts OpenAI's 2027 compute spending at at least $90 billion, against a reported $20 billion private raise in which several existing investors declined to participate. For scale, that single-year compute line is roughly the annual revenue of a Fortune 150 company, and it is the number that makes every frontier lab's capital structure a hardware story rather than a software one. Single-outlet reporting relayed through a newsletter, so treat the figures as unconfirmed.",
+          "sources": [
+            {
+              "label": "Infra Native",
+              "url": "https://infranative.substack.com/p/inp-last-week-129-openais-2027-compute"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Space",
+      "items": [
+        {
+          "headline": "Artemis III's SLS short stack is on 39B, with a tanking test no earlier than Jan 6",
+          "summary": "The core stage and solid boosters rolled out to Launch Complex 39B on Dec 28, and NASA has set a fueling test for NET Jan 6 to wring out new propellant-loading hardware and revised countdown procedures. The cryo test is the real gate here: the Artemis I campaign lost months to hydrogen leaks at the quick-disconnect, so loading 537,000 gallons of LH2 and LOX cleanly is what converts a summer 2027 target into a schedule. Artemis III is now a crewed Earth-orbit test rather than a landing, with the first crewed landing pushed to Artemis IV in early 2028.",
+          "sources": [
+            {
+              "label": "TLDR Daily News (via SpaceNews)",
+              "url": "https://tldrdailynews.com/news/science/space/nasa-sets-jan-6-tanking-test-for-artemis-iii-short-stack-mxzdq1jtyl"
+            },
+            {
+              "label": "SpaceNews",
+              "url": "https://spacenews.com/nasa-delays-artemis-2-and-3-missions/"
+            }
+          ]
+        },
+        {
+          "headline": "New Glenn's return to flight is a January item, seven months after the pad explosion",
+          "summary": "Blue Origin is targeting January for the Blue Ring-1 mission, the vehicle's first flight since a May 28 prelaunch explosion wrecked its only Florida pad. CEO Dave Limp tied the slip to pad reconstruction, and no specific date has been announced; one third-party schedule lists Jan 31, which does not match the early-January target and should be treated as unconfirmed. The flight matters beyond Blue Origin, since New Glenn is the ride for the Blue Moon lander in NASA's later Artemis architecture.",
+          "sources": [
+            {
+              "label": "Starlust",
+              "url": "https://starlust.org/blue-origins-new-glenn-return-flight-slips-to-january-2027-ceo-dave-limp-announces/"
+            },
+            {
+              "label": "U.S. News (FT)",
+              "url": "https://www.usnews.com/news/top-news/articles/2026-11-05/blue-origin-delays-new-glenn-rocket-launch-into-january-ft-reports"
+            }
+          ]
+        },
+        {
+          "headline": "Starship's first Florida launch is still a January target, from LC-39A",
+          "summary": "Musk said in December that Starship would begin flying from the Space Coast in January 2027, from Pad 39A at Kennedy, with no date yet announced. Moving Starship off Starbase is the structural change: a second launch site decouples the cadence from one stretch of Texas coastline and puts the vehicle on the range it needs for the Artemis lander timeline. Nothing flew on Jan 1 or Jan 2 that trackers confirm, so the manifest is still entirely forward-looking.",
+          "sources": [
+            {
+              "label": "ClickOrlando",
+              "url": "https://www.clickorlando.com/news/local/2026/12/08/spacex-starship-will-launch-from-florida-in-january-2027-elon-musk-says/"
+            }
+          ]
+        },
+        {
+          "headline": "The 2027 previews land, and Chang'e-7 is the one to watch",
+          "summary": "Year-ahead pieces published Jan 1-2 line up Artemis III, New Glenn's return, and China's Chang'e-7, currently estimated for February on a Long March 5. Chang'e-7 targets the lunar south pole with an orbiter, lander, rover, and a hopping probe designed to fly into a permanently shadowed crater to look for water ice directly. Also on the 2027 board: Mengzhou 1, an uncrewed test of China's crew capsule on the Long March 10A, which is the clearest public marker of how close the Chinese crewed lunar program actually is.",
+          "sources": [
+            {
+              "label": "Euronews",
+              "url": "https://www.euronews.com/2027/01/02/space-2027-missions-technologies-and-trends-to-watch"
+            },
+            {
+              "label": "Live Science",
+              "url": "https://livescience.com/space/space-exploration/artemis-iii-to-change-7-the-biggest-space-missions-coming-in-2027"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tech, drones & defense",
+      "items": [
+        {
+          "headline": "Blackwell is shut out of China by a law the president refused to sign",
+          "summary": "The Export Controls Modernization Act (S. 6088) cleared the House 331-0 on Dec 21 and became law Jan 1 without a signature, after Trump said signing would do \"serious damage\" to the China relationship. Blackwell-class accelerators are barred; H200 and prior generations are not, but Commerce must notify Congress 15 days before approving any such export, which turns each sale into a scheduled political event. Beijing's Commerce Ministry called it an overreach of national security authority.",
+          "sources": [
+            {
+              "label": "Unbiased Headlines",
+              "url": "https://unbiasedheadlines.com/article/chip-export-curbs-on-china-became-law-jan-1-without-trumps-signature"
+            },
+            {
+              "label": "Kalkine",
+              "url": "https://kalkine.com/news/artificial-intelligence/what-the-export-controls-modernization-act-of-2026-does-to-nvidias-blackwell-chips-in-china"
+            }
+          ]
+        },
+        {
+          "headline": "TSMC's price increases start this month, against a reported $80B capex year",
+          "summary": "Reported increases take effect in January across nodes, with a baseline variously put at 3-6 percent on wafer-out pricing and 5-10 percent overall, and steeper surcharges on AI-related orders. A Jan 1 briefing pegs TSMC's 2027 capital spending plan at a record $80 billion. Every downstream accelerator, phone SoC, and automotive controller prices off this, so the number to watch is TSMC's Q4 report on Jan 14, which is where the guidance becomes official rather than supply-chain chatter.",
+          "sources": [
+            {
+              "label": "TechNewsReel",
+              "url": "https://technewsreel.com/semiconductors-and-chips/tsmc-to-raise-chipmaking-prices-across-all-nodes-in-january-2027"
+            },
+            {
+              "label": "Distill Intelligence",
+              "url": "https://www.distillintelligence.com/briefings/semiconductors-ai-chips-2027-01-01"
+            }
+          ]
+        },
+        {
+          "headline": "Anduril's Fury flew with something other than an AMRAAM under the wing",
+          "summary": "Imagery published Dec 29, shot Dec 12 near Mexico Beach, Florida, shows a YFQ-44A carrying an unidentified store on what appears to be a BRU-78 Dual Carriage System rack under the left wing, with an empty AMRAAM rail on the right. If it holds, this is the first known airborne carry of anything but an air-to-air missile on the aircraft, and the clearest sign yet that the CCA is being grown into a strike platform. The store cannot be positively identified at that range, and neither Anduril nor the Air Force has named it; a separate ground fit check previously showed 70mm rocket pods and 500-pound-class JDAMs on the same racks.",
+          "sources": [
+            {
+              "label": "The War Zone",
+              "url": "https://www.twz.com/air/andurils-fury-fighter-drone-spotted-flying-with-unidentified-weapon-under-its-wing"
+            }
+          ]
+        },
+        {
+          "headline": "Cuba concedes a drone program at the shipyard U.S. aircraft bombed",
+          "summary": "Cuba's military acknowledged that scores of aerial and naval drones were in development at the bombed Havana shipyard, insisting the systems were strictly defensive. Declassified intelligence reported Jan 1 describes a program leaning heavily on Chinese components for both air and underwater vehicles, while stopping short of showing any imminent attack plan. Neither the size nor the range of the inventory has been specified, which is precisely the gap that makes the assessment hard to bound.",
+          "sources": [
+            {
+              "label": "CBS News",
+              "url": "https://www.cbsnews.com/news/cuba-says-drones-bombed-military-site-defensive/"
+            },
+            {
+              "label": "Fox News",
+              "url": "https://www.foxnews.com/world/declassified-intelligence-reveals-cubas-aerial-maritime-drone-buildup-us-strikes"
+            }
+          ]
+        },
+        {
+          "headline": "CES opens Jan 6 with bipedal humanoids from LG and Samsung",
+          "summary": "LG will show a bipedal version of its CLOiD humanoid at a Jan 5 world premiere, and Samsung plans its first humanoid prototype, built around dexterous hand manipulation for factory work and aimed at deployment by 2030. Neither has released specs, pricing, or autonomy details, so the interesting question at the show is whether anything walks and manipulates untethered rather than on a teleoperation link. Emotiv and Donut Robotics are explicit about theirs: a brain-computer-interface operator driving a humanoid, no voice or joystick, which is teleoperation, not autonomy.",
+          "sources": [
+            {
+              "label": "Hwbusters",
+              "url": "https://hwbusters.com/news/lg-cloid-bipedal-humanoid-robot-ces-2027/"
+            },
+            {
+              "label": "NewsBytes",
+              "url": "https://www.newsbytesapp.com/news/science/samsung-to-debut-humanoid-robot-prototype-at-ces-in-january-2027/tldr"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Automotive & motorsport",
+      "items": [
+        {
+          "headline": "Tesla books a record quarter and a record year",
+          "summary": "Q4 deliveries of 511,037 beat consensus near 480,000 by roughly 6.6 percent, with 506,455 produced, meaning Tesla drew down inventory rather than building it. Full-year 2026 finished at 1,835,718 deliveries, up 12.2 percent from 1,636,129 and past the old 2023 high. Storage is the quieter story: 20.7 GWh deployed in Q4 against an expected 16.8 GWh, and 56.7 GWh for the year. Financials come Jan 21, and Tesla cautions that delivery counts are not a proxy for them.",
+          "sources": [
+            {
+              "label": "roic.ai",
+              "url": "https://www.roic.ai/news/tesla-q4-deliveries-beat-expectations-by-66-setting-records-01-02-2027"
+            },
+            {
+              "label": "Electric-Vehicles.com",
+              "url": "https://eletric-vehicles.com/tesla/tesla-posts-record-year-as-q4-deliveries-jump-22-to-511037/"
+            }
+          ]
+        },
+        {
+          "headline": "BYD's year was flat at home and a blowout abroad",
+          "summary": "December NEV sales were 483,860, up 15.1 percent year over year but down 3.3 percent sequentially, closing 2026 at 4,605,774 units, a gain of 0.07 percent over 2025. The entire story is geographic: overseas passenger-vehicle and pickup sales jumped 76.5 percent to 1,852,552, which is now roughly 40 percent of volume. A company that stopped growing in China and grew 76 percent everywhere else is a different competitive problem for European and Japanese incumbents than the 2025 version was.",
+          "sources": [
+            {
+              "label": "CnEVPost",
+              "url": "https://cnevpost.com/2027/01/01/byd-sales-dec-2026/"
+            },
+            {
+              "label": "CnEVPost roundup",
+              "url": "https://cnevpost.com/2027/01/01/roundup-china-ev-deliveries-dec-2026/"
+            }
+          ]
+        },
+        {
+          "headline": "F1's 2027 rules are now in force, and the combustion engine wins back ground",
+          "summary": "The hybrid split moves from 53:47 to 58:42 in favor of combustion, with the ICE rising from 400 kW to 420 kW and fuel flow up 5 percent; a further move to 60:40 is planned for 2028. Race distance drops from just over 305 km to about 290 km, a temporary fix while the energy budget settles. Aero goes the other way on downforce: shallower rear wings, simplified floor edges, a plank 300 mm shorter, and Ferrari's exhaust-flap solution banned. Testing is four days at Bahrain, Feb 24-27, with no closed-door shakedown this year.",
+          "sources": [
+            {
+              "label": "RaceFans",
+              "url": "https://racefans.net/2027/01/01/whats-new-in-formula-1-for-the-2027-season"
+            },
+            {
+              "label": "Motorsport.com",
+              "url": "https://www.motorsport.com/f1/news/f1-2027-regulations-the-key-rule-changes-explained/10885876/"
+            }
+          ]
+        },
+        {
+          "headline": "Dakar returns to Africa next week for the first time since 2019",
+          "summary": "The 49th edition starts Jan 9 with a prologue at the Algarve Stadium in Loule/Faro, Portugal, and finishes in Marrakech on Jan 23, after the Middle East conflict pushed organizers out of Saudi Arabia. The route runs 7,824 km with 4,341 km against the clock across a prologue and 12 stages, most of them in Morocco, entering via the port of Nador. Motorsport.com gives the window as Jan 7-23 where others say Jan 9, and Polisario-aligned groups have protested the Sahara portion of the route at ASO's Paris offices.",
+          "sources": [
+            {
+              "label": "Motorsport.com",
+              "url": "https://www.motorsport.com/dakar/news/dakar-announces-portugal-and-morocco-as-2027-host-destinations/10869556/"
+            },
+            {
+              "label": "Portugal Resident",
+              "url": "https://www.portugalresident.com/dakar-rally-2027-start-algarve-loule-faro/"
+            }
+          ]
+        },
+        {
+          "headline": "Porsche's electric 718 Boxster premieres this quarter",
+          "summary": "Porsche says development of the all-electric 718 Boxster has reached the home straight, with a world premiere in Q1 2027 and production in Stuttgart-Zuffenhausen. It arrives into a luxury segment that has been walking back EV commitments: Lamborghini and Porsche itself have both scaled plans against weak demand and Chinese competition, and Ferrari's Luce reveal knocked about 8 percent off the stock in a day. A mid-engine sports car with the battery where the engine used to sit is the interesting packaging test, since polar moment of inertia, not range, is what defines that car.",
+          "sources": [
+            {
+              "label": "Porsche Newsroom",
+              "url": "https://newsroom.porsche.com/en/2026/products/porsche-all-electric-718-boxster-development-43799.html"
+            },
+            {
+              "label": "CNBC",
+              "url": "https://www.cnbc.com/2026/05/26/ferrari-stock-shares-luce-electric-vehicle-ev-launch.html"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "engineersCorner": {
+    "headline": "F1 is buying back 20 kW and paying for it with 15 km of race distance",
+    "body": "The 2027 power unit moves the hybrid split from 53:47 to 58:42 by raising combustion output from 400 kW to 420 kW and fuel flow by 5 percent, while the electric side stays put. That is only a 20 kW gain on the ICE, but the deployment arithmetic is what changed: 2026 cars could not harvest enough energy per lap to sustain full electric deployment around a 305 km race, so the fix was both more fuel energy and a shorter race, down to roughly 290 km. Cutting 15 km of distance reduces the total energy the battery has to supply across the event by about 5 percent, which is the same lever as the fuel-flow increase, applied from the other end. Two small changes on opposite sides of the energy ledger, to make one number add up."
+  },
+  "footnote": "Compiled from public reporting, cross-checked across outlets where sources disagreed. Direct article fetching was blocked in this run, so items are based on search-result reporting rather than full article text; figures carried by a single secondary outlet are flagged as such in the text."
+}
